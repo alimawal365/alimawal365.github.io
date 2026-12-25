@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تعريف التجويد وحكمه ومراتب التلاوة | علي معوال اللهم اغفر له ولوالديه ولأهله</title>
+<script src="gate.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<style>
+:root {
+  --blue: #1f4280; --blue-deep: #152f5e; --yellow: #f2c14e; --page: #f7f9fc;
+  --text: #1c2843; --soft-text: #51607d; --mark: #b5382e; --line: #e4eaf4;
+  --title-font: "Amiri", "Traditional Arabic", "Times New Roman", serif;
+  --text-font: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+  --quran-font: "Amiri", "Traditional Arabic", "Times New Roman", serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--page); color: var(--text); font-family: var(--text-font); font-size: 19px; line-height: 1.8; }
+h1, h2, h3 { font-family: var(--title-font); line-height: 1.45; margin: 0; text-wrap: balance; }
+p { margin: 0; }
+a { color: inherit; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--mark); outline-offset: 3px; }
+mark { background: none; color: var(--mark); }
+.wrap { max-width: 1080px; margin: 0 auto; padding-inline: 24px; }
+
+/* أعلى الصفحة */
+.top { background: var(--blue); color: #fff; }
+.top a:focus-visible { outline-color: var(--yellow); }
+nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding-block: 20px; }
+nav strong { font-family: var(--title-font); font-size: 30px; line-height: 1.4; }
+nav strong small { display: block; font-size: 20px; font-weight: 400; }
+nav div { display: flex; gap: 24px; }
+nav a { text-decoration: none; padding-block: 8px; }
+nav a:hover { text-decoration: underline; text-underline-offset: 6px; }
+header { padding-block: 40px 72px; }
+h1 { font-size: clamp(36px, 5.5vw, 60px); }
+header p { margin-top: 16px; font-size: 21px; max-width: 34em; color: #dbe5f5; }
+
+/* التعريفات */
+.meaning { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 48px; padding-block: 56px; }
+.meaning h2 { font-size: 31px; color: var(--blue); }
+
+/* أقسام الدرس */
+.rule { padding-block: 56px; }
+.rule .wrap { display: grid; grid-template-columns: 1fr 1.2fr; gap: 32px 56px; align-items: start; }
+.rule .wrap.one { grid-template-columns: 1fr; }
+.rule h2 { color: var(--tone); font-size: clamp(38px, 4.6vw, 52px); }
+.rule h3.sub { color: var(--tone); font-size: 32px; }
+.rule .def { margin-top: 8px; max-width: 42em; }
+.letters { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 20px 0 0; padding: 0; }
+.letters li { min-width: 48px; height: 48px; display: grid; place-items: center; border-radius: 50%; background: var(--tone); color: #fff; font-size: 24px; font-weight: 700; line-height: 1; }
+.note { margin-top: 20px; max-width: 42em; }
+.points { margin: 16px 0 0; padding-inline-start: 24px; max-width: 42em; }
+.points li { margin-top: 8px; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 48px; }
+.pair .examples, .single .examples { margin-top: 20px; }
+
+.yellow { background: #fbeecb; --tone: #7a5510; }
+.green { background: #d5eee5; --tone: #17614f; }
+.sky { background: #dbe6f9; --tone: #1f4280; }
+.sand { background: #e8e2f5; --tone: #523a80; }
+
+.examples { background: #fff; border-radius: 20px; padding: 8px 28px; }
+.examples h3 { font-family: var(--text-font); font-weight: 700; font-size: 18px; padding-block: 16px 0; color: var(--soft-text); }
+.examples dl { margin: 0; }
+.examples dl div { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding-block: 8px; }
+.examples dl div + div { border-top: 1px solid var(--line); }
+.examples dt { font-family: var(--quran-font); font-size: 44px; line-height: 1.8; }
+.examples dd { margin: 0; color: var(--soft-text); font-size: 17px; }
+.q { font-family: var(--quran-font); font-size: 32px; line-height: 1.7; white-space: nowrap; }
+
+/* الجداول */
+.scroll { overflow-x: auto; background: #fff; border-radius: 20px; padding: 8px 28px; }
+table { border-collapse: collapse; width: 100%; min-width: 620px; }
+th, td { text-align: start; vertical-align: middle; padding: 12px 0 12px 20px; }
+th { color: var(--soft-text); font-size: 17px; }
+tr + tr td { border-top: 1px solid var(--line); }
+td b { font-size: 24px; }
+
+/* صور المخارج */
+.figs { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 20px; }
+.figs.two { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+figure { margin: 0; background: #fff; border-radius: 20px; overflow: hidden; }
+figure svg { display: block; width: 100%; height: auto; font-family: var(--text-font); background: #fff; }
+.tap { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 10px; }
+.tap button { font: inherit; font-size: 26px; font-weight: 700; line-height: 1; width: 52px; height: 52px; border-radius: 50%; border: 2px solid var(--tone); background: none; color: var(--tone); cursor: pointer; }
+.tap button[aria-pressed="true"], .tap button:hover { background: var(--tone); color: #fff; }
+.say { margin-top: 10px; min-height: 3.6em; }
+.f-tongue { fill: url(#g-tongue); } .f-under { fill: url(#g-under); } .f-velum, .f-lid { fill: url(#g-velum); } .f-lipA { fill: url(#g-lipA); } .f-lipB { fill: url(#g-lipB); }
+.sh1, .sh2, .hi, .rim, .fibre, .skinTop, .buds, .mid, .glow, .mk, .air { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.sh1 { stroke: #5a1a1a; stroke-opacity: .16; stroke-width: 18; } .sh2 { stroke: #5a1a1a; stroke-opacity: .2; stroke-width: 8; }
+.hi { stroke: #ffd9d0; stroke-opacity: .55; stroke-width: 3; transform: translate(-3px, 4px); }
+.rim { stroke: #7c2f2c; stroke-width: 1.8; }
+.fibre { stroke: #7f2d2a; stroke-opacity: .38; stroke-width: 1.6; }
+.skinTop { stroke: #f3b1a7; stroke-width: 9; stroke-opacity: .85; } .buds { stroke: #c96a63; stroke-width: 3; stroke-dasharray: .1 5; }
+.mid { stroke: #9c423e; stroke-width: 4; stroke-opacity: .45; }
+.fold { fill: #efc0b5; stroke: #9a4a45; stroke-width: 1.8; }
+.area { fill: #ffd34d; fill-opacity: .42; }
+.glow { stroke: #ffe04a; stroke-width: 17; stroke-opacity: .6; } .mk { stroke: #d3170c; stroke-width: 6.5; }
+.air { stroke: #2f8fe0; stroke-width: 5; stroke-dasharray: 2 13; opacity: 0; } .air.on { animation: blow .9s linear infinite; }
+@keyframes blow { to { stroke-dashoffset: -30; } }
+figcaption { padding: 16px 24px 22px; border-top: 1px solid var(--line); }
+figcaption b { display: block; color: var(--tone); font-size: 24px; }
+.red { color: #c4261d; font-weight: 700; }
+
+/* بطاقة الحرف */
+.picker { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+.picker button { font: inherit; font-size: 24px; font-weight: 700; line-height: 1; width: 48px; height: 48px; border-radius: 50%; border: 2px solid var(--tone); background: none; color: var(--tone); cursor: pointer; }
+.picker button[aria-pressed="true"], .picker button:hover { background: var(--tone); color: #fff; }
+.card { background: #fff; border-radius: 20px; padding: 24px 28px; margin-top: 24px; display: grid; grid-template-columns: auto 1fr; gap: 8px 36px; align-items: center; }
+.card > b { font-family: var(--quran-font); font-size: 96px; line-height: 1.5; color: var(--tone); min-width: 110px; text-align: center; }
+
+/* قائمة الدروس */
+.group { padding-block: 48px; }
+.group h2 { color: var(--tone); font-size: clamp(34px, 4vw, 46px); }
+.group ol { list-style: none; margin: 20px 0 0; padding: 8px 28px; background: #fff; border-radius: 20px; }
+.group li + li { border-top: 1px solid var(--line); }
+.group li > * { display: grid; grid-template-columns: 44px 1fr auto; gap: 4px 12px; align-items: center; padding-block: 16px; text-decoration: none; }
+.group li b { color: var(--tone); font-size: 22px; }
+.group li strong { font-size: 21px; }
+.group li small { grid-column: 2; grid-row: 2; color: var(--soft-text); font-size: 17px; }
+.group li em { font-style: normal; font-weight: 700; color: var(--tone); }
+.group li a:hover strong { text-decoration: underline; text-underline-offset: 6px; }
+.group li .soon strong, .group li .soon em { color: var(--soft-text); font-weight: 400; }
+
+/* الاختبار */
+.quiz { background: var(--blue-deep); color: #fff; padding-block: 72px; text-align: center; }
+.quiz h2 { font-size: clamp(36px, 4.4vw, 50px); }
+.quiz .count { margin-top: 8px; color: #dbe5f5; }
+.quiz .prompt { margin: 20px auto 0; font-size: 23px; font-weight: 700; max-width: 32em; text-wrap: balance; }
+.quiz .word { font-family: var(--quran-font); font-size: clamp(46px, 8vw, 72px); line-height: 1.8; }
+.quiz .word mark, .review mark, .quiz button mark { color: var(--yellow); }
+.quiz .sura { color: #dbe5f5; margin-bottom: 20px; }
+.answers { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 20px; }
+.answers.long { flex-direction: column; align-items: stretch; max-width: 640px; margin-inline: auto; }
+.quiz button { font: inherit; font-weight: 700; color: #fff; background: none; border: 2px solid #8ba5d3; border-radius: 28px; padding: 10px 30px; cursor: pointer; }
+.quiz button.words { font-family: var(--quran-font); font-size: 34px; line-height: 1.7; font-weight: 400; padding-block: 2px; }
+.quiz button:hover:enabled { border-color: #fff; }
+.quiz button:focus-visible { outline-color: var(--yellow); }
+.quiz button:disabled { cursor: default; opacity: .55; }
+.quiz button.right { background: #a8dccb; border-color: #a8dccb; color: var(--blue-deep); opacity: 1; }
+.quiz button.wrong { background: #f3bfb3; border-color: #f3bfb3; color: var(--blue-deep); opacity: 1; }
+.quiz button.right mark, .quiz button.wrong mark { color: var(--mark); }
+.quiz button[aria-pressed="true"] { background: #dbe5f5; border-color: #dbe5f5; color: var(--blue-deep); }
+.quiz button.next { background: var(--yellow); border-color: var(--yellow); color: var(--blue-deep); }
+.feedback { min-height: 68px; margin: 24px auto 0; max-width: 38em; }
+.review { list-style: none; margin: 24px auto; padding: 0; max-width: 680px; text-align: right; }
+.review li { padding-block: 10px; border-top: 1px solid #36558c; }
+.review span { font-family: var(--quran-font); font-size: 30px; line-height: 1.8; margin-inline-end: 12px; }
+.quiz [hidden] { display: none; }
+
+/* الدرس السابق والتالي */
+.around { background: var(--blue-deep); color: #fff; }
+.around .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; padding-block: 24px; border-top: 1px solid #36558c; }
+footer { background: var(--blue-deep); color: #dbe5f5; padding-bottom: 32px; font-size: 17px; }
+
+@media (max-width: 860px) {
+  .meaning, .rule .wrap, .pair { grid-template-columns: 1fr; }
+  .rule { padding-block: 44px; }
+  header { padding-block: 24px 48px; }
+}
+@media (max-width: 480px) {
+  .examples, .scroll, .group ol { padding-inline: 18px; }
+  .examples dt { font-size: 38px; }
+  .card { grid-template-columns: 1fr; }
+  .group li > * { grid-template-columns: 34px 1fr; }
+  .group li em { grid-column: 2; }
+}
+/* الجداول في الهاتف: كل صف بطاقة، واسم العمود فوق محتواه */
+@media (max-width: 700px) {
+  table { min-width: 0; }
+  table, tbody, tr, td { display: block; }
+  tr:first-child, td:empty { display: none; }
+  tr { padding-block: 16px; }
+  tr + tr + tr { border-top: 1px solid var(--line); }
+  tr + tr td { border-top: 0; padding: 4px 0; }
+  td + td::before { content: attr(data-l) ": "; color: var(--soft-text); }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.def + .examples { margin-top: 1.25rem; }
+
+.snd::after { content: "\1F50A"; font-size: .85em; }
+.tap button.snd { position: relative; }
+.tap button.snd::after { position: absolute; bottom: -8px; inset-inline-end: -6px; width: 24px; height: 24px; border-radius: 50%; background: #fff; font-size: 13px; line-height: 24px; text-align: center; }
+</style>
+</head>
+<body>
+<div class="top">
+<nav class="wrap"><strong>علي معوال <small>اللهم اغفر له ولوالديه ولأهله</small></strong><div><a href="tajweed.html">دروس التجويد</a><a href="index.html">الرئيسية</a></div></nav>
+<header class="wrap"><h1>تعريف التجويد وحكمه ومراتب التلاوة</h1><p>الدرس 1 في التجويد، برواية قالون عن نافع. ما هو التجويد؟ وما الفرق بين اللحن الجليّ والخفيّ؟ ومن هو قالون؟</p></header>
+</div>
+<main>
+<div class="wrap meaning">
+  <div><h2>التجويد لغةً</h2><p>التحسين والإتقان. يقال: جوّد الشيء، إذا أتى به جيّداً.</p></div>
+  <div><h2>التجويد اصطلاحاً</h2><p>إخراج كل حرف من مخرجه، مع إعطائه حقّه ومستحقّه.</p></div>
+  <div><h2>حقّ الحرف</h2><p>صفاته اللازمة التي لا تفارقه، كالجهر والشدة والاستعلاء.</p></div>
+  <div><h2>مستحقّ الحرف</h2><p>صفاته العارضة التي تأتيه في حال دون حال، كالتفخيم والترقيق والإدغام والإخفاء.</p></div>
+</div>
+
+<section class="rule yellow"><div class="wrap">
+  <div>
+    <h2>حكم التجويد</h2>
+    <ul class="points">
+      <li><strong>العلم بقواعده:</strong> فرض كفاية، إذا قام به بعض المسلمين سقط الإثم عن الباقين.</li>
+      <li><strong>العمل به عند القراءة:</strong> واجب عند علماء التجويد على كل من يقرأ القرآن، بقدر استطاعته.</li>
+    </ul>
+    <p class="note">قال ابن الجزري: والأخذُ بالتجويدِ حتمٌ لازمُ.</p>
+    <p class="note"><strong>موضوعه:</strong> كلمات القرآن الكريم. <strong>وغايته:</strong> صون اللسان عن الخطأ في كلام الله تعالى. <strong>وطريق تعلّمه:</strong> التلقّي والمشافهة عن شيخ متقن.</p>
+  </div>
+  <div class="examples"><h3>من الأدلة عليه</h3><dl><div><dt>وَرَتِّلِ اِ۬لْقُرْءَانَ تَرْتِيلاً</dt><dd>المزمل</dd></div></dl></div>
+</div></section>
+
+<section class="rule green"><div class="wrap one">
+  <div>
+    <h2>مراتب التلاوة</h2>
+    <p class="def">ثلاث مراتب، والترتيل صفة تعمّها جميعاً، فلا بدّ من مراعاة الأحكام في كل مرتبة منها.</p>
+  </div>
+  <div class="scroll"><table>
+    <tr><th>المرتبة</th><th>معناها</th><th>تناسب</th><th>احذر فيها من</th></tr>
+    <tr><td data-l="المرتبة"><b>التحقيق</b></td><td data-l="معناها">القراءة بتؤدة وطمأنينة، مع إعطاء كل حرف حقّه كاملاً</td><td data-l="تناسب">التعليم</td><td data-l="احذر فيها من">التمطيط والمبالغة</td></tr>
+    <tr><td data-l="المرتبة"><b>التدوير</b></td><td data-l="معناها">مرتبة متوسطة بين التحقيق والحدر</td><td data-l="تناسب">التلاوة المعتادة</td><td data-l="احذر فيها من">الميل إلى أحد الطرفين</td></tr>
+    <tr><td data-l="المرتبة"><b>الحدر</b></td><td data-l="معناها">الإسراع في القراءة مع مراعاة الأحكام</td><td data-l="تناسب">مراجعة الحفظ</td><td data-l="احذر فيها من">بتر المدود وضياع الغنّة</td></tr>
+  </table></div>
+</div></section>
+
+<section class="rule sky"><div class="wrap one">
+  <div>
+    <h2>اللحن</h2>
+    <p class="def">هو الميل عن الصواب في القراءة، وهو قسمان:</p>
+  </div>
+  <div class="scroll"><table>
+    <tr><th>القسم</th><th>تعريفه</th><th>أمثلة</th></tr>
+    <tr><td data-l="القسم"><b>الجليّ</b></td><td data-l="تعريفه">خطأ ظاهر يخلّ بمبنى الكلمة، سواء غيّر المعنى أم لم يغيّره، ويدركه عامّة الناس. وتعمّده حرام.</td><td data-l="أمثلة">ضمّ التاء في «أنعمتَ»، أو إبدال حرف بحرف</td></tr>
+    <tr><td data-l="القسم"><b>الخفيّ</b></td><td data-l="تعريفه">خطأ يخلّ بإتقان القراءة دون مبنى الكلمة، ويدركه أهل هذا العلم.</td><td data-l="أمثلة">ترك الغنّة، أو المبالغة في تكرير الراء</td></tr>
+  </table></div>
+</div></section>
+
+<section class="rule sand"><div class="wrap">
+  <div>
+    <h2>الإمام نافع</h2>
+    <p class="def">نافع بن عبد الرحمن بن أبي نعيم المدني، إمام أهل المدينة في القراءة، وأحد القرّاء السبعة. توفي سنة 169 للهجرة. وأشهر من روى عنه: قالون وورش.</p>
+    <p class="note"><strong>القراءة والرواية:</strong> ما نُسب إلى الإمام فهو قراءة، وما نُسب إلى الآخذ عنه فهو رواية، وما نُسب إلى من أخذ عن الراوي فهو طريق. فنقول: قراءة نافع، برواية قالون.</p>
+  </div>
+  <div>
+    <h2>قالون</h2>
+    <p class="def">عيسى بن مينا المدني، قارئ المدينة بعد نافع. لقّبه شيخه نافع «قالون» لجودة قراءته، ومعناها «جيّد» في لغة الروم. ولد سنة 120 وتوفي سنة 220 للهجرة.</p>
+  </div>
+</div></section>
+
+<section class="quiz" id="quiz"><div class="wrap">
+<h2>اختبر نفسك</h2>
+<p class="count" id="count"></p>
+<div class="answers" id="levels" role="group" aria-label="مستوى الأسئلة"></div>
+<p class="count" id="left"></p>
+<p class="prompt" id="prompt"></p>
+<p class="word" id="word"></p>
+<p class="sura" id="sura"></p>
+<div class="answers" id="answers"></div>
+<p class="feedback" id="feedback" aria-live="polite"></p>
+<ul class="review" id="review" hidden></ul>
+<button class="next" id="next" hidden>السؤال التالي</button>
+</div></section>
+<div class="around"><div class="wrap"><span></span><a href="tajweed-02.html">الدرس التالي: الاستعاذة والبسملة</a></div></div>
+</main>
+<script>
+
+/* نظام الاختبار المشترك بين كل الدروس */
+const SURAS = "الفاتحة,البقرة,آل عمران,النساء,المائدة,الأنعام,الأعراف,الأنفال,التوبة,يونس,هود,يوسف,الرعد,إبراهيم,الحجر,النحل,الإسراء,الكهف,مريم,طه,الأنبياء,الحج,المؤمنون,النور,الفرقان,الشعراء,النمل,القصص,العنكبوت,الروم,لقمان,السجدة,الأحزاب,سبأ,فاطر,يس,الصافات,ص,الزمر,غافر,فصلت,الشورى,الزخرف,الدخان,الجاثية,الأحقاف,محمد,الفتح,الحجرات,ق,الذاريات,الطور,النجم,القمر,الرحمن,الواقعة,الحديد,المجادلة,الحشر,الممتحنة,الصف,الجمعة,المنافقون,التغابن,الطلاق,التحريم,الملك,القلم,الحاقة,المعارج,نوح,الجن,المزمل,المدثر,القيامة,الإنسان,المرسلات,النبأ,النازعات,عبس,التكوير,الانفطار,المطففين,الانشقاق,البروج,الطارق,الأعلى,الغاشية,الفجر,البلد,الشمس,الليل,الضحى,الشرح,التين,العلق,القدر,البينة,الزلزلة,العاديات,القارعة,التكاثر,العصر,الهمزة,الفيل,قريش,الماعون,الكوثر,الكافرون,النصر,المسد,الإخلاص,الفلق,الناس".split(",");
+const NAMES = { "ء": "الهمزة", "ه": "الهاء", "ع": "العين", "ح": "الحاء", "غ": "الغين", "خ": "الخاء", "ي": "الياء", "ر": "الراء", "م": "الميم", "ل": "اللام", "و": "الواو", "ن": "النون", "ب": "الباء", "ص": "الصاد", "ذ": "الذال", "ث": "الثاء", "ك": "الكاف", "ج": "الجيم", "ش": "الشين", "ق": "القاف", "س": "السين", "د": "الدال", "ط": "الطاء", "ز": "الزاي", "ف": "الفاء", "ت": "التاء", "ض": "الضاد", "ظ": "الظاء" };
+const LEVELS = ["", "سهل", "متوسط", "صعب"];
+const get = id => document.getElementById(id);
+
+/* سؤال واحد: t نص السؤال، w الكلمة، s رقم السورة، a الجواب، o الاختيارات، e الشرح، d المستوى، k الباب، f ترتيب ثابت */
+const Q = (d, t, a, wrong, e, more) => ({ d, t, a, o: [a, ...wrong], e, w: "", s: 0, k: a, ...more });
+
+/* أسئلة "أي كلمة فيها كذا؟": كل كلمة تكون جواباً مرة واحدة، مع كلمات من أحكام أخرى */
+function chooser(items, classOf, ask, why, count, level) {
+  const groups = {}, out = [];
+  for (const x of items) (groups[classOf(x)] ??= []).push(x);
+  const kinds = Object.keys(groups), per = Math.ceil(count / kinds.length);
+  for (let i = 0; i < count; i++) {
+    const k = kinds[i % kinds.length], j = Math.floor(i / kinds.length), g = groups[k];
+    if (j >= g.length) continue;
+    const right = g[Math.floor(j * g.length / Math.min(per, g.length))], others = kinds.filter(x => x !== k);
+    const wrong = [0, 1, 2].map(n => { const h = groups[others[(i + n) % others.length]]; return h[Math.floor((i * .618 + n * .37) % 1 * h.length)][0]; });
+    out.push(Q(level, ask(k), right[0], [...new Set(wrong)].filter(w => w !== right[0]), `${why(right)} (سورة ${SURAS[right[1] - 1]})`, { k, words: true }));
+  }
+  return out;
+}
+
+const shuffle = list => {
+  const a = [...list];
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+};
+
+/* يلوّن ما بين القوسين [ ] */
+function paint(el, text) {
+  el.replaceChildren(...text.split(/(\[[^\]]+\])/).filter(Boolean).map(p => {
+    if (p[0] !== "[") return p;
+    const m = document.createElement("mark"); m.textContent = p.slice(1, -1); return m;
+  }));
+}
+
+function startQuiz(all, slug) {
+  /* نفس السؤال على نفس الكلمة لا يأتي إلا مرة واحدة، ولو اختلف الحرف الملوّن */
+  const once = new Set(), bank = all.filter(q => { const id = q.t + "|" + (q.w.replace(/[[\]]/g, "") || [...q.o].sort().join("/")); return !once.has(id) && once.add(id); });
+  const key = `seen-${slug}-${bank.length}`;
+  let seen = new Set(), level = 0, round = [], at = 0, score = 0, mistakes = [];
+  try { seen = new Set(JSON.parse(localStorage.getItem(key) || "[]")); } catch { }
+  const save = () => { try { localStorage.setItem(key, JSON.stringify([...seen])); } catch { } };
+  const left = () => bank.map((q, i) => i).filter(i => !seen.has(i) && (!level || bank[i].d === level));
+
+  function button(text, action, cls) {
+    const b = document.createElement("button");
+    paint(b, text); b.onclick = () => action(b); if (cls) b.className = cls;
+    return b;
+  }
+
+  /* يختار أسئلة جديدة متنوعة: من كل مستوى ومن كل باب، بلا تكرار */
+  function pick(n) {
+    const out = [], words = new Set();
+    const share = level ? [[level, n]] : [[1, Math.round(n * .35)], [2, Math.round(n * .35)], [3, n]];
+    const draw = (pool, max) => {
+      const groups = {};
+      shuffle(pool).forEach(i => (groups[bank[i].k] ??= []).push(i));
+      let lists = shuffle(Object.values(groups)), taken = 0;
+      while (lists.length && taken < max && out.length < n) {
+        for (const l of lists) {
+          if (taken >= max || out.length >= n) break;
+          const i = l.pop(), w = bank[i].w;
+          if (w && words.has(w)) continue;
+          if (w) words.add(w);
+          out.push(i); taken++;
+        }
+        lists = lists.filter(l => l.length);
+      }
+    };
+    const pool = left();
+    for (const [d, max] of share) draw(pool.filter(i => bank[i].d === d), max);
+    if (out.length < n) { const have = new Set(out); draw(pool.filter(i => !have.has(i)), n); }
+    return shuffle(out);
+  }
+
+  function clear() {
+    for (const id of ["prompt", "word", "sura", "feedback"]) get(id).textContent = "";
+    get("next").hidden = true; get("review").hidden = true; get("levels").hidden = true;
+    get("answers").className = "answers";
+  }
+
+  function menu() {
+    const n = left().length;
+    get("levels").hidden = false;
+    get("levels").replaceChildren(...["متنوّع", "سهل", "متوسط", "صعب"].map((name, i) => {
+      const b = button(name, () => { level = i; menu(); });
+      b.setAttribute("aria-pressed", level === i); return b;
+    }));
+    get("left").textContent = n ? `أسئلة جديدة لم تجب عنها بعد: ${n}` : "أجبت عن كل أسئلة هذا المستوى. ما شاء الله!";
+    get("answers").className = "answers";
+    get("answers").replaceChildren(...(n
+      ? [10, 50].filter((x, i) => !i || n > 10).map(x => button(x === 10 ? `${Math.min(10, n)} أسئلة` : `${Math.min(50, n)} سؤالاً`, () => begin(x), "next"))
+      : [button("ابدأ البنك من جديد", () => { bank.forEach((q, i) => { if (!level || q.d === level) seen.delete(i); }); save(); menu(); }, "next")]));
+  }
+
+  function begin(n) { round = pick(n); at = 0; score = 0; mistakes = []; get("left").textContent = ""; show(); }
+
+  function show() {
+    const q = bank[round[at]];
+    clear();
+    get("count").textContent = `السؤال ${at + 1} من ${round.length} (${LEVELS[q.d]}). الإجابات الصحيحة: ${score}`;
+    get("prompt").textContent = q.t;
+    paint(get("word"), q.w);
+    get("sura").textContent = q.s ? `سورة ${SURAS[q.s - 1]}` : "";
+    get("answers").className = "answers" + (!q.words && q.o.some(o => o.length > 24) ? " long" : "");
+    get("answers").replaceChildren(...(q.f || shuffle(q.o)).map(o => {
+      const b = button(o, () => check(b, o), q.words ? "words" : ""); b.dataset.o = o; return b;
+    }));
+  }
+
+  function check(b, o) {
+    const q = bank[round[at]], ok = o === q.a;
+    seen.add(round[at]); save();
+    if (ok) score++; else { mistakes.push(q); b.classList.add("wrong"); }
+    for (const x of get("answers").children) { x.disabled = true; if (x.dataset.o === q.a) x.classList.add("right"); }
+    get("feedback").textContent = (ok ? "أحسنت! " : q.words ? "" : `الجواب الصحيح: ${q.a}. `) + q.e;
+    get("next").textContent = at + 1 < round.length ? "السؤال التالي" : "النتيجة";
+    get("next").hidden = false; get("next").focus({ preventScroll: true });
+  }
+
+  function result() {
+    clear();
+    get("count").textContent = "نتيجتك";
+    get("word").textContent = `${score} من ${round.length}`;
+    get("feedback").textContent = mistakes.length ? "راجع هذه الأسئلة، ثم اطلب أسئلة جديدة:" : "ما شاء الله! أجبت عن كل الأسئلة إجابة صحيحة. اطلب المزيد:";
+    get("review").replaceChildren(...mistakes.map(q => {
+      const li = document.createElement("li");
+      if (q.w || q.words) { const s = document.createElement("span"); paint(s, q.w || q.a); li.append(s); }
+      li.append(q.words ? `${q.t} ${q.e}` : q.w ? `${q.a}. ${q.e}` : `${q.t} ${q.a}.`);
+      return li;
+    }));
+    get("review").hidden = !mistakes.length;
+    menu();
+  }
+
+  get("next").onclick = () => { at++; if (at < round.length) show(); else result(); };
+  clear();
+  get("count").textContent = `عدد أسئلة هذا الدرس: ${bank.length}، وهي متدرّجة من السهل إلى الصعب، ولا يتكرّر عليك سؤال أجبت عنه.`;
+  menu();
+  window.quizBank = bank;
+}
+
+const LAHN = ["لحن جليّ", "لحن خفيّ"];
+const lahn = (d, t, i, e) => Q(d, `${t}. ما نوع هذا اللحن؟`, LAHN[i], [LAHN[1 - i]], e, { f: LAHN, k: "لحن" + i });
+const bank = [
+  Q(1, "ما معنى التجويد في اللغة؟", "التحسين والإتقان", ["الإسراع", "الحفظ", "الجمع"], "جوّد الشيء: أتى به جيّداً.", { k: "تعريف" }),
+  Q(1, "ما التعريف الاصطلاحي للتجويد؟", "إخراج كل حرف من مخرجه مع إعطائه حقّه ومستحقّه", ["قراءة القرآن بصوت حسن ونغمة جميلة", "حفظ القرآن مع معرفة أسباب نزوله", "معرفة معاني كلمات القرآن"], "التجويد يتعلّق بنطق الحروف وصفاتها.", { k: "تعريف" }),
+  Q(1, "ما المقصود بحقّ الحرف؟", "صفاته اللازمة التي لا تفارقه", ["صفاته العارضة", "حركته الإعرابية", "عدد مرات وروده"], "كالجهر والشدة والاستعلاء.", { k: "حق" }),
+  Q(1, "ما المقصود بمستحقّ الحرف؟", "صفاته العارضة التي تأتيه في حال دون حال", ["مخرجه من الفم", "صفاته اللازمة", "رسمه في المصحف"], "كالتفخيم والترقيق والإدغام.", { k: "حق" }),
+  Q(2, "أي مما يلي من الصفات اللازمة للحرف؟", "الجهر", ["الإخفاء", "الإدغام", "الإقلاب"], "الجهر لا يفارق حرفه، أما البقية فأحكام عارضة.", { k: "حق" }),
+  Q(2, "أي مما يلي من الصفات العارضة؟", "الإخفاء", ["الهمس", "الشدة", "الإطباق"], "الإخفاء يكون عند حروف معيّنة، ولا يلازم النون دائماً.", { k: "حق" }),
+  Q(3, "تفخيم الراء في موضع وترقيقها في موضع آخر، من أي الأمرين هو؟", "من مستحقّ الحرف", ["من حقّ الحرف", "من اللحن الخفيّ", "من مخارج الحروف"], "لأنه يتغيّر من حال إلى حال.", { k: "حق" }),
+  Q(1, "ما موضوع علم التجويد؟", "كلمات القرآن الكريم", ["أحاديث النبي ﷺ", "الشعر العربي", "قواعد الإعراب"], "موضوعه كلمات القرآن من حيث نطق حروفها.", { k: "مبادئ" }),
+  Q(1, "ما غاية علم التجويد؟", "صون اللسان عن الخطأ في كلام الله", ["معرفة الناسخ والمنسوخ", "معرفة عدد الآيات", "تفسير الكلمات الغريبة"], "وبهذا تُؤدّى التلاوة كما نزلت.", { k: "مبادئ" }),
+  Q(1, "كيف يؤخذ التجويد أخذاً صحيحاً؟", "بالتلقّي والمشافهة عن شيخ متقن", ["بقراءة الكتب وحدها", "بحفظ المتون فقط", "بتقليد أي صوت مسموع"], "فالنطق لا يُضبط إلا بالسماع والعرض على المتقن.", { k: "مبادئ" }),
+  Q(2, "ما حكم العلم بقواعد التجويد النظرية؟", "فرض كفاية", ["فرض عين على كل مسلم", "مباح", "مكروه"], "إذا قام به بعض المسلمين سقط الإثم عن الباقين.", { k: "حكم" }),
+  Q(2, "ما حكم العمل بالتجويد عند القراءة، عند علماء هذا الفن؟", "واجب على كل قارئ بقدر استطاعته", ["فرض كفاية", "مستحبّ للأئمة فقط", "مباح"], "وهو معنى قول ابن الجزري: حتم لازم.", { k: "حكم" }),
+  Q(3, "قائل عبارة «والأخذ بالتجويد حتم لازم» هو:", "ابن الجزري", ["الشاطبي", "الجمزوري", "أبو عمرو الداني"], "وهي من المقدمة الجزرية.", { k: "أعلام" }),
+  Q(2, "أي آية يستدلّ بها العلماء على الأمر بالترتيل؟", "﴿وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا﴾", ["﴿اقْرَأْ بِاسْمِ رَبِّكَ﴾", "﴿إِنَّا أَنْزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ﴾", "﴿سَنُقْرِئُكَ فَلَا تَنْسَى﴾"], "فيها أمر صريح بالترتيل مؤكّد بالمصدر.", { k: "حكم" }),
+  Q(2, "في أي سورة ورد الأمر بترتيل القرآن؟", "المزمل", ["المدثر", "القيامة", "الأعلى"], "في أول سورة المزمل.", { k: "حكم" }),
+
+  Q(1, "ما معنى اللحن عند علماء التجويد؟", "الميل عن الصواب في القراءة", ["تحسين الصوت", "السرعة في القراءة", "الوقف في غير موضعه فقط"], "وهو قسمان: جليّ وخفيّ.", { k: "تعريف اللحن" }),
+  Q(2, "ما تعريف اللحن الجليّ؟", "خطأ ظاهر يخلّ بمبنى الكلمة، غيّر المعنى أم لم يغيّره", ["خطأ لا يدركه إلا المتخصّصون", "ترك تحسين الصوت", "الإسراع في القراءة"], "سُمّي جليّاً لأنه ظاهر يدركه عامّة الناس.", { k: "تعريف اللحن" }),
+  Q(2, "ما تعريف اللحن الخفيّ؟", "خطأ يخلّ بإتقان القراءة دون مبنى الكلمة", ["خطأ يغيّر حروف الكلمة", "خطأ في الإعراب", "نسيان آية"], "سُمّي خفيّاً لأنه يختصّ بمعرفته أهل هذا العلم.", { k: "تعريف اللحن" }),
+  Q(2, "ما حكم تعمّد اللحن الجليّ؟", "حرام", ["مكروه", "جائز", "خلاف الأولى"], "لأنه تغيير لألفاظ القرآن.", { k: "تعريف اللحن" }),
+  Q(3, "قرأ طالب كلمة فغيّر حركة حرف، ولم يتغيّر المعنى. ما نوع خطئه؟", "لحن جليّ", ["لحن خفيّ", "ليس لحناً", "وجه جائز"], "العبرة بالإخلال بالمبنى، سواء تغيّر المعنى أم لم يتغيّر.", { k: "تعريف اللحن" }),
+  lahn(1, "ضمّ التاء في «أنعمتَ»", 0, "تغيّرت حركة الكلمة، وتغيّر معها المعنى."),
+  lahn(1, "إبدال الحاء هاءً في «الحمد»", 0, "إبدال حرف بحرف يخلّ بمبنى الكلمة."),
+  lahn(1, "ترك الغنّة في «إنّ»", 1, "الكلمة لم تتغيّر حروفها، لكن نقص إتقانها."),
+  lahn(1, "إبدال الذال زاياً في «الذين»", 0, "إبدال حرف بحرف."),
+  lahn(2, "كسر الكاف في «إيّاكَ»", 0, "تغيير حركة، وهو يغيّر المعنى أيضاً."),
+  lahn(2, "إظهار النون في «من شرّ» وهي مخفاة", 1, "ترك حكم الإخفاء خلل في الإتقان لا في المبنى."),
+  lahn(2, "المبالغة في تكرير الراء", 1, "المطلوب إخفاء التكرير لا إظهاره."),
+  lahn(2, "إسقاط حرف من الكلمة", 0, "نقص حرف يغيّر مبنى الكلمة."),
+  lahn(2, "إطالة الغنّة أكثر من مقدارها", 1, "الزيادة على المقدار خلل خفيّ."),
+  lahn(2, "إبدال الضاد ظاءً في «الضالين»", 0, "الضاد والظاء حرفان مختلفان مخرجاً."),
+  lahn(3, "ترك القلقلة في دال «أحدْ» عند الوقف", 1, "الدال باقية، لكن فاتت صفتها."),
+  lahn(3, "ضمّ الميم في «المستقيمَ»", 0, "تغيير حركة الإعراب لحن جليّ."),
+  lahn(3, "ترقيق حرف مستعلٍ مع بقاء الحرف نفسه", 1, "نقص في الصفة ما دام الحرف لم ينقلب إلى غيره."),
+  lahn(3, "زيادة حرف مدّ بإشباع الحركة في «إيّاكَ نعبدُ» حتى تصير واواً", 0, "تولّد حرف زائد في الكلمة، فاختلّ مبناها."),
+
+  Q(1, "كم عدد مراتب التلاوة؟", "ثلاث", ["اثنتان", "خمس", "سبع"], "التحقيق والتدوير والحدر.", { k: "مراتب" }),
+  Q(1, "القراءة بتؤدة وطمأنينة بقصد التعليم، ماذا تسمّى؟", "التحقيق", ["الحدر", "التدوير", "السكت"], "وهي أبطأ المراتب.", { k: "مراتب" }),
+  Q(1, "الإسراع في القراءة مع مراعاة الأحكام، ماذا يسمّى؟", "الحدر", ["التحقيق", "التدوير", "اللحن"], "فإن ضاعت الأحكام لم يكن حدراً صحيحاً.", { k: "مراتب" }),
+  Q(1, "ما المرتبة المتوسطة بين البطء والسرعة؟", "التدوير", ["التحقيق", "الحدر", "القطع"], "وهي بين التحقيق والحدر.", { k: "مراتب" }),
+  Q(2, "أي ترتيب صحيح من الأبطأ إلى الأسرع؟", "التحقيق ثم التدوير ثم الحدر", ["الحدر ثم التدوير ثم التحقيق", "التدوير ثم التحقيق ثم الحدر", "التحقيق ثم الحدر ثم التدوير"], "التدوير في الوسط دائماً.", { k: "مراتب" }),
+  Q(2, "معلّم يلقّن مبتدئاً. أي مرتبة أنسب له؟", "التحقيق", ["الحدر", "التدوير", "لا فرق"], "لأن المتعلّم يحتاج إلى سماع كل حرف واضحاً.", { k: "مراتب" }),
+  Q(2, "حافظ يراجع أجزاء كثيرة في وقت قصير. أي مرتبة أنسب له؟", "الحدر", ["التحقيق", "التدوير", "القراءة بلا أحكام"], "بشرط ألا يضيّع الأحكام.", { k: "مراتب" }),
+  Q(3, "ما علاقة الترتيل بالمراتب الثلاث؟", "صفة تعمّها جميعاً", ["هو أسرعها", "لا يكون إلا مع التحقيق", "لا علاقة له بها"], "فالترتيل مطلوب في كل قراءة.", { k: "مراتب" }),
+  Q(3, "ما أكثر ما يُحذر منه في التحقيق؟", "التمطيط وتوليد حروف من الحركات", ["بتر حروف المد", "اختلاس الحركات", "ضياع الغنّة"], "لأن البطء الزائد يطيل الحركات.", { k: "مراتب" }),
+  Q(3, "ما أكثر ما يُحذر منه في الحدر؟", "بتر حروف المد وضياع الغنّة", ["التمطيط", "كثرة السكت", "المبالغة في الإشباع"], "لأن السرعة تنقص المقادير.", { k: "مراتب" }),
+
+  Q(1, "ما اسم قالون؟", "عيسى بن مينا", ["عثمان بن سعيد", "حفص بن سليمان", "عبد الله بن كثير"], "وعثمان بن سعيد هو ورش.", { k: "قالون" }),
+  Q(1, "عمّن أخذ قالون القراءة؟", "نافع المدني", ["عاصم الكوفي", "ابن عامر الشامي", "حمزة الكوفي"], "وهو شيخه الذي لقّبه.", { k: "قالون" }),
+  Q(1, "في أي مدينة كان الإمام نافع إمام القراءة؟", "المدينة المنورة", ["الكوفة", "البصرة", "دمشق"], "ولذلك يقال: نافع المدني.", { k: "نافع" }),
+  Q(2, "لماذا لُقّب عيسى بن مينا بقالون؟", "لجودة قراءته", ["لسرعة قراءته", "نسبة إلى بلده", "لطول ملازمته المسجد"], "قالون بلغة الروم معناها: جيّد.", { k: "قالون" }),
+  Q(2, "من الذي لقّبه بقالون؟", "شيخه نافع", ["ورش", "الإمام مالك", "ابن الجزري"], "لقّبه به لما أعجبته قراءته.", { k: "قالون" }),
+  Q(2, "من الراوي الآخر المشهور عن نافع؟", "ورش", ["حفص", "شعبة", "الدوري"], "حفص وشعبة يرويان عن عاصم.", { k: "نافع" }),
+  Q(3, "في أي سنة توفي قالون؟", "220 للهجرة", ["169 للهجرة", "120 للهجرة", "255 للهجرة"], "وولد سنة 120 للهجرة.", { k: "قالون" }),
+  Q(3, "في أي سنة توفي الإمام نافع؟", "169 للهجرة", ["220 للهجرة", "110 للهجرة", "197 للهجرة"], "وسنة 197 هي وفاة ورش.", { k: "نافع" }),
+  Q(3, "ما اسم ورش؟", "عثمان بن سعيد", ["عيسى بن مينا", "حفص بن سليمان", "شعبة بن عياش"], "وهو مصري رحل إلى نافع في المدينة.", { k: "نافع" }),
+  Q(2, "ما نُسب إلى الإمام القارئ يسمّى:", "قراءة", ["رواية", "طريقاً", "وجهاً"], "مثل: قراءة نافع.", { k: "مصطلح" }),
+  Q(2, "ما نُسب إلى الآخذ عن الإمام يسمّى:", "رواية", ["قراءة", "طريقاً", "وقفاً"], "مثل: رواية قالون عن نافع.", { k: "مصطلح" }),
+  Q(3, "ما نُسب إلى من أخذ عن الراوي يسمّى:", "طريقاً", ["قراءة", "رواية", "مرتبة"], "مثل: طريق أبي نشيط عن قالون.", { k: "مصطلح" }),
+  Q(2, "أي تعبير صحيح؟", "قراءة نافع برواية قالون", ["قراءة قالون برواية نافع", "رواية نافع عن قالون", "طريق نافع عن ورش"], "الإمام نافع، والراوي عنه قالون.", { k: "مصطلح" }),
+  Q(3, "حفص الذي تُنسب إليه الرواية المشهورة، عمّن يروي؟", "عاصم", ["نافع", "ابن كثير", "الكسائي"], "رواية حفص عن عاصم، ورواية قالون عن نافع.", { k: "مصطلح" }),
+  Q(3, "من ناظم «تحفة الأطفال» في التجويد؟", "الجمزوري", ["ابن الجزري", "الشاطبي", "الخاقاني"], "أما ابن الجزري فناظم «المقدمة الجزرية».", { k: "أعلام" }),
+  Q(3, "ما موضوع منظومة الشاطبية؟", "القراءات السبع", ["أحكام النون الساكنة فقط", "رسم المصحف", "عدّ الآي"], "وهي للإمام الشاطبي.", { k: "أعلام" })
+];
+
+startQuiz(bank, "tajweed-01");
+</script>
+<footer><div class="wrap">موقع علي معوال اللهم اغفر له ولوالديه ولأهله</div></footer>
+</body>
+</html>

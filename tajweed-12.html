@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أحكام الراء | علي معوال اللهم اغفر له ولوالديه ولأهله</title>
+<script src="gate.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<style>
+:root {
+  --blue: #1f4280; --blue-deep: #152f5e; --yellow: #f2c14e; --page: #f7f9fc;
+  --text: #1c2843; --soft-text: #51607d; --mark: #b5382e; --line: #e4eaf4;
+  --title-font: "Amiri", "Traditional Arabic", "Times New Roman", serif;
+  --text-font: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+  --quran-font: "Amiri", "Traditional Arabic", "Times New Roman", serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--page); color: var(--text); font-family: var(--text-font); font-size: 19px; line-height: 1.8; }
+h1, h2, h3 { font-family: var(--title-font); line-height: 1.45; margin: 0; text-wrap: balance; }
+p { margin: 0; }
+a { color: inherit; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--mark); outline-offset: 3px; }
+mark { background: none; color: var(--mark); }
+.wrap { max-width: 1080px; margin: 0 auto; padding-inline: 24px; }
+
+/* أعلى الصفحة */
+.top { background: var(--blue); color: #fff; }
+.top a:focus-visible { outline-color: var(--yellow); }
+nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding-block: 20px; }
+nav strong { font-family: var(--title-font); font-size: 30px; line-height: 1.4; }
+nav strong small { display: block; font-size: 20px; font-weight: 400; }
+nav div { display: flex; gap: 24px; }
+nav a { text-decoration: none; padding-block: 8px; }
+nav a:hover { text-decoration: underline; text-underline-offset: 6px; }
+header { padding-block: 40px 72px; }
+h1 { font-size: clamp(36px, 5.5vw, 60px); }
+header p { margin-top: 16px; font-size: 21px; max-width: 34em; color: #dbe5f5; }
+
+/* التعريفات */
+.meaning { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 48px; padding-block: 56px; }
+.meaning h2 { font-size: 31px; color: var(--blue); }
+
+/* أقسام الدرس */
+.rule { padding-block: 56px; }
+.rule .wrap { display: grid; grid-template-columns: 1fr 1.2fr; gap: 32px 56px; align-items: start; }
+.rule .wrap.one { grid-template-columns: 1fr; }
+.rule h2 { color: var(--tone); font-size: clamp(38px, 4.6vw, 52px); }
+.rule h3.sub { color: var(--tone); font-size: 32px; }
+.rule .def { margin-top: 8px; max-width: 42em; }
+.letters { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 20px 0 0; padding: 0; }
+.letters li { min-width: 48px; height: 48px; display: grid; place-items: center; border-radius: 50%; background: var(--tone); color: #fff; font-size: 24px; font-weight: 700; line-height: 1; }
+.note { margin-top: 20px; max-width: 42em; }
+.points { margin: 16px 0 0; padding-inline-start: 24px; max-width: 42em; }
+.points li { margin-top: 8px; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 48px; }
+.pair .examples, .single .examples { margin-top: 20px; }
+
+.yellow { background: #fbeecb; --tone: #7a5510; }
+.green { background: #d5eee5; --tone: #17614f; }
+.sky { background: #dbe6f9; --tone: #1f4280; }
+.sand { background: #e8e2f5; --tone: #523a80; }
+
+.examples { background: #fff; border-radius: 20px; padding: 8px 28px; }
+.examples h3 { font-family: var(--text-font); font-weight: 700; font-size: 18px; padding-block: 16px 0; color: var(--soft-text); }
+.examples dl { margin: 0; }
+.examples dl div { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding-block: 8px; }
+.examples dl div + div { border-top: 1px solid var(--line); }
+.examples dt { font-family: var(--quran-font); font-size: 44px; line-height: 1.8; }
+.examples dd { margin: 0; color: var(--soft-text); font-size: 17px; }
+.q { font-family: var(--quran-font); font-size: 32px; line-height: 1.7; white-space: nowrap; }
+
+/* الجداول */
+.scroll { overflow-x: auto; background: #fff; border-radius: 20px; padding: 8px 28px; }
+table { border-collapse: collapse; width: 100%; min-width: 620px; }
+th, td { text-align: start; vertical-align: middle; padding: 12px 0 12px 20px; }
+th { color: var(--soft-text); font-size: 17px; }
+tr + tr td { border-top: 1px solid var(--line); }
+td b { font-size: 24px; }
+
+/* صور المخارج */
+.figs { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 20px; }
+.figs.two { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+figure { margin: 0; background: #fff; border-radius: 20px; overflow: hidden; }
+figure svg { display: block; width: 100%; height: auto; font-family: var(--text-font); background: #fff; }
+.tap { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 10px; }
+.tap button { font: inherit; font-size: 26px; font-weight: 700; line-height: 1; width: 52px; height: 52px; border-radius: 50%; border: 2px solid var(--tone); background: none; color: var(--tone); cursor: pointer; }
+.tap button[aria-pressed="true"], .tap button:hover { background: var(--tone); color: #fff; }
+.say { margin-top: 10px; min-height: 3.6em; }
+.f-tongue { fill: url(#g-tongue); } .f-under { fill: url(#g-under); } .f-velum, .f-lid { fill: url(#g-velum); } .f-lipA { fill: url(#g-lipA); } .f-lipB { fill: url(#g-lipB); }
+.sh1, .sh2, .hi, .rim, .fibre, .skinTop, .buds, .mid, .glow, .mk, .air { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.sh1 { stroke: #5a1a1a; stroke-opacity: .16; stroke-width: 18; } .sh2 { stroke: #5a1a1a; stroke-opacity: .2; stroke-width: 8; }
+.hi { stroke: #ffd9d0; stroke-opacity: .55; stroke-width: 3; transform: translate(-3px, 4px); }
+.rim { stroke: #7c2f2c; stroke-width: 1.8; }
+.fibre { stroke: #7f2d2a; stroke-opacity: .38; stroke-width: 1.6; }
+.skinTop { stroke: #f3b1a7; stroke-width: 9; stroke-opacity: .85; } .buds { stroke: #c96a63; stroke-width: 3; stroke-dasharray: .1 5; }
+.mid { stroke: #9c423e; stroke-width: 4; stroke-opacity: .45; }
+.fold { fill: #efc0b5; stroke: #9a4a45; stroke-width: 1.8; }
+.area { fill: #ffd34d; fill-opacity: .42; }
+.glow { stroke: #ffe04a; stroke-width: 17; stroke-opacity: .6; } .mk { stroke: #d3170c; stroke-width: 6.5; }
+.air { stroke: #2f8fe0; stroke-width: 5; stroke-dasharray: 2 13; opacity: 0; } .air.on { animation: blow .9s linear infinite; }
+@keyframes blow { to { stroke-dashoffset: -30; } }
+figcaption { padding: 16px 24px 22px; border-top: 1px solid var(--line); }
+figcaption b { display: block; color: var(--tone); font-size: 24px; }
+.red { color: #c4261d; font-weight: 700; }
+
+/* بطاقة الحرف */
+.picker { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+.picker button { font: inherit; font-size: 24px; font-weight: 700; line-height: 1; width: 48px; height: 48px; border-radius: 50%; border: 2px solid var(--tone); background: none; color: var(--tone); cursor: pointer; }
+.picker button[aria-pressed="true"], .picker button:hover { background: var(--tone); color: #fff; }
+.card { background: #fff; border-radius: 20px; padding: 24px 28px; margin-top: 24px; display: grid; grid-template-columns: auto 1fr; gap: 8px 36px; align-items: center; }
+.card > b { font-family: var(--quran-font); font-size: 96px; line-height: 1.5; color: var(--tone); min-width: 110px; text-align: center; }
+
+/* قائمة الدروس */
+.group { padding-block: 48px; }
+.group h2 { color: var(--tone); font-size: clamp(34px, 4vw, 46px); }
+.group ol { list-style: none; margin: 20px 0 0; padding: 8px 28px; background: #fff; border-radius: 20px; }
+.group li + li { border-top: 1px solid var(--line); }
+.group li > * { display: grid; grid-template-columns: 44px 1fr auto; gap: 4px 12px; align-items: center; padding-block: 16px; text-decoration: none; }
+.group li b { color: var(--tone); font-size: 22px; }
+.group li strong { font-size: 21px; }
+.group li small { grid-column: 2; grid-row: 2; color: var(--soft-text); font-size: 17px; }
+.group li em { font-style: normal; font-weight: 700; color: var(--tone); }
+.group li a:hover strong { text-decoration: underline; text-underline-offset: 6px; }
+.group li .soon strong, .group li .soon em { color: var(--soft-text); font-weight: 400; }
+
+/* الاختبار */
+.quiz { background: var(--blue-deep); color: #fff; padding-block: 72px; text-align: center; }
+.quiz h2 { font-size: clamp(36px, 4.4vw, 50px); }
+.quiz .count { margin-top: 8px; color: #dbe5f5; }
+.quiz .prompt { margin: 20px auto 0; font-size: 23px; font-weight: 700; max-width: 32em; text-wrap: balance; }
+.quiz .word { font-family: var(--quran-font); font-size: clamp(46px, 8vw, 72px); line-height: 1.8; }
+.quiz .word mark, .review mark, .quiz button mark { color: var(--yellow); }
+.quiz .sura { color: #dbe5f5; margin-bottom: 20px; }
+.answers { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 20px; }
+.answers.long { flex-direction: column; align-items: stretch; max-width: 640px; margin-inline: auto; }
+.quiz button { font: inherit; font-weight: 700; color: #fff; background: none; border: 2px solid #8ba5d3; border-radius: 28px; padding: 10px 30px; cursor: pointer; }
+.quiz button.words { font-family: var(--quran-font); font-size: 34px; line-height: 1.7; font-weight: 400; padding-block: 2px; }
+.quiz button:hover:enabled { border-color: #fff; }
+.quiz button:focus-visible { outline-color: var(--yellow); }
+.quiz button:disabled { cursor: default; opacity: .55; }
+.quiz button.right { background: #a8dccb; border-color: #a8dccb; color: var(--blue-deep); opacity: 1; }
+.quiz button.wrong { background: #f3bfb3; border-color: #f3bfb3; color: var(--blue-deep); opacity: 1; }
+.quiz button.right mark, .quiz button.wrong mark { color: var(--mark); }
+.quiz button[aria-pressed="true"] { background: #dbe5f5; border-color: #dbe5f5; color: var(--blue-deep); }
+.quiz button.next { background: var(--yellow); border-color: var(--yellow); color: var(--blue-deep); }
+.feedback { min-height: 68px; margin: 24px auto 0; max-width: 38em; }
+.review { list-style: none; margin: 24px auto; padding: 0; max-width: 680px; text-align: right; }
+.review li { padding-block: 10px; border-top: 1px solid #36558c; }
+.review span { font-family: var(--quran-font); font-size: 30px; line-height: 1.8; margin-inline-end: 12px; }
+.quiz [hidden] { display: none; }
+
+/* الدرس السابق والتالي */
+.around { background: var(--blue-deep); color: #fff; }
+.around .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; padding-block: 24px; border-top: 1px solid #36558c; }
+footer { background: var(--blue-deep); color: #dbe5f5; padding-bottom: 32px; font-size: 17px; }
+
+@media (max-width: 860px) {
+  .meaning, .rule .wrap, .pair { grid-template-columns: 1fr; }
+  .rule { padding-block: 44px; }
+  header { padding-block: 24px 48px; }
+}
+@media (max-width: 480px) {
+  .examples, .scroll, .group ol { padding-inline: 18px; }
+  .examples dt { font-size: 38px; }
+  .card { grid-template-columns: 1fr; }
+  .group li > * { grid-template-columns: 34px 1fr; }
+  .group li em { grid-column: 2; }
+}
+/* الجداول في الهاتف: كل صف بطاقة، واسم العمود فوق محتواه */
+@media (max-width: 700px) {
+  table { min-width: 0; }
+  table, tbody, tr, td { display: block; }
+  tr:first-child, td:empty { display: none; }
+  tr { padding-block: 16px; }
+  tr + tr + tr { border-top: 1px solid var(--line); }
+  tr + tr td { border-top: 0; padding: 4px 0; }
+  td + td::before { content: attr(data-l) ": "; color: var(--soft-text); }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.def + .examples { margin-top: 1.25rem; }
+
+.snd::after { content: "\1F50A"; font-size: .85em; }
+.tap button.snd { position: relative; }
+.tap button.snd::after { position: absolute; bottom: -8px; inset-inline-end: -6px; width: 24px; height: 24px; border-radius: 50%; background: #fff; font-size: 13px; line-height: 24px; text-align: center; }
+</style>
+</head>
+<body>
+<div class="top">
+<nav class="wrap"><strong>علي معوال <small>اللهم اغفر له ولوالديه ولأهله</small></strong><div><a href="tajweed.html">دروس التجويد</a><a href="index.html">الرئيسية</a></div></nav>
+<header class="wrap"><h1>أحكام الراء</h1><p>الدرس 12 في التجويد، برواية قالون عن نافع. متى تُفخّم؟ ومتى تُرقّق؟</p></header>
+</div>
+<main>
+<div class="wrap meaning">
+  <div><h2>القاعدة العامة</h2><p>انظر إلى حركة الراء أولاً. فإن كانت ساكنة، فانظر إلى الحركة التي قبلها.</p></div>
+  <div><h2>الأصل</h2><p>الفتح والضم يفخّمان الراء، والكسر والياء الساكنة قبلها عند الوقف يرقّقانها.</p></div>
+</div>
+
+<section class="rule yellow"><div class="wrap">
+  <div>
+    <h2>متى تُفخّم؟</h2>
+    <ul class="points">
+      <li>إذا كانت <strong>مفتوحة أو مضمومة</strong>.</li>
+      <li>إذا كانت <strong>ساكنة وقبلها فتح أو ضم</strong>.</li>
+      <li>إذا كانت <strong>ساكنة وقبلها كسر عارض</strong>، كالكسر الذي يأتي مع همزة الوصل.</li>
+      <li>إذا كانت <strong>ساكنة بعد كسر، وبعدها حرف استعلاء</strong> غير مكسور في الكلمة نفسها.</li>
+    </ul>
+  </div>
+  <div class="examples"><dl><div><dt><mark>رَ</mark>بِّ</dt><dd>الفاتحة</dd></div><div><dt><mark>رُ</mark>زِقْنَا</dt><dd>البقرة</dd></div><div><dt>كَفَ<mark>رُ</mark>واْ</dt><dd>البقرة</dd></div><div><dt>اِ۪<mark>رْ</mark>تَابُواْ</dt><dd>النور</dd></div><div><dt>قِ<mark>رْ</mark>طَاسࣲ</dt><dd>الأنعام</dd></div><div><dt>لَبِالْمِ<mark>رْ</mark>صَادِ</dt><dd>الفجر</dd></div></dl></div>
+</div></section>
+
+<section class="rule green"><div class="wrap">
+  <div>
+    <h2>متى تُرقّق؟</h2>
+    <ul class="points">
+      <li>إذا كانت <strong>مكسورة</strong>، في أي موضع.</li>
+      <li>إذا كانت <strong>ساكنة وقبلها كسر أصلي</strong> متصل بها، وليس بعدها حرف استعلاء.</li>
+      <li>إذا <strong>وقفت عليها بالسكون</strong> وقبلها ياء ساكنة، أو كسر، أو ساكن قبله كسر.</li>
+    </ul>
+  </div>
+  <div class="examples"><dl><div><dt><mark>رِ</mark>زْقاࣰ</dt><dd>البقرة</dd></div><div><dt>فِ<mark>رْ</mark>عَوْنَ</dt><dd>البقرة</dd></div><div><dt>خَبِي<mark>رࣱ</mark></dt><dd>البقرة</dd></div><div><dt>حِجْ<mark>رٍ</mark></dt><dd>الفجر</dd></div></dl></div>
+</div></section>
+
+<section class="rule sky"><div class="wrap one">
+  <div><h2>الراء عند الوقف</h2><p class="def">إذا وقفت بالسكون فلا تنظر إلى حركتها في الوصل، بل إلى ما قبلها:</p></div>
+  <div class="scroll"><table>
+    <tr><th>ما قبل الراء</th><th>الحكم عند الوقف</th><th>مثال</th></tr>
+    <tr><td data-l="ما قبل الراء"><b>فتح أو ضم</b></td><td data-l="الحكم عند الوقف">تفخيم</td><td data-l="مثال"><span class="q">اَ۬لْقَمَ<mark>رُ</mark></span></td></tr>
+    <tr><td data-l="ما قبل الراء"><b>ألف أو واو</b></td><td data-l="الحكم عند الوقف">تفخيم</td><td data-l="مثال"><span class="q">اُ۬لنَّا<mark>رِ</mark></span></td></tr>
+    <tr><td data-l="ما قبل الراء"><b>ساكن قبله فتح أو ضم</b></td><td data-l="الحكم عند الوقف">تفخيم</td><td data-l="مثال"><span class="q">اِ۬لْقَدْ<mark>رِ</mark></span></td></tr>
+    <tr><td data-l="ما قبل الراء"><b>كسر</b></td><td data-l="الحكم عند الوقف">ترقيق</td><td data-l="مثال"><span class="q">مُنْهَمِ<mark>رࣲ</mark></span></td></tr>
+    <tr><td data-l="ما قبل الراء"><b>ياء ساكنة</b></td><td data-l="الحكم عند الوقف">ترقيق</td><td data-l="مثال"><span class="q">قَدِي<mark>رࣱ</mark></span></td></tr>
+    <tr><td data-l="ما قبل الراء"><b>ساكن قبله كسر</b></td><td data-l="الحكم عند الوقف">ترقيق</td><td data-l="مثال"><span class="q">حِجْ<mark>رٍ</mark></span></td></tr>
+  </table></div>
+  <p class="note">وإذا وقفت بالرَّوم عاملتها كحالها في الوصل، لأن بعض الحركة باقٍ.</p>
+</div></section>
+
+<section class="rule sand"><div class="wrap one">
+  <div>
+    <h2>كلمات فيها وجهان</h2>
+    <ul class="points">
+      <li><span class="q">فِ<mark>رْ</mark>قࣲ</span> في سورة الشعراء: التفخيم لأجل القاف، والترقيق لأن القاف مكسورة.</li>
+      <li>«مِصْر» و«الْقِطْر» عند الوقف: لأن الساكن قبل الراء حرف استعلاء. والمختار في «مصر» التفخيم، وفي «القطر» الترقيق.</li>
+    </ul>
+    <p class="note">ولا يرقّق قالون الراء المفتوحة أو المضمومة في نحو «خَبِيراً» و«الذِّكْرُ» وصلاً، فذلك من رواية ورش.</p>
+  </div>
+</div></section>
+
+<section class="quiz" id="quiz"><div class="wrap">
+<h2>اختبر نفسك</h2>
+<p class="count" id="count"></p>
+<div class="answers" id="levels" role="group" aria-label="مستوى الأسئلة"></div>
+<p class="count" id="left"></p>
+<p class="prompt" id="prompt"></p>
+<p class="word" id="word"></p>
+<p class="sura" id="sura"></p>
+<div class="answers" id="answers"></div>
+<p class="feedback" id="feedback" aria-live="polite"></p>
+<ul class="review" id="review" hidden></ul>
+<button class="next" id="next" hidden>السؤال التالي</button>
+</div></section>
+<div class="around"><div class="wrap"><a href="tajweed-11.html">الدرس السابق: التفخيم والترقيق</a><a href="tajweed-13.html">الدرس التالي: المتماثلان والمتجانسان والمتقاربان</a></div></div>
+</main>
+<script>
+const RA = [
+["اَ۬لْفَجْ[رِ]",2,"ر","F"],
+["اَ۬لْأَمْ[رُ]",2,"ر","F"],
+["اِ۬لْكُفْ[رِ]",3,"ر","F"],
+["وَالْبَحْ[رِ]",6,"ر","F"],
+["وَالْأَمْ[رُ]",7,"ر","F"],
+["بِالْكُفْ[رِ]",9,"ر","F"],
+["أَجْ[رٍ]",10,"ر","F"],
+["اِ۬لْبَحْ[رِ]",18,"ر","F"],
+["شَهْ[رࣱ]",34,"ر","F"],
+["اَ۬لدَّهْ[رُ]",45,"ر","F"],
+["اِ۬لْحَشْ[رِ]",59,"ر","F"],
+["صُفْ[رࣱ]",77,"ر","F"],
+["وَالْفَجْ[رِ]",89,"ر","F"],
+["عَشْ[رࣲ]",89,"ر","F"],
+["وَالْوَتْ[رِ]",89,"ر","F"],
+["اِ۬لْقَدْ[رِ]",97,"ر","F"],
+["أَمْ[رࣲ]",97,"ر","F"],
+["بِالصَّبْ[رِ]",103,"ر","F"],
+["اَ۬لْأَنْهَٰ[رُ]",2,"ر","F"],
+["أُخَ[رَ]",2,"ر","F"],
+["أَنصَا[رٍ]",2,"ر","F"],
+["اِ۬لْمُنكَ[رِ]",3,"ر","F"],
+["لِلْأَبْرَا[رِ]",3,"ر","F"],
+["اُ۬لدَّا[رِ]",6,"ر","F"],
+["كَفُو[رࣱ]",11,"ر","F"],
+["بِالنَّهَا[رِ]",13,"ر","F"],
+["اَ۬لْقَرَا[رُ]",14,"ر","F"],
+["اَ۬لدِّيَا[رِ]",17,"ر","F"],
+["وَالْمُعْتَ[رَّ]",22,"ر","F"],
+["نُو[رࣲ]",24,"ر","F"],
+["اَ۬لشَّكُو[رُ]",34,"ر","F"],
+["كَالْفُجَّا[رِ]",38,"ر","F"],
+["لِلْقَمَ[رِ]",41,"ر","F"],
+["مَنشُو[رࣲ]",52,"ر","F"],
+["وَسُعُ[رٍ]",54,"ر","F"],
+["اِ۬لزُّبُ[رِ]",54,"ر","F"],
+["مُسْتَطَ[رٌ]",54,"ر","F"],
+["تَفُو[رُ]",67,"ر","F"],
+["وَقَدَّ[رَ]",74,"ر","F"],
+["تَذَ[رُ]",74,"ر","F"],
+["اَ۬لْكُبَ[رِ]",74,"ر","F"],
+["وَأَخَّ[رَ]",75,"ر","F"],
+["اِ۬لسِّحْ[رُ]",10,"ر","K"],
+["اَ۬لذِّكْ[رَ]",15,"ر","K"],
+["ذِكْ[رࣱ]",38,"ر","K"],
+["حِجْ[رٍ]",89,"ر","K"],
+["اِ۬لْأٓخِ[رِ]",2,"ر","K"],
+["عَاقِ[رࣱ]",3,"ر","K"],
+["وَيَقْدِ[رُ]",13,"ر","K"],
+["سَٰحِ[رࣲ]",20,"ر","K"],
+["شَاعِ[رࣱ]",21,"ر","K"],
+["يَنتَظِ[رُ]",33,"ر","K"],
+["وَازْدُجِ[رَ]",54,"ر","K"],
+["مُنْهَمِ[رࣲ]",54,"ر","K"],
+["قُدِ[رَ]",54,"ر","K"],
+["كُفِ[رَ]",54,"ر","K"],
+["مُدَّكِ[رࣲ]",54,"ر","K"],
+["مُنقَعِ[رࣲ]",54,"ر","K"],
+["اُ۬لْأَشِ[رُ]",54,"ر","K"],
+["اِ۬لْمُحْتَظِ[رِ]",54,"ر","K"],
+["مُقْتَدِ[رٍ]",54,"ر","K"],
+["مُنتَصِ[رࣱ]",54,"ر","K"],
+["اُ۬لْمُتَكَبِّ[رُ]",59,"ر","K"],
+["اُ۬لْمُصَوِّ[رُ]",59,"ر","K"],
+["اَ۬لْمُدَّثِّ[رُ]",74,"ر","K"],
+["تَسْتَكْثِ[رُ]",74,"ر","K"],
+["لَقَادِ[رࣱ]",86,"ر","K"],
+["نَاصِ[رࣲ]",86,"ر","K"],
+["مُذَكِّ[رࣱ]",88,"ر","K"],
+["بِمُصَيْطِ[رٍ]",88,"ر","K"],
+["قَدِي[رࣱ]",2,"ر","K"],
+["خَيْ[رٌ]",2,"ر","K"],
+["بَصِي[رࣱ]",2,"ر","K"],
+["كَبِي[رࣱ]",2,"ر","K"],
+["اَ۬لْخَيْ[رُ]",3,"ر","K"],
+["اِ۬لْمُنِي[رِ]",3,"ر","K"],
+["اُ۬لْخَبِي[رُ]",6,"ر","K"],
+["نَذِي[رࣱ]",7,"ر","K"],
+["اُ۬لدَّوَآئِ[رَ]",9,"ر","K"],
+["تَخْسِي[رࣲ]",11,"ر","K"],
+["يَسِي[رࣱ]",12,"ر","K"],
+["اُ۬لْبَصِي[رُ]",17,"ر","K"],
+["بَصَآئِ[رَ]",17,"ر","K"],
+["وَالطَّيْ[رَ]",21,"ر","K"],
+["مُنِي[رࣲ]",22,"ر","K"],
+["حَرِي[رࣱ]",22,"ر","K"],
+["لَقَدِي[رٌ]",22,"ر","K"],
+["اُ۬لْكَبِي[رُ]",22,"ر","K"],
+["قَوَارِي[رَ]",27,"ر","K"],
+["اُ۬لْقَدِي[رُ]",30,"ر","K"],
+["اَ۬لسَّيْ[رَ]",34,"ر","K"],
+["قِطْمِي[رٍ]",35,"ر","K"],
+["حَسِي[رࣱ]",67,"ر","K"],
+["اَ۬لسَّرَآئِ[رُ]",86,"ر","K"],
+["فَا[رْ]هَبُونِ",2,"ر","a"],
+["وَا[رْ]كَعُواْ",2,"ر","a"],
+["وَا[رْ]حَمْنَا",2,"ر","a"],
+["وَا[رْ]كَعِے",3,"ر","a"],
+["فَا[رْ]زُقُوهُم",4,"ر","a"],
+["اِ۪[رْ]تَبْتُمْ",5,"ر","a"],
+["وَا[رْ]تَابَتْ",9,"ر","a"],
+["اَ۪[رْ]كَبُواْ",11,"ر","a"],
+["وَا[رْ]تَقِبُواْ",11,"ر","a"],
+["اَ۪[رْ]جِعْ",12,"ر","a"],
+["فَا[رْ]تَدَّ",12,"ر","a"],
+["وَا[رْ]زُقْهُم",14,"ر","a"],
+["فَا[رْ]تَدَّا",18,"ر","a"],
+["وَا[رْ]جِعُواْ",21,"ر","a"],
+["اِ۪[رْ]تَضَىٰ",21,"ر","a"],
+["اِ۪[رْ]جِعُونِ",23,"ر","a"],
+["وَا[رْ]حَمْ",23,"ر","a"],
+["اِ۪[رْ]تَابُواْ",24,"ر","a"],
+["وَا[رْ]جُواْ",29,"ر","a"],
+["اُ۟[رْ]كُضْ",38,"ر","a"],
+["فَا[رْ]تَقِبْ",44,"ر","a"],
+["فَا[رْ]تَقِبْهُمْ",54,"ر","a"],
+["وَا[رْ]تَبْتُمْ",57,"ر","a"],
+["اُ۪[رْ]جِعِے",89,"ر","a"],
+["كَفَ[رُ]واْ",2,"ر","d"],
+["بَصِي[رُ]ۢ",2,"ر","d"],
+["وَكُفْ[رُ]ۢ",2,"ر","d"],
+["يُصَوِّ[رُ]كُمْ",3,"ر","d"],
+["فَانظُ[رُ]واْ",3,"ر","d"],
+["[رُ]دُّواْ",4,"ر","d"],
+["تَحْرِي[رُ]",5,"ر","d"],
+["تَسْتَكْبِ[رُ]ونَ",6,"ر","d"],
+["فَعَقَ[رُ]واْ",7,"ر","d"],
+["صَٰبِ[رُ]ونَ",8,"ر","d"],
+["جُ[رُ]فٍ",9,"ر","d"],
+["تَسْخَ[رُ]واْ",11,"ر","d"],
+["اَ۬لْبَشِي[رُ]",12,"ر","d"],
+["اَ۬لنَّذِي[رُ]",15,"ر","d"],
+["[رُ]قُودࣱ",18,"ر","d"],
+["فَيَذَ[رُ]هَا",20,"ر","d"],
+["تَجْـَٔ[رُ]واْ",23,"ر","d"],
+["ءَٰا۬شْكُ[رُ]",27,"ر","d"],
+["اُ۬لْفِرَا[رُ]",33,"ر","d"],
+["تَسَوَّ[رُ]واْ",38,"ر","d"],
+["يَغْفِ[رُ]ونَ",42,"ر","d"],
+["وَالْمَحْ[رُ]ومِ",51,"ر","d"],
+["وَتَفَاخُ[رُ]ۢ",57,"ر","d"],
+["مُنفَطِ[رُ]ۢ",73,"ر","d"],
+["اِ۬ل[رَّ]حْمَٰنِ",1,"ر","f"],
+["اَ۬لْحِجَا[رَ]ةِ",2,"ر","f"],
+["اُ۬لْيُسْ[رَ]",2,"ر","f"],
+["لِلْفُقَ[رَ]آءِ",2,"ر","f"],
+["اِ۬لسَّ[رَّ]آءِ",3,"ر","f"],
+["اِ۬لضَّ[رَ]رِ",4,"ر","f"],
+["اُ۬ل[رَّ]ٰزِقِينَ",5,"ر","f"],
+["وَأَبْصَٰ[رَ]هُمْ",6,"ر","f"],
+["وَالْجَ[رَ]ادَ",7,"ر","f"],
+["غَيْ[رَ]كُمْ",9,"ر","f"],
+["[رَ]سُولُهُمْ",10,"ر","f"],
+["يَٰبُشْ[رَ]ٰيَ",12,"ر","f"],
+["أَشْ[رَ]كْتُمُونِ",14,"ر","f"],
+["صَ[رَّ]فْنَا",17,"ر","f"],
+["اِ۪مْ[رَ]أَتِے",19,"ر","f"],
+["كُفْ[رَ]انَ",21,"ر","f"],
+["مَطَ[رَ]",25,"ر","f"],
+["سَٰحِ[رَ]ٰنِ",28,"ر","f"],
+["أَجْ[رَ]مْنَا",34,"ر","f"],
+["اَ۬ل[رَّ]شَادِ",40,"ر","f"],
+["اُ۬لزُّ[رَّ]اعَ",48,"ر","f"],
+["وَ[رَ]هْبَانِيَّةً",57,"ر","f"],
+["تَيَسَّ[رَ]",73,"ر","f"],
+["اُ۪نكَدَ[رَ]تْ",81,"ر","f"],
+["قِ[رْ]طَاسࣲ",6,"ر","i"],
+["وَإِ[رْ]صَاداࣰ",9,"ر","i"],
+["فِ[رْ]قَةࣲ",9,"ر","i"],
+["مِ[رْ]صَاداࣰ",78,"ر","i"],
+["لَبِالْمِ[رْ]صَادِ",89,"ر","i"],
+["غَيْ[رِ]",1,"ر","k"],
+["فَفَ[رِ]يقاࣰ",2,"ر","k"],
+["يُ[رِ]يدُ",2,"ر","k"],
+["يُخْ[رِ]جُونَهُم",2,"ر","k"],
+["أُخْ[رِ]جَتْ",3,"ر","k"],
+["وَيُ[رِ]يدُ",4,"ر","k"],
+["طَ[رِ]يقَ",4,"ر","k"],
+["مُعْ[رِ]ضِينَ",6,"ر","k"],
+["[رِ]سَٰلَٰتِهِۦ",6,"ر","k"],
+["حَٰشِ[رِ]ينَ",7,"ر","k"],
+["فَشَ[رِّ]دْ",8,"ر","k"],
+["أَنذِ[رِ]",10,"ر","k"],
+["بِمَكْ[رِ]هِنَّ",12,"ر","k"],
+["تُ[رِ]يحُونَ",16,"ر","k"],
+["وَأَخْ[رِ]جْنِے",17,"ر","k"],
+["[رِ]كْزاَۢ",19,"ر","k"],
+["مَ[رِ]يدࣲ",22,"ر","k"],
+["اَ۪صْ[رِ]فْ",25,"ر","k"],
+["اَ۬لْمُنتَصِ[رِ]ينَ",28,"ر","k"],
+["أَكْثَ[رِ]هِمْ",36,"ر","k"],
+["أَمْ[رِ]يَ",40,"ر","k"],
+["قَ[رِ]ينُهُۥ",50,"ر","k"],
+["جُدُ[رِ]ۢ",59,"ر","k"],
+["وَاذْكُ[رِ]",73,"ر","k"],
+["ءَٰا۬نذَ[رْ]تَهُمْ",2,"ر","n"],
+["أَ[رْ]سَلْنَٰكَ",2,"ر","n"],
+["حَ[رْ]ثَكُمْ",2,"ر","n"],
+["تَ[رْ]تَابُواْ",2,"ر","n"],
+["بِقُ[رْ]بَانࣲ",3,"ر","n"],
+["قُ[رْ]بَاناࣰ",5,"ر","n"],
+["فَذَ[رْ]هُمْ",6,"ر","n"],
+["فَأَ[رْ]سِلْ",7,"ر","n"],
+["فَيَ[رْ]كُمَهُۥ",8,"ر","n"],
+["يَ[رْ]غَبُواْ",9,"ر","n"],
+["أَ[رْ]سِلْهُ",12,"ر","n"],
+["طَ[رْ]فُهُمْ",14,"ر","n"],
+["تَ[رْ]كَنُ",17,"ر","n"],
+["عَ[رْ]ضاً",18,"ر","n"],
+["تَ[رْ]كُضُواْ",21,"ر","n"],
+["غَ[رْ]بِيَّةࣲ",24,"ر","n"],
+["نَنظُ[رْ]",27,"ر","n"],
+["يَ[رْ]بُواْ",30,"ر","n"],
+["قَدَّ[رْ]نَٰهُ",36,"ر","n"],
+["يَغْرُ[رْ]كَ",40,"ر","n"],
+["يَتَغَيَّ[رْ]",47,"ر","n"],
+["كَعَ[رْ]ضِ",57,"ر","n"],
+["أَ[رْ]جَآئِهَا",69,"ر","n"],
+["يَ[رْ]كَعُونَ",77,"ر","n"],
+["تُنذِ[رْ]هُمْ",2,"ر","y"],
+["وَنُكَفِّ[رْ]",2,"ر","y"],
+["فَبَشِّ[رْ]هُم",3,"ر","y"],
+["اَ۪غْفِ[رْ]",3,"ر","y"],
+["نُكَفِّ[رْ]",4,"ر","y"],
+["شِ[رْ]عَةࣰ",5,"ر","y"],
+["وَذَكِّ[رْ]",6,"ر","y"],
+["أَنظِ[رْ]نِے",7,"ر","y"],
+["فَأَمْطِ[رْ]",8,"ر","y"],
+["تَسْتَغْفِ[رْ]",9,"ر","y"],
+["فَاصْبِ[رْ]",11,"ر","y"],
+["وَذَكِّ[رْ]هُم",14,"ر","y"],
+["وَكَبِّ[رْ]هُ",17,"ر","y"],
+["اُ۬لْفِ[رْ]دَوْسِ",18,"ر","y"],
+["وِ[رْ]داࣰ",19,"ر","y"],
+["اِ۬لْإِ[رْ]بَةِ",24,"ر","y"],
+["وَفِ[رْ]عَوْنَ",28,"ر","y"],
+["اَ۬لشِّ[رْ]كَ",31,"ر","y"],
+["شِ[رْ]كࣲ",34,"ر","y"],
+["ذُكِّ[رْ]تُم",36,"ر","y"],
+["فَبَشِّ[رْ]",39,"ر","y"],
+["فَاسْتَغْفِ[رْ]",48,"ر","y"],
+["يُكَفِّ[رْ]",65,"ر","y"],
+["فَأَنذِ[رْ]",74,"ر","y"]
+];
+
+/* أدوات مشتركة لبناء أسئلة الدروس من 9 إلى 26 */
+const R = (d, t, a, wrong, e, more) => Q(d, t, a, wrong, e, { k: "قاعدة", ...more });
+/* سؤال عن حكم كل كلمة: label يربط رمز الحكم باسمه */
+const kinds = (list, ask, label, why, d = 1, tag = "") => {
+  const all = [...new Set(Object.values(label))];
+  return list.filter(x => label[x[3]]).map((x, i) => {
+    const a = label[x[3]];
+    return Q(typeof d === "function" ? d(x, i) : d, ask, a, all.filter(o => o !== a), typeof why === "function" ? why(x) : why[x[3]], { w: x[0], s: x[1], f: all, k: tag + x[3] });
+  });
+};
+/* يحذف أي سؤال مكرّر */
+const uniq = list => { const had = new Set(); return list.filter(q => { const id = q.t + "|" + (q.w || [...q.o].sort().join("/")); return !had.has(id) && had.add(id); }); };
+
+/* نظام الاختبار المشترك بين كل الدروس */
+const SURAS = "الفاتحة,البقرة,آل عمران,النساء,المائدة,الأنعام,الأعراف,الأنفال,التوبة,يونس,هود,يوسف,الرعد,إبراهيم,الحجر,النحل,الإسراء,الكهف,مريم,طه,الأنبياء,الحج,المؤمنون,النور,الفرقان,الشعراء,النمل,القصص,العنكبوت,الروم,لقمان,السجدة,الأحزاب,سبأ,فاطر,يس,الصافات,ص,الزمر,غافر,فصلت,الشورى,الزخرف,الدخان,الجاثية,الأحقاف,محمد,الفتح,الحجرات,ق,الذاريات,الطور,النجم,القمر,الرحمن,الواقعة,الحديد,المجادلة,الحشر,الممتحنة,الصف,الجمعة,المنافقون,التغابن,الطلاق,التحريم,الملك,القلم,الحاقة,المعارج,نوح,الجن,المزمل,المدثر,القيامة,الإنسان,المرسلات,النبأ,النازعات,عبس,التكوير,الانفطار,المطففين,الانشقاق,البروج,الطارق,الأعلى,الغاشية,الفجر,البلد,الشمس,الليل,الضحى,الشرح,التين,العلق,القدر,البينة,الزلزلة,العاديات,القارعة,التكاثر,العصر,الهمزة,الفيل,قريش,الماعون,الكوثر,الكافرون,النصر,المسد,الإخلاص,الفلق,الناس".split(",");
+const NAMES = { "ء": "الهمزة", "ه": "الهاء", "ع": "العين", "ح": "الحاء", "غ": "الغين", "خ": "الخاء", "ي": "الياء", "ر": "الراء", "م": "الميم", "ل": "اللام", "و": "الواو", "ن": "النون", "ب": "الباء", "ص": "الصاد", "ذ": "الذال", "ث": "الثاء", "ك": "الكاف", "ج": "الجيم", "ش": "الشين", "ق": "القاف", "س": "السين", "د": "الدال", "ط": "الطاء", "ز": "الزاي", "ف": "الفاء", "ت": "التاء", "ض": "الضاد", "ظ": "الظاء" };
+const LEVELS = ["", "سهل", "متوسط", "صعب"];
+const get = id => document.getElementById(id);
+
+/* سؤال واحد: t نص السؤال، w الكلمة، s رقم السورة، a الجواب، o الاختيارات، e الشرح، d المستوى، k الباب، f ترتيب ثابت */
+const Q = (d, t, a, wrong, e, more) => ({ d, t, a, o: [a, ...wrong], e, w: "", s: 0, k: a, ...more });
+
+/* أسئلة "أي كلمة فيها كذا؟": كل كلمة تكون جواباً مرة واحدة، مع كلمات من أحكام أخرى */
+function chooser(items, classOf, ask, why, count, level) {
+  const groups = {}, out = [];
+  for (const x of items) (groups[classOf(x)] ??= []).push(x);
+  const kinds = Object.keys(groups), per = Math.ceil(count / kinds.length);
+  for (let i = 0; i < count; i++) {
+    const k = kinds[i % kinds.length], j = Math.floor(i / kinds.length), g = groups[k];
+    if (j >= g.length) continue;
+    const right = g[Math.floor(j * g.length / Math.min(per, g.length))], others = kinds.filter(x => x !== k);
+    const wrong = [0, 1, 2].map(n => { const h = groups[others[(i + n) % others.length]]; return h[Math.floor((i * .618 + n * .37) % 1 * h.length)][0]; });
+    out.push(Q(level, ask(k), right[0], [...new Set(wrong)].filter(w => w !== right[0]), `${why(right)} (سورة ${SURAS[right[1] - 1]})`, { k, words: true }));
+  }
+  return out;
+}
+
+const shuffle = list => {
+  const a = [...list];
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+};
+
+/* يلوّن ما بين القوسين [ ] */
+function paint(el, text) {
+  el.replaceChildren(...text.split(/(\[[^\]]+\])/).filter(Boolean).map(p => {
+    if (p[0] !== "[") return p;
+    const m = document.createElement("mark"); m.textContent = p.slice(1, -1); return m;
+  }));
+}
+
+function startQuiz(all, slug) {
+  /* نفس السؤال على نفس الكلمة لا يأتي إلا مرة واحدة، ولو اختلف الحرف الملوّن */
+  const once = new Set(), bank = all.filter(q => { const id = q.t + "|" + (q.w.replace(/[[\]]/g, "") || [...q.o].sort().join("/")); return !once.has(id) && once.add(id); });
+  const key = `seen-${slug}-${bank.length}`;
+  let seen = new Set(), level = 0, round = [], at = 0, score = 0, mistakes = [];
+  try { seen = new Set(JSON.parse(localStorage.getItem(key) || "[]")); } catch { }
+  const save = () => { try { localStorage.setItem(key, JSON.stringify([...seen])); } catch { } };
+  const left = () => bank.map((q, i) => i).filter(i => !seen.has(i) && (!level || bank[i].d === level));
+
+  function button(text, action, cls) {
+    const b = document.createElement("button");
+    paint(b, text); b.onclick = () => action(b); if (cls) b.className = cls;
+    return b;
+  }
+
+  /* يختار أسئلة جديدة متنوعة: من كل مستوى ومن كل باب، بلا تكرار */
+  function pick(n) {
+    const out = [], words = new Set();
+    const share = level ? [[level, n]] : [[1, Math.round(n * .35)], [2, Math.round(n * .35)], [3, n]];
+    const draw = (pool, max) => {
+      const groups = {};
+      shuffle(pool).forEach(i => (groups[bank[i].k] ??= []).push(i));
+      let lists = shuffle(Object.values(groups)), taken = 0;
+      while (lists.length && taken < max && out.length < n) {
+        for (const l of lists) {
+          if (taken >= max || out.length >= n) break;
+          const i = l.pop(), w = bank[i].w;
+          if (w && words.has(w)) continue;
+          if (w) words.add(w);
+          out.push(i); taken++;
+        }
+        lists = lists.filter(l => l.length);
+      }
+    };
+    const pool = left();
+    for (const [d, max] of share) draw(pool.filter(i => bank[i].d === d), max);
+    if (out.length < n) { const have = new Set(out); draw(pool.filter(i => !have.has(i)), n); }
+    return shuffle(out);
+  }
+
+  function clear() {
+    for (const id of ["prompt", "word", "sura", "feedback"]) get(id).textContent = "";
+    get("next").hidden = true; get("review").hidden = true; get("levels").hidden = true;
+    get("answers").className = "answers";
+  }
+
+  function menu() {
+    const n = left().length;
+    get("levels").hidden = false;
+    get("levels").replaceChildren(...["متنوّع", "سهل", "متوسط", "صعب"].map((name, i) => {
+      const b = button(name, () => { level = i; menu(); });
+      b.setAttribute("aria-pressed", level === i); return b;
+    }));
+    get("left").textContent = n ? `أسئلة جديدة لم تجب عنها بعد: ${n}` : "أجبت عن كل أسئلة هذا المستوى. ما شاء الله!";
+    get("answers").className = "answers";
+    get("answers").replaceChildren(...(n
+      ? [10, 50].filter((x, i) => !i || n > 10).map(x => button(x === 10 ? `${Math.min(10, n)} أسئلة` : `${Math.min(50, n)} سؤالاً`, () => begin(x), "next"))
+      : [button("ابدأ البنك من جديد", () => { bank.forEach((q, i) => { if (!level || q.d === level) seen.delete(i); }); save(); menu(); }, "next")]));
+  }
+
+  function begin(n) { round = pick(n); at = 0; score = 0; mistakes = []; get("left").textContent = ""; show(); }
+
+  function show() {
+    const q = bank[round[at]];
+    clear();
+    get("count").textContent = `السؤال ${at + 1} من ${round.length} (${LEVELS[q.d]}). الإجابات الصحيحة: ${score}`;
+    get("prompt").textContent = q.t;
+    paint(get("word"), q.w);
+    get("sura").textContent = q.s ? `سورة ${SURAS[q.s - 1]}` : "";
+    get("answers").className = "answers" + (!q.words && q.o.some(o => o.length > 24) ? " long" : "");
+    get("answers").replaceChildren(...(q.f || shuffle(q.o)).map(o => {
+      const b = button(o, () => check(b, o), q.words ? "words" : ""); b.dataset.o = o; return b;
+    }));
+  }
+
+  function check(b, o) {
+    const q = bank[round[at]], ok = o === q.a;
+    seen.add(round[at]); save();
+    if (ok) score++; else { mistakes.push(q); b.classList.add("wrong"); }
+    for (const x of get("answers").children) { x.disabled = true; if (x.dataset.o === q.a) x.classList.add("right"); }
+    get("feedback").textContent = (ok ? "أحسنت! " : q.words ? "" : `الجواب الصحيح: ${q.a}. `) + q.e;
+    get("next").textContent = at + 1 < round.length ? "السؤال التالي" : "النتيجة";
+    get("next").hidden = false; get("next").focus({ preventScroll: true });
+  }
+
+  function result() {
+    clear();
+    get("count").textContent = "نتيجتك";
+    get("word").textContent = `${score} من ${round.length}`;
+    get("feedback").textContent = mistakes.length ? "راجع هذه الأسئلة، ثم اطلب أسئلة جديدة:" : "ما شاء الله! أجبت عن كل الأسئلة إجابة صحيحة. اطلب المزيد:";
+    get("review").replaceChildren(...mistakes.map(q => {
+      const li = document.createElement("li");
+      if (q.w || q.words) { const s = document.createElement("span"); paint(s, q.w || q.a); li.append(s); }
+      li.append(q.words ? `${q.t} ${q.e}` : q.w ? `${q.a}. ${q.e}` : `${q.t} ${q.a}.`);
+      return li;
+    }));
+    get("review").hidden = !mistakes.length;
+    menu();
+  }
+
+  get("next").onclick = () => { at++; if (at < round.length) show(); else result(); };
+  clear();
+  get("count").textContent = `عدد أسئلة هذا الدرس: ${bank.length}، وهي متدرّجة من السهل إلى الصعب، ولا يتكرّر عليك سؤال أجبت عنه.`;
+  menu();
+  window.quizBank = bank;
+}
+
+const RN = { t: "مفخّمة", q: "مرقّقة" };
+const heavy = "fdnaiF", RWHY = { f: "الراء مفتوحة.", d: "الراء مضمومة.", k: "الراء مكسورة.", n: "الراء ساكنة وقبلها فتح أو ضم.", y: "الراء ساكنة وقبلها كسر أصلي، وليس بعدها حرف استعلاء.", a: "الراء ساكنة وقبلها همزة وصل، فالكسر الذي قبلها عارض.", i: "الراء ساكنة بعد كسر، وبعدها حرف استعلاء غير مكسور في الكلمة نفسها.", Fv: "قبل الراء الموقوف عليها فتح أو ضم أو ألف أو واو.", Fs: "قبل الراء ساكن قبله فتح أو ضم.", Kv: "قبل الراء الموقوف عليها كسر.", Ks: "قبل الراء ساكن قبله كسر.", Ky: "قبل الراء الموقوف عليها ياء ساكنة." };
+const SHORT = { f: "مفتوحة", d: "مضمومة", k: "مكسورة", n: "ساكنة بعد فتح أو ضم", y: "ساكنة بعد كسر أصلي", a: "ساكنة بعد همزة وصل", i: "ساكنة بعد كسر وبعدها حرف استعلاء" };
+const before = w => { const p = w.split("[")[0]; return /يْ?$/.test(p) ? "y" : /ْ$/.test(p) ? "s" : "v"; };
+const vow = RA.map(x => [x[0], x[1], "FK".includes(x[3]) ? x[3] + before(x[0]) : x[3], heavy.includes(x[3][0]) ? "t" : "q"]);
+const inWord = vow.filter(x => !/^[FK]/.test(x[2])), atStop = vow.filter(x => /^[FK]/.test(x[2])), whyR = x => RWHY[x[2]];
+const bank = uniq([
+  ...kinds(inWord, "ما حكم الراء الملوّنة؟", RN, whyR, x => "fdk".includes(x[2]) ? 1 : "ny".includes(x[2]) ? 2 : 3),
+  ...kinds(atStop, "إذا وقفت على هذه الكلمة بالسكون، فما حكم الراء؟", RN, whyR, x => /[sy]/.test(x[2]) ? 3 : 2, "و"),
+  ...chooser(inWord, x => x[3], k => `في أي كلمة الراء ${RN[k]}؟`, whyR, 50, 2),
+  ...chooser(RA.filter(x => SHORT[x[3]]), x => x[3], k => `في أي كلمة الراء ${SHORT[k]}؟`, x => RWHY[x[3]], 28, 3),
+  R(1, "ما حكم الراء المكسورة؟", "الترقيق دائماً", ["التفخيم دائماً", "الوجهان", "بحسب ما قبلها"], "مثل: رِزْقاً."),
+  R(1, "ما حكم الراء المفتوحة عند قالون؟", "التفخيم دائماً", ["الترقيق دائماً", "الترقيق إذا سبقها كسر", "الوجهان"], "أما ترقيقها بعد الكسر والياء فمن رواية ورش."),
+  R(2, "لماذا فُخّمت الراء في «قِرْطَاس» مع أن قبلها كسراً؟", "لأن بعدها حرف استعلاء في الكلمة نفسها", ["لأن الكسر عارض", "لأنها مفتوحة", "لأن بعدها ألفاً"], "والطاء من أقوى حروف الاستعلاء."),
+  R(2, "لماذا فُخّمت الراء في «أَمِ ارْتَابُوا»؟", "لأن الكسر قبلها عارض", ["لأن بعدها حرف استعلاء", "لأنها مضمومة", "لأن بعدها تاء"], "الكسر جاء للتخلّص من التقاء الساكنين."),
+  R(3, "ما الوجهان في «فِرْقٍ» في سورة الشعراء؟", "التفخيم والترقيق", ["الإظهار والإدغام", "القصر والتوسط", "الفتح والإمالة"], "القاف حرف استعلاء، لكنه مكسور فضعف أثره."),
+  R(3, "لماذا رُقّقت الراء في «فَاصْبِرْ صَبْراً» مع أن بعدها صاداً؟", "لأن الصاد في كلمة أخرى", ["لأن الصاد مرقّقة", "لأن الراء مكسورة", "لأن الكسر عارض"], "يشترط أن يكون حرف الاستعلاء في الكلمة نفسها."),
+  R(2, "كيف نقف على راء «خَيْر»؟", "بالترقيق", ["بالتفخيم", "بالوجهين", "بالإمالة"], "قبلها ياء ساكنة."),
+  R(2, "كيف نقف على راء «الْقَدْر»؟", "بالتفخيم", ["بالترقيق", "بالوجهين", "بالإمالة"], "قبلها ساكن، وقبله فتح."),
+  R(3, "ما المختار عند الوقف على «مِصْر»؟", "التفخيم", ["الترقيق", "الإمالة", "لا يوقف عليها"], "نظراً إلى حالها في الوصل، فهي مفتوحة."),
+  R(3, "وقف القارئ بالرَّوم على راء مكسورة. ما حكمها؟", "الترقيق، كحالها في الوصل", ["التفخيم دائماً", "تُدغم", "بحسب ما قبلها"], "لأن الرَّوم بعض الحركة، فكأنها موصولة.")
+]);
+
+startQuiz(bank, "tajweed-12");
+</script>
+<footer><div class="wrap">موقع علي معوال اللهم اغفر له ولوالديه ولأهله</div></footer>
+</body>
+</html>

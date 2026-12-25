@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>موقع علي معوال اللهم اغفر له ولوالديه ولأهله</title>
+  <!-- القفل: من لم يسجّل يذهب إلى صفحة التسجيل -->
+  <script src="gate.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+
+  <!-- ===== الشكل ===== -->
+  <style>
+    :root {
+      --blue: #1f4280;        /* اللون الأساسي */
+      --blue-deep: #152f5e;
+      --yellow: #f2c14e;      /* لون الأزرار */
+      --shade: #102018;       /* اللون الغامق فوق الصورة */
+      --page: #f7f9fc;
+      --text: #1c2843;
+      --soft-text: #51607d;
+      --title-font: "Amiri", "Traditional Arabic", "Times New Roman", serif;
+      --text-font: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--text);
+      font-family: var(--text-font);
+      font-size: 19px;
+      line-height: 1.8;
+    }
+
+    h1, h2, h3 { font-family: var(--title-font); line-height: 1.45; margin: 0; text-wrap: balance; }
+    p { margin: 0; }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid var(--yellow); outline-offset: 4px; }
+
+    .wrap { max-width: 1080px; margin: 0 auto; padding-inline: 24px; }
+
+    /* أعلى الصفحة */
+    .top { position: relative; isolation: isolate; overflow: hidden; background: var(--shade); color: #fff; display: flex; flex-direction: column; min-height: clamp(600px, 50vw, 820px); }
+    .photo { position: absolute; inset: 0 auto 0 0; width: 78%; z-index: -1; }
+    .photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 30% 60%; }
+    .photo::after { content: ""; position: absolute; inset: 0; background:
+      linear-gradient(to bottom, rgb(16 32 24 / .5), rgb(16 32 24 / 0) 18%),
+      linear-gradient(to left, var(--shade), rgb(16 32 24 / .88) 14%, rgb(16 32 24 / .7) 22%, rgb(16 32 24 / 0) 36%); }
+
+    nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding-block: 20px; }
+    nav strong { font-family: var(--title-font); font-size: 30px; line-height: 1.4; }
+    nav strong small { display: block; font-size: 20px; font-weight: 400; }
+    nav div { display: flex; gap: 24px; }
+    nav a { text-decoration: none; padding-block: 8px; }
+    nav a:hover { text-decoration: underline; text-underline-offset: 6px; }
+
+    .top .wrap { width: 100%; max-width: 1320px; }
+    .top nav { justify-content: flex-start; column-gap: 40px; text-shadow: 0 1px 5px rgb(0 0 0 / .7); }
+    .hero { flex: 1; display: flex; align-items: center; padding-block: 32px 72px; }
+    .hero > div { width: 35%; }
+    .hero h1 { font-size: clamp(40px, 4.6vw, 66px); }
+    .hero p { font-size: 20px; margin-top: 16px; color: #ece7da; }
+
+    .buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+    .button { text-decoration: none; font-weight: 700; padding: 12px 28px; border-radius: 999px; border: 2px solid var(--yellow); }
+    .button.full { background: var(--yellow); color: var(--blue-deep); }
+    .button:hover { background: #fff; border-color: #fff; color: var(--blue-deep); }
+
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+    /* الأقسام */
+    .part { padding-block: 80px; }
+    .part h2 { font-size: clamp(36px, 4.4vw, 50px); color: var(--blue); }
+    .part .intro { margin-top: 12px; max-width: 36em; color: var(--soft-text); }
+
+    .hadith { margin: 0;background: #fff; border-radius: 20px; padding: 40px 32px; text-align: center; }
+    .hadith p { font-family: var(--title-font); font-size: clamp(28px, 4vw, 42px); line-height: 1.6; color: var(--blue); }
+    .hadith cite { display: block; margin-top: 8px; font-style: normal; color: var(--soft-text); }
+
+    .white { background: #fff; }
+    .tiles { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; margin-top: 36px; }
+    .tiles > * { grid-column: span 2; }
+    .tiles > a { grid-column: span 3; }
+    .tiles > a.wide { grid-column: span 6; min-height: 0; }
+    .tile { border-radius: 20px; padding: 24px; min-height: 230px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
+    .tile b { color: var(--tone); font-family: var(--title-font); font-size: 46px; line-height: 1.3; }
+    .tile h3 { font-size: 27px; }
+    .tile p { font-size: 18px; line-height: 1.6; }
+    a.tile { text-decoration: none; }
+    a.tile:hover { background: #bfe4d7; }
+    a.tile.yellow:hover { background: #f6e0a6; }
+    a.tile.sky:hover { background: #c6d7f4; }
+    a.tile.sand:hover { background: #d9cff0; }
+    a.tile:focus-visible { outline-color: var(--blue); }
+    .tile .go { font-weight: 700; text-decoration: underline; text-underline-offset: 6px; margin-top: 8px; }
+    .yellow { background: #fbeecb; --tone: #7a5510; }
+    .green { background: #d5eee5; --tone: #17614f; }
+    .sky { background: #dbe6f9; --tone: #1f4280; }
+    .sand { background: #e8e2f5; --tone: #523a80; }
+
+    .steps { list-style: none; counter-reset: step; margin: 36px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+    .steps li { counter-increment: step; }
+    .steps li::before { content: counter(step); display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: var(--blue); color: #fff; font-weight: 700; font-size: 22px; margin-bottom: 16px; }
+    .steps h3 { font-size: 30px; }
+    .steps p { color: var(--soft-text); margin-top: 4px; }
+
+    .about { background: var(--blue-deep); color: #fff; }
+    .about h2 { color: #fff; }
+    .about p { margin-top: 16px; font-size: 21px; max-width: 34em; color: #dbe5f5; }
+
+    footer { background: var(--blue-deep); color: #dbe5f5; padding-block: 0 32px; font-size: 17px; }
+
+    @media (max-width: 1000px) {
+      .top { min-height: 0; }
+      .photo { position: relative; order: 1; aspect-ratio: 4 / 3; max-height: 460px; width: 100%; }
+      .photo img { object-position: 36% 60%; }
+      .photo::after { background: linear-gradient(to top, var(--shade), rgb(16 32 24 / 0) 30%); }
+      .hero { order: 2; padding-block: 8px 48px; }
+      .hero > div { width: 100%; }
+      .top nav { justify-content: space-between; }
+    }
+    @media (max-width: 860px) {
+      .tiles > *, .tiles > a { grid-column: span 6; min-height: 0; }
+      .steps { grid-template-columns: 1fr; }
+      .part { padding-block: 56px; }
+    }
+    @media (max-width: 480px) {
+      .tile { min-height: 180px; padding: 18px; }
+      .tile b { font-size: 36px; }
+    }
+  </style>
+</head>
+
+<!-- ===== المحتوى ===== -->
+<body>
+
+  <div class="top">
+    <!-- صورة الحلقة -->
+    <div class="photo"><img src="halaqa.jpg" width="1280" height="720" alt="شيخ يعلّم طالباً القرآن في حلقة داخل المسجد"></div>
+    <nav class="wrap">
+      <strong>علي معوال <small>اللهم اغفر له ولوالديه ولأهله</small></strong>
+      <div>
+        <a href="#learn">الدروس</a>
+        <a href="#how">الطريقة</a>
+        <a href="#about">من أنا</a>
+      </div>
+    </nav>
+
+    <header class="hero wrap">
+      <div>
+        <!-- العنوان الكبير -->
+        <h1>تعلّم القرآن، خطوة بخطوة</h1>
+        <!-- الجملة اللي تحت العنوان -->
+        <p>السلام عليكم ورحمة الله. هنا نتعلّم معاً تلاوة القرآن الكريم وتجويده وحفظه، برواية قالون عن نافع، من البداية وبهدوء.</p>
+        <div class="buttons">
+          <a class="button full" href="#learn">ابدأ التعلّم</a>
+          <a class="button" href="#how">كيف نتعلّم؟</a>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <main>
+    <!-- الحديث -->
+    <section class="part">
+      <div class="wrap">
+        <blockquote class="hadith">
+          <p>«خيركم من تعلّم القرآن وعلّمه»</p>
+          <cite>حديث شريف، رواه البخاري</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- الدروس -->
+    <section class="part white" id="learn">
+      <div class="wrap">
+        <h2>ماذا نتعلّم هنا؟</h2>
+        <p class="intro">التجويد كامل، ومعه المتون التي يحفظها طالب العلم، وتفسير القرآن الكريم، ثم التلقين والحفظ والتسميع على الشيخ مباشرة.</p>
+        <div class="tiles">
+          <a class="tile green" href="tajweed.html"><b>أتقن</b><div><h3>التجويد</h3><p>26 درساً مرتّبة، مع بنك أسئلة</p><p class="go">افتح قائمة الدروس</p></div></a>
+          <a class="tile yellow" href="mutun.html"><b>سمّع</b><div><h3>المتون</h3><p>التحفة والجزرية والشاطبية، والأربعون والأصول واللامية</p><p class="go">افتح المتون</p></div></a>
+          <a class="tile sand" href="tafsir.html"><b>تدبّر</b><div><h3>تفسير القرآن الكريم</h3><p>كل سورة وحدها: تفسير آية تختارها، أو السورة كاملة</p><p class="go">اختر السورة</p></div></a>
+          <a class="tile sky" href="talqin.html"><b>تلقين وحفظ وتسميع</b><div><h3>مع الشيخ عبر واتساب</h3><p class="go">ادخل من هنا</p></div></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- الطريقة -->
+    <section class="part" id="how">
+      <div class="wrap">
+        <h2>كيف نتعلّم؟</h2>
+        <ol class="steps">
+          <li><h3>استمع</h3><p>اسمع الآية من قارئ متقن أكثر من مرة.</p></li>
+          <li><h3>ردّد</h3><p>اقرأها بصوتك حتى تستقيم على لسانك.</p></li>
+          <li><h3>ثبّت</h3><p>راجعها في يومك، واقرأ بها في صلاتك.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="part about" id="about">
+      <div class="wrap">
+        <h2>من أنا</h2>
+        <p>أنا علي معوال، حافظ لكتاب الله، وأعلّم القرآن منذ سنة 2020. أنشأت هذا الموقع لأعين كل من يريد أن يتعلّم القرآن الكريم. نبدأ بالقليل، ونداوم عليه.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap">موقع علي معوال اللهم اغفر له ولوالديه ولأهله</div></footer>
+
+</body>
+</html>

@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الأربعون النووية | علي معوال اللهم اغفر له ولوالديه ولأهله</title>
+<script src="gate.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<style>
+:root {
+  --blue: #1f4280; --blue-deep: #152f5e; --yellow: #f2c14e; --page: #f7f9fc;
+  --text: #1c2843; --soft-text: #51607d; --mark: #b5382e; --line: #e4eaf4;
+  --title-font: "Amiri", "Traditional Arabic", "Times New Roman", serif;
+  --text-font: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+  --quran-font: "Amiri", "Traditional Arabic", "Times New Roman", serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--page); color: var(--text); font-family: var(--text-font); font-size: 19px; line-height: 1.8; }
+h1, h2, h3 { font-family: var(--title-font); line-height: 1.45; margin: 0; text-wrap: balance; }
+p { margin: 0; }
+a { color: inherit; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--mark); outline-offset: 3px; }
+mark { background: none; color: var(--mark); }
+.wrap { max-width: 1080px; margin: 0 auto; padding-inline: 24px; }
+
+/* أعلى الصفحة */
+.top { background: var(--blue); color: #fff; }
+.top a:focus-visible { outline-color: var(--yellow); }
+nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding-block: 20px; }
+nav strong { font-family: var(--title-font); font-size: 30px; line-height: 1.4; }
+nav strong small { display: block; font-size: 20px; font-weight: 400; }
+nav div { display: flex; gap: 24px; }
+nav a { text-decoration: none; padding-block: 8px; }
+nav a:hover { text-decoration: underline; text-underline-offset: 6px; }
+header { padding-block: 40px 72px; }
+h1 { font-size: clamp(36px, 5.5vw, 60px); }
+header p { margin-top: 16px; font-size: 21px; max-width: 34em; color: #dbe5f5; }
+
+/* التعريفات */
+.meaning { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 48px; padding-block: 56px; }
+.meaning h2 { font-size: 31px; color: var(--blue); }
+
+/* أقسام الدرس */
+.rule { padding-block: 56px; }
+.rule .wrap { display: grid; grid-template-columns: 1fr 1.2fr; gap: 32px 56px; align-items: start; }
+.rule .wrap.one { grid-template-columns: 1fr; }
+.rule h2 { color: var(--tone); font-size: clamp(38px, 4.6vw, 52px); }
+.rule h3.sub { color: var(--tone); font-size: 32px; }
+.rule .def { margin-top: 8px; max-width: 42em; }
+.letters { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 20px 0 0; padding: 0; }
+.letters li { min-width: 48px; height: 48px; display: grid; place-items: center; border-radius: 50%; background: var(--tone); color: #fff; font-size: 24px; font-weight: 700; line-height: 1; }
+.note { margin-top: 20px; max-width: 42em; }
+.points { margin: 16px 0 0; padding-inline-start: 24px; max-width: 42em; }
+.points li { margin-top: 8px; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 48px; }
+.pair .examples, .single .examples { margin-top: 20px; }
+
+.yellow { background: #fbeecb; --tone: #7a5510; }
+.green { background: #d5eee5; --tone: #17614f; }
+.sky { background: #dbe6f9; --tone: #1f4280; }
+.sand { background: #e8e2f5; --tone: #523a80; }
+
+.examples { background: #fff; border-radius: 20px; padding: 8px 28px; }
+.examples h3 { font-family: var(--text-font); font-weight: 700; font-size: 18px; padding-block: 16px 0; color: var(--soft-text); }
+.examples dl { margin: 0; }
+.examples dl div { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding-block: 8px; }
+.examples dl div + div { border-top: 1px solid var(--line); }
+.examples dt { font-family: var(--quran-font); font-size: 44px; line-height: 1.8; }
+.examples dd { margin: 0; color: var(--soft-text); font-size: 17px; }
+.q { font-family: var(--quran-font); font-size: 32px; line-height: 1.7; white-space: nowrap; }
+
+/* الجداول */
+.scroll { overflow-x: auto; background: #fff; border-radius: 20px; padding: 8px 28px; }
+table { border-collapse: collapse; width: 100%; min-width: 620px; }
+th, td { text-align: start; vertical-align: middle; padding: 12px 0 12px 20px; }
+th { color: var(--soft-text); font-size: 17px; }
+tr + tr td { border-top: 1px solid var(--line); }
+td b { font-size: 24px; }
+
+/* صور المخارج */
+.figs { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 20px; }
+.figs.two { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+figure { margin: 0; background: #fff; border-radius: 20px; overflow: hidden; }
+figure svg { display: block; width: 100%; height: auto; font-family: var(--text-font); background: #fff; }
+.tap { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 10px; }
+.tap button { font: inherit; font-size: 26px; font-weight: 700; line-height: 1; width: 52px; height: 52px; border-radius: 50%; border: 2px solid var(--tone); background: none; color: var(--tone); cursor: pointer; }
+.tap button[aria-pressed="true"], .tap button:hover { background: var(--tone); color: #fff; }
+.say { margin-top: 10px; min-height: 3.6em; }
+.f-tongue { fill: url(#g-tongue); } .f-under { fill: url(#g-under); } .f-velum, .f-lid { fill: url(#g-velum); } .f-lipA { fill: url(#g-lipA); } .f-lipB { fill: url(#g-lipB); }
+.sh1, .sh2, .hi, .rim, .fibre, .skinTop, .buds, .mid, .glow, .mk, .air { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.sh1 { stroke: #5a1a1a; stroke-opacity: .16; stroke-width: 18; } .sh2 { stroke: #5a1a1a; stroke-opacity: .2; stroke-width: 8; }
+.hi { stroke: #ffd9d0; stroke-opacity: .55; stroke-width: 3; transform: translate(-3px, 4px); }
+.rim { stroke: #7c2f2c; stroke-width: 1.8; }
+.fibre { stroke: #7f2d2a; stroke-opacity: .38; stroke-width: 1.6; }
+.skinTop { stroke: #f3b1a7; stroke-width: 9; stroke-opacity: .85; } .buds { stroke: #c96a63; stroke-width: 3; stroke-dasharray: .1 5; }
+.mid { stroke: #9c423e; stroke-width: 4; stroke-opacity: .45; }
+.fold { fill: #efc0b5; stroke: #9a4a45; stroke-width: 1.8; }
+.area { fill: #ffd34d; fill-opacity: .42; }
+.glow { stroke: #ffe04a; stroke-width: 17; stroke-opacity: .6; } .mk { stroke: #d3170c; stroke-width: 6.5; }
+.air { stroke: #2f8fe0; stroke-width: 5; stroke-dasharray: 2 13; opacity: 0; } .air.on { animation: blow .9s linear infinite; }
+@keyframes blow { to { stroke-dashoffset: -30; } }
+figcaption { padding: 16px 24px 22px; border-top: 1px solid var(--line); }
+figcaption b { display: block; color: var(--tone); font-size: 24px; }
+.red { color: #c4261d; font-weight: 700; }
+
+/* بطاقة الحرف */
+.picker { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+.picker button { font: inherit; font-size: 24px; font-weight: 700; line-height: 1; width: 48px; height: 48px; border-radius: 50%; border: 2px solid var(--tone); background: none; color: var(--tone); cursor: pointer; }
+.picker button[aria-pressed="true"], .picker button:hover { background: var(--tone); color: #fff; }
+.card { background: #fff; border-radius: 20px; padding: 24px 28px; margin-top: 24px; display: grid; grid-template-columns: auto 1fr; gap: 8px 36px; align-items: center; }
+.card > b { font-family: var(--quran-font); font-size: 96px; line-height: 1.5; color: var(--tone); min-width: 110px; text-align: center; }
+
+/* قائمة الدروس */
+.group { padding-block: 48px; }
+.group h2 { color: var(--tone); font-size: clamp(34px, 4vw, 46px); }
+.group ol { list-style: none; margin: 20px 0 0; padding: 8px 28px; background: #fff; border-radius: 20px; }
+.group li + li { border-top: 1px solid var(--line); }
+.group li > * { display: grid; grid-template-columns: 44px 1fr auto; gap: 4px 12px; align-items: center; padding-block: 16px; text-decoration: none; }
+.group li b { color: var(--tone); font-size: 22px; }
+.group li strong { font-size: 21px; }
+.group li small { grid-column: 2; grid-row: 2; color: var(--soft-text); font-size: 17px; }
+.group li em { font-style: normal; font-weight: 700; color: var(--tone); }
+.group li a:hover strong { text-decoration: underline; text-underline-offset: 6px; }
+.group li .soon strong, .group li .soon em { color: var(--soft-text); font-weight: 400; }
+
+/* الاختبار */
+.quiz { background: var(--blue-deep); color: #fff; padding-block: 72px; text-align: center; }
+.quiz h2 { font-size: clamp(36px, 4.4vw, 50px); }
+.quiz .count { margin-top: 8px; color: #dbe5f5; }
+.quiz .prompt { margin: 20px auto 0; font-size: 23px; font-weight: 700; max-width: 32em; text-wrap: balance; }
+.quiz .word { font-family: var(--quran-font); font-size: clamp(46px, 8vw, 72px); line-height: 1.8; }
+.quiz .word mark, .review mark, .quiz button mark { color: var(--yellow); }
+.quiz .sura { color: #dbe5f5; margin-bottom: 20px; }
+.answers { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 20px; }
+.answers.long { flex-direction: column; align-items: stretch; max-width: 640px; margin-inline: auto; }
+.quiz button { font: inherit; font-weight: 700; color: #fff; background: none; border: 2px solid #8ba5d3; border-radius: 28px; padding: 10px 30px; cursor: pointer; }
+.quiz button.words { font-family: var(--quran-font); font-size: 34px; line-height: 1.7; font-weight: 400; padding-block: 2px; }
+.quiz button:hover:enabled { border-color: #fff; }
+.quiz button:focus-visible { outline-color: var(--yellow); }
+.quiz button:disabled { cursor: default; opacity: .55; }
+.quiz button.right { background: #a8dccb; border-color: #a8dccb; color: var(--blue-deep); opacity: 1; }
+.quiz button.wrong { background: #f3bfb3; border-color: #f3bfb3; color: var(--blue-deep); opacity: 1; }
+.quiz button.right mark, .quiz button.wrong mark { color: var(--mark); }
+.quiz button[aria-pressed="true"] { background: #dbe5f5; border-color: #dbe5f5; color: var(--blue-deep); }
+.quiz button.next { background: var(--yellow); border-color: var(--yellow); color: var(--blue-deep); }
+.feedback { min-height: 68px; margin: 24px auto 0; max-width: 38em; }
+.review { list-style: none; margin: 24px auto; padding: 0; max-width: 680px; text-align: right; }
+.review li { padding-block: 10px; border-top: 1px solid #36558c; }
+.review span { font-family: var(--quran-font); font-size: 30px; line-height: 1.8; margin-inline-end: 12px; }
+.quiz [hidden] { display: none; }
+
+/* الدرس السابق والتالي */
+.around { background: var(--blue-deep); color: #fff; }
+.around .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; padding-block: 24px; border-top: 1px solid #36558c; }
+footer { background: var(--blue-deep); color: #dbe5f5; padding-bottom: 32px; font-size: 17px; }
+
+@media (max-width: 860px) {
+  .meaning, .rule .wrap, .pair { grid-template-columns: 1fr; }
+  .rule { padding-block: 44px; }
+  header { padding-block: 24px 48px; }
+}
+@media (max-width: 480px) {
+  .examples, .scroll, .group ol { padding-inline: 18px; }
+  .examples dt { font-size: 38px; }
+  .card { grid-template-columns: 1fr; }
+  .group li > * { grid-template-columns: 34px 1fr; }
+  .group li em { grid-column: 2; }
+}
+/* الجداول في الهاتف: كل صف بطاقة، واسم العمود فوق محتواه */
+@media (max-width: 700px) {
+  table { min-width: 0; }
+  table, tbody, tr, td { display: block; }
+  tr:first-child, td:empty { display: none; }
+  tr { padding-block: 16px; }
+  tr + tr + tr { border-top: 1px solid var(--line); }
+  tr + tr td { border-top: 0; padding: 4px 0; }
+  td + td::before { content: attr(data-l) ": "; color: var(--soft-text); }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.def + .examples { margin-top: 1.25rem; }
+
+.snd::after { content: "\1F50A"; font-size: .85em; }
+.tap button.snd { position: relative; }
+.tap button.snd::after { position: absolute; bottom: -8px; inset-inline-end: -6px; width: 24px; height: 24px; border-radius: 50%; background: #fff; font-size: 13px; line-height: 24px; text-align: center; }
+
+
+/* صفحات المتون */
+[hidden] { display: none !important; }
+.tools { position: sticky; top: 0; z-index: 2; background: #fff; border-bottom: 1px solid var(--line); padding-block: 12px; }
+.tools .wrap:first-child { display: flex; flex-wrap: wrap; align-items: end; gap: 10px 14px; }
+.tools label { display: grid; font-size: 15px; line-height: 1.5; color: var(--soft-text); flex: 1 1 200px; min-width: 0; }
+.tools select, .tools input, .tools button, .jump { font: inherit; font-size: 18px; line-height: 1.5; height: 46px; border: 2px solid var(--blue); border-radius: 14px; padding: 0 14px; background: #fff; color: var(--text); width: 100%; min-width: 0; }
+.tools button, .jump { width: auto; font-weight: 700; color: var(--blue); cursor: pointer; display: inline-grid; place-items: center; text-decoration: none; }
+.tools button[aria-pressed="true"], .tools button:hover, .jump:hover { background: var(--blue); color: #fff; }
+.tools :focus-visible { outline: 3px solid var(--mark); outline-offset: 2px; }
+.status { color: var(--soft-text); font-size: 17px; }
+.status:not(:empty) { padding-top: 6px; }
+.matn .rule, .hadith, .quiz { scroll-margin-top: 90px; }
+.matn .rule .wrap.one { gap: 0; }
+.matn .rule h2 { font-size: clamp(30px, 3.8vw, 42px); }
+.see { justify-self: start; margin-top: 6px; color: var(--tone); font-weight: 700; text-underline-offset: 6px; }
+
+/* الأبيات */
+.bayts { list-style: none; margin: 20px 0 0; padding: 8px 24px; background: #fff; border-radius: 20px; }
+.bayts li { display: grid; grid-template-columns: 52px 1fr 1fr; gap: 0 20px; align-items: baseline; padding-block: 6px; }
+.bayts li + li { border-top: 1px solid var(--line); }
+.bayts i, .hadith i { font-style: normal; font-size: 17px; font-weight: 700; color: var(--tone); }
+.bayts span { font-family: var(--quran-font); font-size: 27px; line-height: 2; }
+.hiding .hide:not(.shown) { color: transparent; background: var(--line); border-radius: 12px; cursor: pointer; user-select: none; }
+.hiding .hide:not(.shown) * { color: transparent; }
+.hiding .hide:not(.shown):hover { background: #d3dcec; }
+.hiding .hide:focus-visible { outline: 3px solid var(--mark); outline-offset: 2px; }
+
+/* الأحاديث */
+.hadiths { padding-block: 48px; display: grid; gap: 20px; }
+.hadith { --tone: #17614f; background: #fff; border-radius: 20px; padding: 24px 32px; }
+.hadith h2 { color: var(--tone); font-size: 31px; display: flex; gap: 14px; align-items: center; }
+.hadith h2 i { font-family: var(--text-font); min-width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; background: #d5eee5; line-height: 1; flex: none; }
+.hadith .hide { font-family: var(--quran-font); font-size: 27px; line-height: 2.05; margin-top: 12px; }
+.hadith .isnad { color: var(--soft-text); }
+.hadith .from { margin-top: 10px; color: var(--soft-text); font-size: 18px; }
+
+/* الأصول الثلاثة */
+.rule .one > p { margin-top: 14px; max-width: 46em; font-size: 20px; }
+.aya { font-family: var(--quran-font); font-size: 26px; line-height: 1.95; color: var(--tone); }
+.rule small { color: var(--soft-text); font-size: 16px; }
+
+/* اختبار المتن: العبارات أطول من كلمات التجويد */
+.matn .quiz .word { font-size: clamp(27px, 4vw, 38px); }
+.matn .quiz button.words { font-size: 25px; line-height: 1.8; }
+.matn .answers:has(.words) { flex-direction: column; align-items: stretch; max-width: 640px; margin-inline: auto; }
+.matn .review span { font-size: 25px; }
+
+@media (max-width: 860px) {
+  .bayts { padding-inline: 16px; }
+  .bayts li { grid-template-columns: 38px 1fr; padding-block: 10px; }
+  .bayts span { font-size: 25px; line-height: 1.9; }
+  .bayts span + span { grid-column: 2; padding-inline-start: 18px; }
+}
+@media (max-width: 600px) {
+  .tools { position: static; }
+  .tools label { flex-basis: 100%; }
+  .hadith { padding: 20px; }
+  .hadith .hide { font-size: 25px; }
+  .matn .rule, .hadith, .quiz { scroll-margin-top: 0; }
+}
+
+.credit { color: var(--soft-text); font-size: 17px; padding-block: 20px; }
+
+/* الاستماع */
+.play { font-family: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif; cursor: pointer; border: 0; background: none; color: var(--tone); font-size: 17px; font-weight: 700; line-height: 1; padding: 8px 0; display: inline-flex; align-items: center; gap: 7px; border-radius: 10px; }
+.play::before { content: ""; width: 28px; height: 28px; flex: none; border-radius: 50%; background: var(--tone) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28' fill='white'%3E%3Cpath d='M11 8.2v11.6l9-5.8z'/%3E%3C/svg%3E") center / 28px; }
+.play.on::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28' fill='white'%3E%3Cpath d='M9.5 8.5h3.2v11H9.5zM15.3 8.5h3.2v11h-3.2z'/%3E%3C/svg%3E"); }
+.play:focus-visible, .hear:focus-visible { outline: 3px solid var(--tone); outline-offset: 2px; }
+.bayts li:has(.play) { grid-template-columns: 66px 1fr 1fr; }
+.now, .hadith.now { background: #fff3cf; box-shadow: 0 0 0 8px #fff3cf; border-radius: 6px; }
+.play.wide { margin-inline-start: auto; font-size: 18px; border: 2px solid var(--tone); border-radius: 999px; padding: 6px 16px 6px 12px; }
+.rule .one > p:has(.play) { max-width: none; }
+.rule .one > p .play { margin-inline-end: 10px; }
+.hear { justify-self: start; font: inherit; font-weight: 700; cursor: pointer; margin-top: 12px; border: 2px solid var(--tone); border-radius: 999px; background: none; color: var(--tone); padding: 6px 22px; }
+.hear:hover { background: var(--tone); color: #fff; }
+.player { position: sticky; bottom: 0; z-index: 3; background: #102018; color: #fff; padding-block: 10px; }
+.player .row { display: flex; align-items: center; gap: 10px; }
+.player button { font: inherit; font-weight: 700; cursor: pointer; border: 2px solid #6f8a7c; border-radius: 999px; background: none; color: #fff; height: 46px; padding: 0 20px; line-height: 1; }
+.player button:hover { border-color: #fff; }
+.player :focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
+.player .main { background: var(--yellow); border-color: var(--yellow); color: var(--blue-deep); min-width: 108px; }
+.player .step { width: 46px; padding: 0; display: grid; place-items: center; flex: none; }
+.player .step::before { content: ""; border: 8px solid transparent; border-inline-start: 0; border-inline-end: 12px solid #fff; }
+.player #fore::before { transform: scaleX(-1); }
+.player #where { flex: 1; min-width: 0; }
+.player #said { font-size: 16px; color: #cfe0d6; }
+.player #said:not(:empty) { padding-top: 4px; }
+.opts { display: flex; flex-wrap: wrap; align-items: end; gap: 12px 20px; padding-top: 12px; }
+.opts label { font-size: 15px; line-height: 1.5; color: #cfe0d6; display: grid; }
+.opts input[type="number"], .opts select { font: inherit; font-size: 18px; height: 44px; border: 0; border-radius: 12px; padding: 0 12px; background: #fff; color: var(--text); }
+.opts input[type="number"] { width: 92px; }
+.opts .span { display: flex; align-items: end; gap: 10px; }
+.opts .tick { display: flex; align-items: center; gap: 10px; font-size: 17px; height: 44px; color: #fff; cursor: pointer; }
+.opts .tick input { width: 22px; height: 22px; accent-color: var(--yellow); }
+@media (max-width: 860px) { .bayts li:has(.play) { grid-template-columns: 60px 1fr; } }
+@media (max-width: 600px) { .player button { padding: 0 14px; } .player .main { min-width: 88px; } .player #where { font-size: 16px; line-height: 1.4; } .hadith h2:has(.wide) { flex-wrap: wrap; } }</style>
+</head>
+<body>
+<div class="top">
+<nav class="wrap"><strong>علي معوال <small>اللهم اغفر له ولوالديه ولأهله</small></strong><div><a href="mutun.html">المتون</a><a href="index.html">الرئيسية</a></div></nav>
+<header class="wrap"><h1>الأربعون النووية</h1><p>جمعها الإمام النووي، المتوفى سنة 676 هـ، وعددها اثنان وأربعون حديثاً، عليها مدار كثير من أحكام الدين.</p></header>
+</div>
+<main class="matn">
+<div class="tools"><div class="wrap"><label>انتقل إلى<select id="go"><option value="b1">1. الأعمال بالنيّات</option><option value="b2">2. الإسلام والإيمان والإحسان</option><option value="b3">3. أركان الإسلام</option><option value="b4">4. خلق الإنسان وخاتمته</option><option value="b5">5. ردّ البدع</option><option value="b6">6. الحلال بيّن والحرام بيّن</option><option value="b7">7. الدين النصيحة</option><option value="b8">8. حرمة دم المسلم وماله</option><option value="b9">9. الأخذ بما يُستطاع</option><option value="b10">10. الكسب الطيّب وإجابة الدعاء</option><option value="b11">11. ترك الشبهات</option><option value="b12">12. ترك ما لا يعني</option><option value="b13">13. محبة الخير للناس</option><option value="b14">14. متى يحلّ دم المسلم</option><option value="b15">15. قول الخير وإكرام الجار والضيف</option><option value="b16">16. النهي عن الغضب</option><option value="b17">17. الإحسان في كل شيء</option><option value="b18">18. التقوى وحسن الخلق</option><option value="b19">19. احفظ الله يحفظك</option><option value="b20">20. الحياء</option><option value="b21">21. الإيمان والاستقامة</option><option value="b22">22. طريق الجنة</option><option value="b23">23. الطهور شطر الإيمان</option><option value="b24">24. تحريم الظلم</option><option value="b25">25. كثرة أبواب الصدقة</option><option value="b26">26. على كل سلامى صدقة</option><option value="b27">27. البرّ والإثم</option><option value="b28">28. لزوم السنة</option><option value="b29">29. أبواب الخير وحفظ اللسان</option><option value="b30">30. الفرائض والحدود</option><option value="b31">31. الزهد في الدنيا</option><option value="b32">32. لا ضرر ولا ضرار</option><option value="b33">33. البيّنة على المدّعي</option><option value="b34">34. تغيير المنكر</option><option value="b35">35. أخوّة المسلمين</option><option value="b36">36. قضاء الحوائج وطلب العلم</option><option value="b37">37. كتابة الحسنات والسيئات</option><option value="b38">38. أولياء الله</option><option value="b39">39. التجاوز عن الخطأ والنسيان</option><option value="b40">40. كن في الدنيا كأنك غريب</option><option value="b41">41. اتباع ما جاء به النبي ﷺ</option><option value="b42">42. سعة مغفرة الله</option></select></label><label>ابحث<input id="find" type="search" placeholder="اكتب كلمة من المتن"></label><button id="hide" aria-pressed="false">أخفِ نص الحديث</button><a class="jump" href="#quiz">الاختبار</a></div><p class="wrap status" id="status" role="status"></p></div>
+<div class="wrap hadiths">
+<article class="hadith" id="b1" data-title="الأعمال بالنيّات" data-narrator="عمر بن الخطاب" data-source="البخاري ومسلم"><h2><i>1</i>الأعمال بالنيّات<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَمِيرِ المُؤْمِنِينَ أَبِي حَفْصٍ عُمَرَ بْنِ الخَطّابِ (رضي الله عنه) قالَ: سَمِعْت رَسُولَ اللَّهِ ﷺ يَقُولُ:</span> إنَّما الأَعْمالُ بِالنِّيّاتِ، وَإِنَّما لِكُلِّ امْرِئٍ ما نَوَى، فَمَنْ كانَتْ هِجْرَتُهُ إلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كانَتْ هِجْرَتُهُ لِدُنْيا يُصِيبُها أَوْ امْرَأَةٍ يَنْكِحُها فَهِجْرَتُهُ إلَى ما هاجَرَ إلَيْهِ.</p>
+<p class="from">رَواهُ إِماما المُحَدِّثِينَ أَبُو عَبْدِ اللهِ مُحَمَّدُ بنُ إِسْماعِيل بن إِبْراهِيم بن المُغِيرَة بن بَرْدِزبَه البُخارِيُّ الجُعْفِيُّ، وَأَبُو الحُسَيْنِ مُسْلِمٌ بنُ الحَجّاج بن مُسْلِم القُشَيْرِيُّ النَّيْسابُورِيُّ رَضِيَ اللهُ عَنْهُما فِي «صَحِيحَيْهِما» اللذِينِ هُما أَصَحُّ الكُتُبِ المُصَنَّفَةِ</p>
+</article>
+<article class="hadith" id="b2" data-title="الإسلام والإيمان والإحسان" data-narrator="عمر بن الخطاب" data-source="مسلم"><h2><i>2</i>الإسلام والإيمان والإحسان<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ عُمَرَ (رضي الله عنه) أَيْضًا قالَ:</span> بَيْنَما نَحْنُ جُلُوسٌ عِنْدَ رَسُولِ اللَّهِ ﷺ ذاتَ يَوْمٍ، إذْ طَلَعَ عَلَيْنا رَجُلٌ شَدِيدُ بَياضِ الثِّيابِ، شَدِيدُ سَوادِ الشَّعْرِ، لا يُرَى عَلَيْهِ أَثَرُ السَّفَرِ، وَلا يَعْرِفُهُ مِنّا أَحَدٌ. حَتَّى جَلَسَ إلَى النَّبِيِّ ﷺ. فَأَسْنَدَ رُكْبَتَيْهِ إلَى رُكْبَتَيْهِ، وَوَضَعَ كَفَّيْهِ عَلَى فَخِذَيْهِ، وَقالَ: يا مُحَمَّدُ أَخْبِرْنِي عَنْ الإِسْلامِ. فَقالَ رَسُولُ اللَّهِ ﷺ الإِسْلامُ أَنْ تَشْهَدَ أَنْ لا إلَهَ إلّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَتُقِيمَ الصَّلاةَ، وَتُؤْتِيَ الزَّكاةَ، وَتَصُومَ رَمَضانَ، وَتَحُجَّ البَيْتَ إنْ اسْتَطَعْت إلَيْهِ سَبِيلًا. قالَ: صَدَقْت. فَعَجِبْنا لَهُ يَسْأَلُهُ وَيُصَدِّقُهُ! قالَ: فَأَخْبِرْنِي عَنْ الإِيمانِ. قالَ: أَنْ تُؤْمِنَ بِاللَّهِ وَمَلائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ والْيَوْمِ الآخِرِ، وَتُؤْمِنَ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ. قالَ: صَدَقْت. قالَ: فَأَخْبِرْنِي عَنْ الإِحْسانِ. قالَ: أَنْ تَعْبُدَ اللَّهَ كَأَنَّك تَراهُ، فَإِنْ لَمْ تَكُنْ تَراهُ فَإِنَّهُ يَراك. قالَ: فَأَخْبِرْنِي عَنْ السّاعَةِ. قالَ: ما المَسْئُولُ عَنْها بِأَعْلَمَ مِنْ السّائِلِ. قالَ: فَأَخْبِرْنِي عَنْ أَماراتِها؟ قالَ: أَنْ تَلِدَ الأَمَةُ رَبَّتَها، وَأَنْ تَرَى الحُفاةَ العُراةَ العالَةَ رِعاءَ الشّاءِ يَتَطاوَلُونَ فِي البُنْيانِ. ثُمَّ انْطَلَقَ، فَلَبِثْتُ مَلِيًّا، ثُمَّ قالَ: يا عُمَرُ أَتَدْرِي مَنْ السّائِلُ؟ قُلْتُ: اللَّهُ وَرَسُولُهُ أَعْلَمُ. قالَ: فَإِنَّهُ جِبْرِيلُ أَتاكُمْ يُعَلِّمُكُمْ دِينَكُمْ.</p>
+<p class="from">رَواهُ مُسْلِمٌ</p>
+</article>
+<article class="hadith" id="b3" data-title="أركان الإسلام" data-narrator="عبد الله بن عمر" data-source="البخاري ومسلم"><h2><i>3</i>أركان الإسلام<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي عَبْدِ الرَّحْمَنِ عَبْدِ اللَّهِ بْنِ عُمَرَ بْنِ الخَطّابِ رَضِيَ اللَّهُ عَنْهُما قالَ: سَمِعْت رَسُولَ اللَّهِ ﷺ يَقُولُ:</span> بُنِيَ الإِسْلامُ عَلَى خَمْسٍ: شَهادَةِ أَنْ لا إلَهَ إلّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقامِ الصَّلاةِ، وَإِيتاءِ الزَّكاةِ، وَحَجِّ البَيْتِ، وَصَوْمِ رَمَضانَ.</p>
+<p class="from">رَواهُ البُخارِيُّ، وَمُسْلِمٌ</p>
+</article>
+<article class="hadith" id="b4" data-title="خلق الإنسان وخاتمته" data-narrator="عبد الله بن مسعود" data-source="البخاري ومسلم"><h2><i>4</i>خلق الإنسان وخاتمته<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي عَبْدِ الرَّحْمَنِ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ (رضي الله عنه) قالَ: حَدَّثَنا رَسُولُ اللَّهِ ﷺ -وَهُوَ الصّادِقُ المَصْدُوقُ-:</span> إنَّ أَحَدَكُمْ يُجْمَعُ خَلْقُهُ فِي بَطْنِ أُمِّهِ أَرْبَعِينَ يَوْمًا نُطْفَةً، ثُمَّ يَكُونُ عَلَقَةً مِثْلَ ذَلِكَ، ثُمَّ يَكُونُ مُضْغَةً مِثْلَ ذَلِكَ، ثُمَّ يُرْسَلُ إلَيْهِ المَلَكُ فَيَنْفُخُ فِيهِ الرُّوحَ، وَيُؤْمَرُ بِأَرْبَعِ كَلِماتٍ: بِكَتْبِ رِزْقِهِ، وَأَجَلِهِ، وَعَمَلِهِ، وَشَقِيٍّ أَمْ سَعِيدٍ؛ فَواللَّهِ الَّذِي لا إلَهَ غَيْرُهُ إنَّ أَحَدَكُمْ لَيَعْمَلُ بِعَمَلِ أَهْلِ الجَنَّةِ حَتَّى ما يَكُونُ بَيْنَهُ وَبَيْنَها إلّا ذِراعٌ فَيَسْبِقُ عَلَيْهِ الكِتابُ فَيَعْمَلُ بِعَمَلِ أَهْلِ النّارِ فَيَدْخُلُها. وَإِنَّ أَحَدَكُمْ لَيَعْمَلُ بِعَمَلِ أَهْلِ النّارِ حَتَّى ما يَكُونُ بَيْنَهُ وَبَيْنَها إلّا ذِراعٌ فَيَسْبِقُ عَلَيْهِ الكِتابُ فَيَعْمَلُ بِعَمَلِ أَهْلِ الجَنَّةِ فَيَدْخُلُها.</p>
+<p class="from">رَواهُ البُخارِيُّ، وَمُسْلِمٌ</p>
+</article>
+<article class="hadith" id="b5" data-title="ردّ البدع" data-narrator="عائشة أم المؤمنين" data-source="البخاري ومسلم"><h2><i>5</i>ردّ البدع<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أُمِّ المُؤْمِنِينَ أُمِّ عَبْدِ اللَّهِ عائِشَةَ رَضِيَ اللَّهُ عَنْها، قالَتْ: قالَ: رَسُولُ اللَّهِ ﷺ</span> مَنْ أَحْدَثَ فِي أَمْرِنا هَذا ما لَيْسَ مِنْهُ فَهُوَ رَدٌّ. <span class="isnad">رَواهُ البُخارِيُّ، وَمُسْلِمٌ. وَفِي رِوايَةٍ لِمُسْلِمٍ:</span> مَنْ عَمِلَ عَمَلًا لَيْسَ عَلَيْهِ أَمْرُنا فَهُوَ رَدٌّ.</p>
+</article>
+<article class="hadith" id="b6" data-title="الحلال بيّن والحرام بيّن" data-narrator="النعمان بن بشير" data-source="البخاري ومسلم"><h2><i>6</i>الحلال بيّن والحرام بيّن<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي عَبْدِ اللَّهِ النُّعْمانِ بْنِ بَشِيرٍ رَضِيَ اللَّهُ عَنْهُما، قالَ: سَمِعْت رَسُولَ اللَّهِ ﷺ يَقُولُ:</span> إنَّ الحَلالَ بَيِّنٌ، وَإِنَّ الحَرامَ بَيِّنٌ، وَبَيْنَهُما أُمُورٌ مُشْتَبِهاتٌ لا يَعْلَمُهُنَّ كَثِيرٌ مِنْ النّاسِ، فَمَنْ اتَّقَى الشُّبُهاتِ فَقْد اسْتَبْرَأَ لِدِينِهِ وَعِرْضِهِ، وَمَنْ وَقَعَ فِي الشُّبُهاتِ وَقَعَ فِي الحَرامِ، كالرّاعِي يَرْعَى حَوْلَ الحِمَى يُوشِكُ أَنْ يَرْتَعَ فِيهِ، أَلا وَإِنَّ لِكُلِّ مَلِكٍ حِمًى، أَلّا وَإِنَّ حِمَى اللَّهِ مَحارِمُهُ، أَلّا وَإِنَّ فِي الجَسَدِ مُضْغَةً إذا صَلَحَتْ صَلَحَ الجَسَدُ كُلُّهُ، وَإذا فَسَدَتْ فَسَدَ الجَسَدُ كُلُّهُ، أَلا وَهِيَ القَلْبُ.</p>
+<p class="from">رَواهُ البُخارِيُّ، وَمُسْلِمٌ</p>
+</article>
+<article class="hadith" id="b7" data-title="الدين النصيحة" data-narrator="تميم الداري" data-source="مسلم"><h2><i>7</i>الدين النصيحة<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي رُقَيَّةَ تَمِيمِ بْنِ أَوْسٍ الدّارِيِّ (رضي الله عنه) أَنَّ النَّبِيَّ ﷺ قالَ:</span> الدِّينُ النَّصِيحَةُ. قُلْنا: لِمَنْ؟ قالَ لِلَّهِ، وَلِكِتابِهِ، وَلِرَسُولِهِ، وَلِأَئِمَّةِ المُسْلِمِينَ وَعامَّتِهِمْ.</p>
+<p class="from">رَواهُ مُسْلِمٌ</p>
+</article>
+<article class="hadith" id="b8" data-title="حرمة دم المسلم وماله" data-narrator="عبد الله بن عمر" data-source="البخاري ومسلم"><h2><i>8</i>حرمة دم المسلم وماله<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ ابْنِ عُمَرَ رَضِيَ اللَّهُ عَنْهُما، أَنَّ رَسُولَ اللَّهِ ﷺ قالَ:</span> أُمِرْت أَنْ أُقاتِلَ النّاسَ حَتَّى يَشْهَدُوا أَنْ لا إلَهَ إلّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَيُقِيمُوا الصَّلاةَ، وَيُؤْتُوا الزَّكاةَ؛ فَإِذا فَعَلُوا ذَلِكَ عَصَمُوا مِنِّي دِماءَهُمْ وَأَمْوالَهُمْ إلّا بِحَقِّ الإِسْلامِ، وَحِسابُهُمْ عَلَى اللَّهِ تَعالَى.</p>
+<p class="from">رَواهُ البُخارِيُّ، وَمُسْلِمٌ</p>
+</article>
+<article class="hadith" id="b9" data-title="الأخذ بما يُستطاع" data-narrator="أبو هريرة" data-source="البخاري ومسلم"><h2><i>9</i>الأخذ بما يُستطاع<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي هُرَيْرَةَ عَبْدِ الرَّحْمَنِ بْنِ صَخْرٍ (رضي الله عنه) قالَ: سَمِعْت رَسُولَ اللَّهِ ﷺ يَقُولُ:</span> ما نَهَيْتُكُمْ عَنْهُ فاجْتَنِبُوهُ، وَما أَمَرْتُكُمْ بِهِ فَأْتُوا مِنْهُ ما اسْتَطَعْتُمْ، فَإِنَّما أَهْلَكَ الَّذِينَ مِنْ قَبْلِكُمْ كَثْرَةُ مَسائِلِهِمْ واخْتِلافُهُمْ عَلَى أَنْبِيائِهِمْ.</p>
+<p class="from">رَواهُ البُخارِيُّ، وَمُسْلِمٌ</p>
+</article>
+<article class="hadith" id="b10" data-title="الكسب الطيّب وإجابة الدعاء" data-narrator="أبو هريرة" data-source="مسلم"><h2><i>10</i>الكسب الطيّب وإجابة الدعاء<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي هُرَيْرَةَ (رضي الله عنه) قالَ: قالَ رَسُولُ اللَّهِ ﷺ</span> إنَّ اللَّهَ طَيِّبٌ لا يَقْبَلُ إلّا طَيِّبًا، وَإِنَّ اللَّهَ أَمَرَ المُؤْمِنِينَ بِما أَمَرَ بِهِ المُرْسَلِينَ فَقالَ تَعالَى: <span class="isnad">يا أَيُّها الرُّسُلُ كُلُوا مِنْ الطَّيِّباتِ واعْمَلُوا صالِحًا،</span> وَقالَ تَعالَى: <span class="isnad">يا أَيُّها الَّذِينَ آمَنُوا كُلُوا مِنْ طَيِّباتِ ما رَزَقْناكُمْ</span> ثُمَّ ذَكَرَ الرَّجُلَ يُطِيلُ السَّفَرَ أَشْعَثَ أَغْبَرَ يَمُدُّ يَدَيْهِ إلَى السَّماءِ: يا رَبِّ! يا رَبِّ! وَمَطْعَمُهُ حَرامٌ، وَمَشْرَبُهُ حَرامٌ، وَمَلْبَسُهُ حَرامٌ، وَغُذِّيَ بِالْحَرامِ، فَأَنَّى يُسْتَجابُ لَهُ؟.</p>
+<p class="from">رَواهُ مُسْلِمٌ</p>
+</article>
+<article class="hadith" id="b11" data-title="ترك الشبهات" data-narrator="الحسن بن علي" data-source="الترمذي والنسائي"><h2><i>11</i>ترك الشبهات<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي مُحَمَّدٍ الحَسَنِ بْنِ عَلِيِّ بْنِ أَبِي طالِبٍ سِبْطِ رَسُولِ اللَّهِ ﷺ وَرَيْحانَتِهِ رَضِيَ اللَّهُ عَنْهُما، قالَ: حَفِظْت مِنْ رَسُولِ اللَّهِ ﷺ</span> دَعْ ما يُرِيبُك إلَى ما لا يُرِيبُك.</p>
+<p class="from">رَواهُ التِّرْمِذِيُّ، والنَّسائِيّ، وَقالَ التِّرْمِذِيُّ: حَدِيثٌ حَسَنٌ صَحِيحٌ</p>
+</article>
+<article class="hadith" id="b12" data-title="ترك ما لا يعني" data-narrator="أبو هريرة" data-source="الترمذي وابن ماجه"><h2><i>12</i>ترك ما لا يعني<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي هُرَيْرَةَ (رضي الله عنه) قالَ: قالَ رَسُولُ اللَّهِ ﷺ</span> مِنْ حُسْنِ إسْلامِ المَرْءِ تَرْكُهُ ما لا يَعْنِيهِ. <span class="isnad">حَدِيثٌ حَسَنٌ،</span></p>
+<p class="from">رَواهُ التِّرْمِذِيُّ، وابْنُ ماجَهْ</p>
+</article>
+<article class="hadith" id="b13" data-title="محبة الخير للناس" data-narrator="أنس بن مالك" data-source="البخاري ومسلم"><h2><i>13</i>محبة الخير للناس<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي حَمْزَةَ أَنَسِ بْنِ مالِكٍ (رضي الله عنه) خادِمِ رَسُولِ اللَّهِ ﷺ عَنْ النَّبِيِّ ﷺ قالَ:</span> لا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ ما يُحِبُّ لِنَفْسِهِ.</p>
+<p class="from">رَواهُ البُخارِيُّ، وَمُسْلِمٌ</p>
+</article>
+<article class="hadith" id="b14" data-title="متى يحلّ دم المسلم" data-narrator="عبد الله بن مسعود" data-source="البخاري ومسلم"><h2><i>14</i>متى يحلّ دم المسلم<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ ابْنِ مَسْعُودٍ (رضي الله عنه) قالَ: قالَ رَسُولُ اللَّهِ ﷺ</span> لا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ [يشهد أن لا إله إلا الله، وأني رسول الله] إلّا بِإِحْدَى ثَلاثٍ: الثَّيِّبُ الزّانِي، والنَّفْسُ بِالنَّفْسِ، والتّارِكُ لِدِينِهِ المُفارِقُ لِلْجَماعَةِ.</p>
+<p class="from">رَواهُ البُخارِيُّ، وَمُسْلِمٌ</p>
+</article>
+<article class="hadith" id="b15" data-title="قول الخير وإكرام الجار والضيف" data-narrator="أبو هريرة" data-source="البخاري ومسلم"><h2><i>15</i>قول الخير وإكرام الجار والضيف<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي هُرَيْرَةَ (رضي الله عنه) أَنَّ رَسُولَ اللَّهِ ﷺ قالَ:</span> مَنْ كانَ يُؤْمِنُ بِاللَّهِ والْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ، وَمَنْ كانَ يُؤْمِنُ بِاللَّهِ والْيَوْمِ الآخِرِ فَلْيُكْرِمْ جارَهُ، وَمَنْ كانَ يُؤْمِنُ بِاللَّهِ والْيَوْمِ الآخِرِ فَلْيُكْرِمْ ضَيْفَهُ.</p>
+<p class="from">رَواهُ البُخارِيُّ، وَمُسْلِمٌ</p>
+</article>
+<article class="hadith" id="b16" data-title="النهي عن الغضب" data-narrator="أبو هريرة" data-source="البخاري"><h2><i>16</i>النهي عن الغضب<button class="play wide">استمع</button></h2>
+<p class="hide">عَنْ أَبِي هُرَيْرَةَ (رضي الله عنه) أَنْ رَجُلًا قالَ لِلنَّبِيِّ ﷺ أَوْصِنِي. قالَ: لا تَغْضَبْ، فَرَدَّدَ مِرارًا، قالَ: لا تَغْضَبْ.</p>
+<p class="from">رَواهُ البُخارِيُّ</p>
+</article>
+<article class="hadith" id="b17" data-title="الإحسان في كل شيء" data-narrator="شداد بن أوس" data-source="مسلم"><h2><i>17</i>الإحسان في كل شيء<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي يَعْلَى شَدّادِ بْنِ أَوْسٍ (رضي الله عنه) عَنْ رَسُولِ اللَّهِ ﷺ قالَ:</span> إنَّ اللَّهَ كَتَبَ الإِحْسانَ عَلَى كُلِّ شَيْءٍ، فَإِذا قَتَلْتُمْ فَأَحْسِنُوا القِتْلَةَ، وَإِذا ذَبَحْتُمْ فَأَحْسِنُوا الذِّبْحَةَ، وَلْيُحِدَّ أَحَدُكُمْ شَفْرَتَهُ، وَلْيُرِحْ ذَبِيحَتَهُ.</p>
+<p class="from">رَواهُ مُسْلِمٌ</p>
+</article>
+<article class="hadith" id="b18" data-title="التقوى وحسن الخلق" data-narrator="أبو ذر ومعاذ بن جبل" data-source="الترمذي"><h2><i>18</i>التقوى وحسن الخلق<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي ذَرٍّ جُنْدَبِ بْنِ جُنادَةَ، وَأَبِي عَبْدِ الرَّحْمَنِ مُعاذِ بْنِ جَبَلٍ رَضِيَ اللَّهُ عَنْهُما، عَنْ رَسُولِ اللَّهِ ﷺ قالَ:</span> اتَّقِ اللَّهَ حَيْثُما كُنْت، وَأَتْبِعْ السَّيِّئَةَ الحَسَنَةَ تَمْحُها، وَخالِقْ النّاسَ بِخُلُقٍ حَسَنٍ.</p>
+<p class="from">رَواهُ التِّرْمِذِيُّ وَقالَ: حَدِيثٌ حَسَنٌ، وَفِي بَعْضِ النُّسَخِ: حَسَنٌ صَحِيحٌ</p>
+</article>
+<article class="hadith" id="b19" data-title="احفظ الله يحفظك" data-narrator="عبد الله بن عباس" data-source=""><h2><i>19</i>احفظ الله يحفظك<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ عَبْدِ اللَّهِ بْنِ عَبّاسٍ رَضِيَ اللَّهُ عَنْهُما قالَ:</span> كُنْت خَلْفَ رَسُولِ اللَّهِ ﷺ يَوْمًا، فَقالَ: يا غُلامِ! إنِّي أُعَلِّمُك كَلِماتٍ: احْفَظْ اللَّهَ يَحْفَظْك، احْفَظْ اللَّهَ تَجِدْهُ تُجاهَك، إذا سَأَلْت فاسْأَلْ اللَّهَ، وَإِذا اسْتَعَنْت فاسْتَعِنْ بِاللَّهِ، واعْلَمْ أَنَّ الأُمَّةَ لَوْ اجْتَمَعَتْ عَلَى أَنْ يَنْفَعُوك بِشَيْءٍ لَمْ يَنْفَعُوك إلّا بِشَيْءٍ قَدْ كَتَبَهُ اللَّهُ لَك، وَإِنْ اجْتَمَعُوا عَلَى أَنْ يَضُرُّوك بِشَيْءٍ لَمْ يَضُرُّوك إلّا بِشَيْءٍ قَدْ كَتَبَهُ اللَّهُ عَلَيْك؛ رُفِعَتْ الأَقْلامُ، وَجَفَّتْ الصُّحُفُ. <span class="isnad">رَواهُ التِّرْمِذِيُّ وَقالَ: حَدِيثٌ حَسَنٌ صَحِيحٌ. وَفِي رِوايَةِ غَيْرِ التِّرْمِذِيِّ:</span> احْفَظْ اللَّهَ تَجِدْهُ أمامك، تَعَرَّفْ إلَى اللَّهِ فِي الرَّخاءِ يَعْرِفُك فِي الشِّدَّةِ، واعْلَمْ أَنَّ ما أَخْطَأَك لَمْ يَكُنْ لِيُصِيبَك، وَما أَصابَك لَمْ يَكُنْ لِيُخْطِئَك، واعْلَمْ أَنَّ النَّصْرَ مَعَ الصَّبْرِ، وَأَنَّ الفَرَجَ مَعَ الكَرْبِ، وَأَنَّ مَعَ العُسْرِ يُسْرًا.</p>
+</article>
+<article class="hadith" id="b20" data-title="الحياء" data-narrator="أبو مسعود الأنصاري" data-source="البخاري"><h2><i>20</i>الحياء<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي مَسْعُودٍ عُقْبَةَ بْنِ عَمْرٍو الأَنْصارِيِّ البَدْرِيِّ (رضي الله عنه) قالَ: قالَ رَسُولُ اللَّهِ ﷺ</span> إنَّ مِمّا أَدْرَكَ النّاسُ مِنْ كَلامِ النُّبُوَّةِ الأُولَى: إذا لَمْ تَسْتَحِ فاصْنَعْ ما شِئْت.</p>
+<p class="from">رَواهُ البُخارِيُّ</p>
+</article>
+<article class="hadith" id="b21" data-title="الإيمان والاستقامة" data-narrator="سفيان بن عبد الله" data-source="مسلم"><h2><i>21</i>الإيمان والاستقامة<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي عَمْرٍو وَقِيلَ: أَبِي عَمْرَةَ سُفْيانَ بْنِ عَبْدِ اللَّهِ (رضي الله عنه) قالَ:</span> قُلْت: يا رَسُولَ اللَّهِ! قُلْ لِي فِي الإِسْلامِ قَوْلًا لا أَسْأَلُ عَنْهُ أَحَدًا غَيْرَك؛ قالَ: قُلْ: آمَنْت بِاللَّهِ ثُمَّ اسْتَقِمْ.</p>
+<p class="from">رَواهُ مُسْلِمٌ</p>
+</article>
+<article class="hadith" id="b22" data-title="طريق الجنة" data-narrator="جابر بن عبد الله" data-source="مسلم"><h2><i>22</i>طريق الجنة<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي عَبْدِ اللَّهِ جابِرِ بْنِ عَبْدِ اللَّهِ الأَنْصارِيِّ رَضِيَ اللَّهُ عَنْهُما:</span> أَنَّ رَجُلًا سَأَلَ رَسُولَ اللَّهِ ﷺ فَقالَ: أَرَأَيْت إذا صَلَّيْت المَكْتُوباتِ، وَصُمْت رَمَضانَ، وَأَحْلَلْت الحَلالَ، وَحَرَّمْت الحَرامَ، وَلَمْ أَزِدْ عَلَى ذَلِكَ شَيْئًا؛ أَأَدْخُلُ الجَنَّةَ؟ قالَ: نَعَمْ.</p>
+<p class="from">رَواهُ مُسْلِمٌ</p>
+</article>
+<article class="hadith" id="b23" data-title="الطهور شطر الإيمان" data-narrator="أبو مالك الأشعري" data-source="مسلم"><h2><i>23</i>الطهور شطر الإيمان<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي مالِكٍ الحارِثِ بْنِ عاصِمٍ الأَشْعَرِيِّ (رضي الله عنه) قالَ: قالَ رَسُولُ اللَّهِ ﷺ</span> الطَّهُورُ شَطْرُ الإِيمانِ، والْحَمْدُ لِلَّهِ تَمْلَأُ المِيزانَ، وَسُبْحانَ اللَّهِ والْحَمْدُ لِلَّهِ تَمْلَآنِ -أَوْ: تَمْلَأُ- ما بَيْنَ السَّماءِ والْأَرْضِ، والصَّلاةُ نُورٌ، والصَّدَقَةُ بُرْهانٌ، والصَّبْرُ ضِياءٌ، والْقُرْآنُ حُجَّةٌ لَك أَوْ عَلَيْك، كُلُّ النّاسِ يَغْدُو، فَبائِعٌ نَفْسَهُ فَمُعْتِقُها أَوْ مُوبِقُها.</p>
+<p class="from">رَواهُ مُسْلِمٌ</p>
+</article>
+<article class="hadith" id="b24" data-title="تحريم الظلم" data-narrator="أبو ذر الغفاري" data-source="مسلم"><h2><i>24</i>تحريم الظلم<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي ذَرٍّ الغِفارِيِّ (رضي الله عنه) عَنْ النَّبِيِّ ﷺ فِيما يَرْوِيهِ عَنْ رَبِّهِ تَبارَكَ وَتَعالَى، أَنَّهُ قالَ:</span> يا عِبادِي: إنِّي حَرَّمْت الظُّلْمَ عَلَى نَفْسِي، وَجَعَلْته بَيْنَكُمْ مُحَرَّمًا؛ فَلا تَظالَمُوا. يا عِبادِي! كُلُّكُمْ ضالٌّ إلّا مَنْ هَدَيْته، فاسْتَهْدُونِي أَهْدِكُمْ. يا عِبادِي! كُلُّكُمْ جائِعٌ إلّا مَنْ أَطْعَمْته، فاسْتَطْعِمُونِي أُطْعِمْكُمْ. يا عِبادِي! كُلُّكُمْ عارٍ إلّا مَنْ كَسَوْته، فاسْتَكْسُونِي أَكْسُكُمْ. يا عِبادِي! إنَّكُمْ تُخْطِئُونَ بِاللَّيْلِ والنَّهارِ، وَأَنا أَغْفِرُ الذُّنُوبَ جَمِيعًا؛ فاسْتَغْفِرُونِي أَغْفِرْ لَكُمْ. يا عِبادِي! إنَّكُمْ لَنْ تَبْلُغُوا ضُرِّي فَتَضُرُّونِي، وَلَنْ تَبْلُغُوا نَفْعِي فَتَنْفَعُونِي. يا عِبادِي! لَوْ أَنَّ أَوَّلَكُمْ وَآخِرَكُمْ وَإِنْسَكُمْ وَجِنَّكُمْ كانُوا عَلَى أَتْقَى قَلْبِ رَجُلٍ واحِدٍ مِنْكُمْ، ما زادَ ذَلِكَ فِي مُلْكِي شَيْئًا. يا عِبادِي! لَوْ أَنَّ أَوَّلَكُمْ وَآخِرَكُمْ وَإِنْسَكُمْ وَجِنَّكُمْ كانُوا عَلَى أَفْجَرِ قَلْبِ رَجُلٍ واحِدٍ مِنْكُمْ، ما نَقَصَ ذَلِكَ مِنْ مُلْكِي شَيْئًا. يا عِبادِي! لَوْ أَنَّ أَوَّلَكُمْ وَآخِرَكُمْ وَإِنْسَكُمْ وَجِنَّكُمْ قامُوا فِي صَعِيدٍ واحِدٍ، فَسَأَلُونِي، فَأَعْطَيْت كُلَّ واحِدٍ مَسْأَلَته، ما نَقَصَ ذَلِكَ مِمّا عِنْدِي إلّا كَما يَنْقُصُ المِخْيَطُ إذا أُدْخِلَ البَحْرَ. يا عِبادِي! إنَّما هِيَ أَعْمالُكُمْ أُحْصِيها لَكُمْ، ثُمَّ أُوَفِّيكُمْ إيّاها؛ فَمَنْ وَجَدَ خَيْرًا فَلْيَحْمَدْ اللَّهَ، وَمَنْ وَجَدَ غَيْرَ ذَلِكَ فَلا يَلُومَن إلّا نَفْسَهُ.</p>
+<p class="from">رَواهُ مُسْلِمٌ</p>
+</article>
+<article class="hadith" id="b25" data-title="كثرة أبواب الصدقة" data-narrator="أبو ذر الغفاري" data-source="مسلم"><h2><i>25</i>كثرة أبواب الصدقة<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي ذَرٍّ (رضي الله عنه) أَيْضًا،</span> أَنَّ ناسًا مِنْ أَصْحابِ رَسُولِ اللَّهِ ﷺ قالُوا لِلنَّبِيِّ ﷺ يا رَسُولَ اللَّهِ ذَهَبَ أَهْلُ الدُّثُورِ بِالْأُجُورِ؛ يُصَلُّونَ كَما نُصَلِّي، وَيَصُومُونَ كَما نَصُومُ، وَيَتَصَدَّقُونَ بِفُضُولِ أَمْوالِهِمْ. قالَ: أَوَلَيْسَ قَدْ جَعَلَ اللَّهُ لَكُمْ ما تَصَّدَّقُونَ؟ إنَّ بِكُلِّ تَسْبِيحَةٍ صَدَقَةً، وَكُلِّ تَكْبِيرَةٍ صَدَقَةً، وَكُلِّ تَحْمِيدَةٍ صَدَقَةً، وَكُلِّ تَهْلِيلَةٍ صَدَقَةً، وَأَمْرٌ بِمَعْرُوفٍ صَدَقَةٌ، وَنَهْيٌ عَنْ مُنْكَرٍ صَدَقَةٌ، وَفِي بُضْعِ أَحَدِكُمْ صَدَقَةٌ. قالُوا: يا رَسُولَ اللَّهِ أَيَأْتِي أَحَدُنا شَهْوَتَهُ وَيَكُونُ لَهُ فِيها أَجْرٌ؟ قالَ: أَرَأَيْتُمْ لَوْ وَضَعَها فِي حَرامٍ أَكانَ عَلَيْهِ وِزْرٌ؟ فَكَذَلِكَ إذا وَضَعَها فِي الحَلالِ، كانَ لَهُ أَجْرٌ.</p>
+<p class="from">رَواهُ مُسْلِمٌ</p>
+</article>
+<article class="hadith" id="b26" data-title="على كل سلامى صدقة" data-narrator="أبو هريرة" data-source="البخاري ومسلم"><h2><i>26</i>على كل سلامى صدقة<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي هُرَيْرَةَ (رضي الله عنه) قالَ: قالَ رَسُولُ اللَّهِ ﷺ</span> كُلُّ سُلامَى مِنْ النّاسِ عَلَيْهِ صَدَقَةٌ، كُلَّ يَوْمٍ تَطْلُعُ فِيهِ الشَّمْسُ تَعْدِلُ بَيْنَ اثْنَيْنِ صَدَقَةٌ، وَتُعِينُ الرَّجُلَ فِي دابَّتِهِ فَتَحْمِلُهُ عَلَيْها أَوْ تَرْفَعُ لَهُ عَلَيْها مَتاعَهُ صَدَقَةٌ، والْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ، وَبِكُلِّ خُطْوَةٍ تَمْشِيها إلَى الصَّلاةِ صَدَقَةٌ، وَتُمِيطُ الأَذَى عَنْ الطَّرِيقِ صَدَقَةٌ.</p>
+<p class="from">رَواهُ البُخارِيُّ، وَمُسْلِمٌ</p>
+</article>
+<article class="hadith" id="b27" data-title="البرّ والإثم" data-narrator="النواس بن سمعان، ووابصة بن معبد" data-source=""><h2><i>27</i>البرّ والإثم<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ النَّوّاسِ بْنِ سَمْعانَ (رضي الله عنه) عَنْ النَّبِيِّ ﷺ قالَ:</span> الْبِرُّ حُسْنُ الخُلُقِ، والْإِثْمُ ما حاكَ فِي صَدْرِك، وَكَرِهْت أَنْ يَطَّلِعَ عَلَيْهِ النّاسُ <span class="isnad">رَواهُ مُسْلِمٌ. وَعَنْ وابِصَةَ بْنِ مَعْبَدٍ (رضي الله عنه) قالَ: أَتَيْت رَسُولَ اللَّهِ ﷺ فَقالَ:</span> جِئْتَ تَسْأَلُ عَنْ البِرِّ؟ قُلْت: نَعَمْ. فقالَ: اسْتَفْتِ قَلْبَك، البِرُّ ما اطْمَأَنَّتْ إلَيْهِ النَّفْسُ، واطْمَأَنَّ إلَيْهِ القَلْبُ، والْإِثْمُ ما حاكَ فِي النَّفْسِ وَتَرَدَّدَ فِي الصَّدْرِ، وَإِنْ أَفْتاك النّاسُ وَأَفْتَوْك. <span class="isnad">حَدِيثٌ حَسَنٌ، رَوَيْناهُ في مُسْنَدَي الإِمامَيْنِ أَحْمَدَ بْنِ حَنْبَلٍ، والدّارِمِيّ بِإِسْنادٍ حَسَنٍ.</span></p>
+</article>
+<article class="hadith" id="b28" data-title="لزوم السنة" data-narrator="العرباض بن سارية" data-source="أبو داود والترمذي"><h2><i>28</i>لزوم السنة<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي نَجِيحٍ العِرْباضِ بْنِ سارِيَةَ (رضي الله عنه) قالَ:</span> وَعَظَنا رَسُولُ اللَّهِ ﷺ مَوْعِظَةً وَجِلَتْ مِنْها القُلُوبُ، وَذَرَفَتْ مِنْها العُيُونُ، فَقُلْنا: يا رَسُولَ اللَّهِ! كَأَنَّها مَوْعِظَةُ مُوَدِّعٍ فَأَوْصِنا، قالَ: أُوصِيكُمْ بِتَقْوَى اللَّهِ، والسَّمْعِ والطّاعَةِ وَإِنْ تَأَمَّرَ عَلَيْكُمْ عَبْدٌ، فَإِنَّهُ مَنْ يَعِشْ مِنْكُمْ فَسَيَرَى اخْتِلافًا كَثِيرًا، فَعَلَيْكُمْ بِسُنَّتِي وَسُنَّةِ الخُلَفاءِ الرّاشِدِينَ المَهْدِيينَ، عَضُّوا عَلَيْها بِالنَّواجِذِ، وَإِيّاكُمْ وَمُحْدَثاتِ الأُمُورِ؛ فَإِنَّ كُلَّ بِدْعَةٍ ضَلالَةٌ.</p>
+<p class="from">رَواهُ أَبُو داوُدَ، والتِّرْمِذِيُّوَقالَ: حَدِيثٌ حَسَنٌ صَحِيحٌ</p>
+</article>
+<article class="hadith" id="b29" data-title="أبواب الخير وحفظ اللسان" data-narrator="معاذ بن جبل" data-source="الترمذي"><h2><i>29</i>أبواب الخير وحفظ اللسان<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ مُعاذِ بْنِ جَبَلٍ (رضي الله عنه) قالَ: قُلْت يا رَسُولَ اللَّهِ! أَخْبِرْنِي بِعَمَلٍ يُدْخِلُنِي الجَنَّةَ وَيُباعِدْنِي مِنْ النّارِ، قالَ:</span> لَقَدْ سَأَلْت عَنْ عَظِيمٍ، وَإِنَّهُ لَيَسِيرٌ عَلَى مَنْ يَسَّرَهُ اللَّهُ عَلَيْهِ: تَعْبُدُ اللَّهَ لا تُشْرِكْ بِهِ شَيْئًا، وَتُقِيمُ الصَّلاةَ، وَتُؤْتِي الزَّكاةَ، وَتَصُومُ رَمَضانَ، وَتَحُجُّ البَيْتَ، ثُمَّ قالَ: أَلا أَدُلُّك عَلَى أَبْوابِ الخَيْرِ؟ الصَّوْمُ جُنَّةٌ، والصَّدَقَةُ تُطْفِئُ الخَطِيئَةَ كَما يُطْفِئُ الماءُ النّارَ، وَصَلاةُ الرَّجُلِ فِي جَوْفِ اللَّيْلِ <span class="isnad">، ثُمَّ تَلا ﴿تَتَجافَى جُنُوبُهُمْ عَنِ المَضاجِعِ﴾ حَتَّى بَلَغَ ﴿يَعْمَلُونَ﴾، ثُمَّ قالَ: أَلا أُخْبِرُك بِرَأْسِ الأَمْرِ وَعَمُودِهِ وَذُرْوَةِ سَنامِهِ؟ قُلْت: بَلَى يا رَسُولَ اللَّهِ. قالَ: رَأْسُ الأَمْرِ الإِسْلامُ، وَعَمُودُهُ الصَّلاةُ، وَذُرْوَةُ سَنامِهِ الجِهادُ، ثُمَّ قالَ: أَلا أُخْبِرُك بِمَلاكِ ذَلِكَ كُلِّهِ؟ فقُلْت: بَلَى يا رَسُولَ اللَّهِ! فَأَخَذَ بِلِسانِهِ وَقالَ: كُفَّ عَلَيْك هَذا. قُلْت: يا نَبِيَّ اللَّهِ وَإِنّا لَمُؤاخَذُونَ بِما نَتَكَلَّمُ بِهِ؟ فَقالَ: ثَكِلَتْك أُمُّك وَهَلْ يَكُبُّ النّاسَ عَلَى وُجُوهِهِمْ -أَوْ قالَ عَلَى مَناخِرِهِمْ- إلّا حَصائِدُ أَلْسِنَتِهِمْ؟!</span></p>
+<p class="from">رَواهُ التِّرْمِذِيُّ وَقالَ: حَدِيثٌ حَسَنٌ صَحِيحٌ</p>
+</article>
+<article class="hadith" id="b30" data-title="الفرائض والحدود" data-narrator="أبو ثعلبة الخشني" data-source="الدارقطني"><h2><i>30</i>الفرائض والحدود<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي ثَعْلَبَةَ الخُشَنِيِّ جُرْثُومِ بن ناشِرٍ (رضي الله عنه) عَنْ رَسُولِ اللَّهِ ﷺ قال:</span> إنَّ اللَّهَ تَعالَى فَرَضَ فَرائِضَ فَلا تُضَيِّعُوها، وَحَدَّ حُدُودًا فَلا تَعْتَدُوها، وَحَرَّمَ أَشْياءَ فَلا تَنْتَهِكُوها، وَسَكَتَ عَنْ أَشْياءَ رَحْمَةً لَكُمْ غَيْرَ نِسْيانٍ فَلا تَبْحَثُوا عَنْها. <span class="isnad">حَدِيثٌ حَسَنٌ،</span></p>
+<p class="from">رَواهُ الدّارَقُطْنِيّ في سننه، وَغَيْرُهُ</p>
+</article>
+<article class="hadith" id="b31" data-title="الزهد في الدنيا" data-narrator="سهل بن سعد الساعدي" data-source="ابن ماجه"><h2><i>31</i>الزهد في الدنيا<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي العَبّاسِ سَهْلِ بْنِ سَعْدٍ السّاعِدِيّ (رضي الله عنه) قالَ: جاءَ رَجُلٌ إلَى النَّبِيِّ ﷺ فَقالَ: يا رَسُولَ اللَّهِ! دُلَّنِي عَلَى عَمَلٍ إذا عَمِلْتُهُ أَحَبَّنِي اللَّهُ وَأَحَبَّنِي النّاسُ؛ فَقالَ:</span> ازْهَدْ فِي الدُّنْيا يُحِبُّك اللَّهُ، وازْهَدْ فِيما عِنْدَ النّاسِ يُحِبُّك النّاسُ. <span class="isnad">حَدِيثٌ حَسَنٌ،</span></p>
+<p class="from">رَواهُ ابْنُ ماجَهْ، وَغَيْرُهُ بِأَسانِيدَ حَسَنَةٍ</p>
+</article>
+<article class="hadith" id="b32" data-title="لا ضرر ولا ضرار" data-narrator="أبو سعيد الخدري" data-source="ابن ماجه والدارقطني"><h2><i>32</i>لا ضرر ولا ضرار<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي سَعِيدٍ سَعْدِ بْنِ مالِكِ بْنِ سِنانٍ الخُدْرِيّ (رضي الله عنه) أَنَّ رَسُولَ اللَّهِ ﷺ قالَ:</span> لا ضَرَرَ وَلا ضِرارَ. <span class="isnad">حَدِيثٌ حَسَنٌ،</span></p>
+<p class="from">رَواهُ ابْنُ ماجَهْ، والدّارَقُطْنِيّ، وَغَيْرُهُما مُسْنَدًا. وَرَواهُ مالِكٌ فِي «الْمُوَطَّإِ» عَنْ عَمْرِو بْنِ يَحْيَى عَنْ أَبِيهِ عَنْ النَّبِيِّ ﷺ مُرْسَلًا، فَأَسْقَطَ أَبا سَعِيدٍ، وَلَهُ طُرُقٌ يُقَوِّي بَعْضُها بَعْضًا</p>
+</article>
+<article class="hadith" id="b33" data-title="البيّنة على المدّعي" data-narrator="عبد الله بن عباس" data-source="البيهقي"><h2><i>33</i>البيّنة على المدّعي<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ ابْنِ عَبّاسٍ رَضِيَ اللَّهُ عَنْهُما أَنَّ رَسُولَ اللَّهِ ﷺ قالَ:</span> لَوْ يُعْطَى النّاسُ بِدَعْواهُمْ لادَّعَى رِجالٌ أَمْوالَ قَوْمٍ وَدِماءَهُمْ، لَكِنَّ البَيِّنَةَ عَلَى المُدَّعِي، والْيَمِينَ عَلَى مَنْ أَنْكَرَ. <span class="isnad">حَدِيثٌ حَسَنٌ،</span></p>
+<p class="from">رَواهُ البَيْهَقِيّ في السنن، وَغَيْرُهُ هَكَذا، وَبَعْضُهُ فِي «الصَّحِيحَيْنِ»</p>
+</article>
+<article class="hadith" id="b34" data-title="تغيير المنكر" data-narrator="أبو سعيد الخدري" data-source="مسلم"><h2><i>34</i>تغيير المنكر<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي سَعِيدٍ الخُدْرِيّ (رضي الله عنه) قالَ سَمِعْت رَسُولَ اللَّهِ ﷺ يَقُولُ:</span> مَنْ رَأَى مِنْكُمْ مُنْكَرًا فَلْيُغَيِّرْهُ بِيَدِهِ، فَإِنْ لَمْ يَسْتَطِعْ فَبِلِسانِهِ، فَإِنْ لَمْ يَسْتَطِعْ فَبِقَلْبِهِ، وَذَلِكَ أَضْعَفُ الإِيمانِ.</p>
+<p class="from">رَواهُ مُسْلِمٌ</p>
+</article>
+<article class="hadith" id="b35" data-title="أخوّة المسلمين" data-narrator="أبو هريرة" data-source="مسلم"><h2><i>35</i>أخوّة المسلمين<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي هُرَيْرَةَ (رضي الله عنه) قالَ: قالَ رَسُولُ اللَّهِ ﷺ</span> لا تَحاسَدُوا، وَلا تَناجَشُوا، وَلا تَباغَضُوا، وَلا تَدابَرُوا، وَلا يَبِعْ بَعْضُكُمْ عَلَى بَيْعِ بَعْضٍ، وَكُونُوا عِبادَ اللَّهِ إخْوانًا، المُسْلِمُ أَخُو المُسْلِمِ، لا يَظْلِمُهُ، وَلا يَخْذُلُهُ، وَلا يَكْذِبُهُ، وَلا يَحْقِرُهُ، التَّقْوَى هاهُنا، وَيُشِيرُ إلَى صَدْرِهِ ثَلاثَ مَرّاتٍ، بِحَسْبِ امْرِئٍ مِنْ الشَّرِّ أَنْ يَحْقِرَ أَخاهُ المُسْلِمَ، كُلُّ المُسْلِمِ عَلَى المُسْلِمِ حَرامٌ: دَمُهُ وَمالُهُ وَعِرْضُهُ.</p>
+<p class="from">رَواهُ مُسْلِمٌ</p>
+</article>
+<article class="hadith" id="b36" data-title="قضاء الحوائج وطلب العلم" data-narrator="أبو هريرة" data-source="مسلم"><h2><i>36</i>قضاء الحوائج وطلب العلم<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي هُرَيْرَةَ (رضي الله عنه) عَنْ النَّبِيِّ ﷺ قالَ:</span> مَنْ نَفَّسَ عَنْ مُؤْمِنٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيا نَفَّسَ اللَّهُ عَنْهُ كُرْبَةً مِنْ كُرَبِ يَوْمِ القِيامَةِ، وَمَنْ يَسَّرَ عَلَى مُعْسِرٍ، يَسَّرَ اللَّهُ عَلَيْهِ فِي الدُّنْيا والْآخِرَةِ، وَمَنْ سَتَرَ مُسْلِما سَتَرَهُ اللهُ فِي الدُّنْيا والْآخِرَةِ، واللَّهُ فِي عَوْنِ العَبْدِ ما كانَ العَبْدُ فِي عَوْنِ أَخِيهِ، وَمَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إلَى الجَنَّةِ، وَما اجْتَمَعَ قَوْمٌ فِي بَيْتٍ مِنْ بُيُوتِ اللَّهِ يَتْلُونَ كِتابَ اللَّهِ، وَيَتَدارَسُونَهُ فِيما بَيْنَهُمْ؛ إلّا نَزَلَتْ عَلَيْهِمْ السَّكِينَةُ، وَغَشِيَتْهُمْ الرَّحْمَةُ، وَذَكَرَهُمْ اللَّهُ فِيمَنْ عِنْدَهُ، وَمَنْ أَبَطْأَ بِهِ عَمَلُهُ لَمْ يُسْرِعْ بِهِ نَسَبُهُ.</p>
+<p class="from">رَواهُ مُسْلِمٌ بهذا اللفظ</p>
+</article>
+<article class="hadith" id="b37" data-title="كتابة الحسنات والسيئات" data-narrator="عبد الله بن عباس" data-source="البخاري ومسلم"><h2><i>37</i>كتابة الحسنات والسيئات<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ ابْنِ عَبّاسٍ رَضِيَ اللَّهُ عَنْهُما عَنْ رَسُولِ اللَّهِ ﷺ فِيما يَرْوِيهِ عَنْ رَبِّهِ تَبارَكَ وَتَعالَى، قالَ:</span> إنَّ اللَّهَ كَتَبَ الحَسَناتِ والسَّيِّئاتِ، ثُمَّ بَيَّنَ ذَلِكَ، فَمَنْ هَمَّ بِحَسَنَةٍ فَلَمْ يَعْمَلْها كَتَبَها اللَّهُ عِنْدَهُ حَسَنَةً كامِلَةً، وَإِنْ هَمَّ بِها فَعَمِلَها كَتَبَها اللَّهُ عِنْدَهُ عَشْرَ حَسَناتٍ إلَى سَبْعِمِائَةِ ضِعْفٍ إلَى أَضْعافٍ كَثِيرَةٍ، وَإِنْ هَمَّ بِسَيِّئَةٍ فَلَمْ يَعْمَلْها كَتَبَها اللَّهُ عِنْدَهُ حَسَنَةً كامِلَةً، وَإِنْ هَمَّ بِها فَعَمِلَها كَتَبَها اللَّهُ سَيِّئَةً واحِدَةً.</p>
+<p class="from">رَواهُ البُخارِيُّ، وَمُسْلِمٌ، في «صحيحيهما» بهذه الحروف</p>
+</article>
+<article class="hadith" id="b38" data-title="أولياء الله" data-narrator="أبو هريرة" data-source="البخاري"><h2><i>38</i>أولياء الله<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي هُرَيْرَة (رضي الله عنه) قالَ: قالَ رَسُول اللَّهِ ﷺ إنَّ اللَّهَ تَعالَى قالَ:</span> مَنْ عادَى لِي وَلِيًّا فَقْد آذَنْتهُ بِالْحَرْبِ، وَما تَقَرَّبَ إلَيَّ عَبْدِي بِشَيْءٍ أَحَبَّ إلَيَّ مِمّا افْتَرَضْتُهُ عَلَيْهِ، وَلا يَزالُ عَبْدِي يَتَقَرَّبُ إلَيَّ بِالنَّوافِلِ حَتَّى أُحِبَّهُ، فَإِذا أَحْبَبْتُهُ كُنْت سَمْعَهُ الَّذِي يَسْمَعُ بِهِ، وَبَصَرَهُ الَّذِي يُبْصِرُ بِهِ، وَيَدَهُ الَّتِي يَبْطِشُ بِها، وَرِجْلَهُ الَّتِي يَمْشِي بِها، وَلَئِنْ سَأَلَنِي لَأُعْطِيَنَّهُ، وَلَئِنْ اسْتَعاذَنِي لَأُعِيذَنَّهُ.</p>
+<p class="from">رَواهُ البُخارِيُّ</p>
+</article>
+<article class="hadith" id="b39" data-title="التجاوز عن الخطأ والنسيان" data-narrator="عبد الله بن عباس" data-source="ابن ماجه والبيهقي"><h2><i>39</i>التجاوز عن الخطأ والنسيان<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ ابْنِ عَبّاسٍ رَضِيَ اللَّهُ عَنْهُما أَنَّ رَسُولَ اللَّهِ ﷺ قالَ:</span> إنَّ اللَّهَ تَجاوَزَ لِي عَنْ أُمَّتِي الخَطَأَ والنِّسْيانَ وَما اسْتُكْرِهُوا عَلَيْهِ. <span class="isnad">حَدِيثٌ حَسَنٌ،</span></p>
+<p class="from">رَواهُ ابْنُ ماجَهْ، والْبَيْهَقِيّ</p>
+</article>
+<article class="hadith" id="b40" data-title="كن في الدنيا كأنك غريب" data-narrator="عبد الله بن عمر" data-source="البخاري"><h2><i>40</i>كن في الدنيا كأنك غريب<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ ابْن عُمَرَ رَضِيَ اللَّهُ عَنْهُما قالَ: أَخَذَ رَسُولُ اللَّهِ ﷺ بِمَنْكِبِي، وَقالَ:</span> كُنْ فِي الدُّنْيا كَأَنَّك غَرِيبٌ أَوْ عابِرُ سَبِيلٍ. <span class="isnad">وَكانَ ابْنُ عُمَرَ رَضِيَ اللَّهُ عَنْهُما يَقُولُ: إذا أَمْسَيْتَ فَلا تَنْتَظِرْ الصَّباحَ، وَإِذا أَصْبَحْتَ فَلا تَنْتَظِرْ المَساءَ، وَخُذْ مِنْ صِحَّتِك لِمَرَضِك، وَمِنْ حَياتِك لِمَوْتِك.</span></p>
+<p class="from">رَواهُ البُخارِيُّ</p>
+</article>
+<article class="hadith" id="b41" data-title="اتباع ما جاء به النبي ﷺ" data-narrator="عبد الله بن عمرو بن العاص" data-source=""><h2><i>41</i>اتباع ما جاء به النبي ﷺ<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَبِي مُحَمَّدٍ عَبْدِ اللَّهِ بْنِ عَمْرِو بْنِ العاصِ رَضِيَ اللَّهُ عَنْهُما، قالَ: قالَ رَسُولُ اللَّهِ ﷺ</span> لا يُؤْمِنُ أَحَدُكُمْ حَتَّى يَكُونَ هَواهُ تَبَعًا لِما جِئْتُ بِهِ. <span class="isnad">حَدِيثٌ حَسَنٌ صَحِيحٌ، رَوَيْناهُ فِي كِتابِ الْحُجَّةِ بِإِسْنادٍ صَحِيحٍ.</span></p>
+</article>
+<article class="hadith" id="b42" data-title="سعة مغفرة الله" data-narrator="أنس بن مالك" data-source="الترمذي"><h2><i>42</i>سعة مغفرة الله<button class="play wide">استمع</button></h2>
+<p class="hide"><span class="isnad">عَنْ أَنَسِ بْنِ مالِكٍ (رضي الله عنه) قالَ: سَمِعْت رَسُولَ اللَّهِ ﷺ يَقُولُ: قالَ اللَّهُ تَعالَى:</span> يا ابْنَ آدَمَ! إِنَّكَ ما دَعَوْتنِي وَرَجَوْتنِي غَفَرْتُ لَك عَلَى ما كانَ مِنْك وَلا أُبالِي، يا ابْنَ آدَمَ! لَوْ بَلَغَتْ ذُنُوبُك عَنانَ السَّماءِ ثُمَّ اسْتَغْفَرْتنِي غَفَرْتُ لَك، يا ابْنَ آدَمَ! إنَّك لَوْ أتَيْتنِي بِقُرابِ الأَرْضِ خَطايا ثُمَّ لَقِيتنِي لا تُشْرِكُ بِي شَيْئًا لَأَتَيْتُك بِقُرابِها مَغْفِرَةً.</p>
+<p class="from">رَواهُ التِّرْمِذِيُّ، وَقالَ: حَدِيثٌ حَسَنٌ صَحِيحٌ</p>
+</article></div>
+<section class="quiz" id="quiz"><div class="wrap">
+<h2>اختبر حفظك</h2>
+<p class="count" id="count"></p>
+<div class="answers" id="levels" role="group" aria-label="مستوى الأسئلة"></div>
+<p class="count" id="left"></p>
+<p class="prompt" id="prompt"></p>
+<p class="word" id="word"></p>
+<p class="sura" id="sura"></p>
+<div class="answers" id="answers"></div>
+<p class="feedback" id="feedback" aria-live="polite"></p>
+<ul class="review" id="review" hidden></ul>
+<button class="next" id="next" hidden>السؤال التالي</button>
+</div></section>
+<p class="wrap credit">النص المشكول من مشروع <a href="https://github.com/jashan190/hifz-al-mutun-">حفظ المتون</a> (رخصة Apache 2.0)، وقوبل بنسخة أخرى وصُحّح.<br>الصوت: قراءة عبد العزيز الصيني في مجلس سماع المتون بالمسجد النبوي للشيخ عبد المحسن القاسم، برخصة CC BY-NC 3.0، من أرشيف الإنترنت، وحُذف منه ما ليس من المتن.</p>
+<div class="around"><div class="wrap"><a href="matn-usul.html">المتن السابق: الأصول الثلاثة</a><a href="matn-lamiya.html">المتن التالي: اللامية</a></div></div>
+</main>
+<div class="player" id="player" role="region" aria-label="الاستماع إلى المتن"><div class="wrap">
+<div class="row"><button id="back" class="step" aria-label="السابق"></button><button id="toggle" class="main">تشغيل</button><button id="fore" class="step" aria-label="التالي"></button><b id="where">استمع إلى المتن</b><button id="more" aria-expanded="false" aria-controls="opts">خيارات</button></div>
+<p id="said" role="status"></p>
+<div class="opts" id="opts" hidden>
+<div class="span"><label>من<input id="from" type="number" inputmode="numeric" min="1" max="42" value="1"></label><label>إلى<input id="to" type="number" inputmode="numeric" min="1" max="42" value="42"></label><button id="play-range">استمع</button></div>
+<label>التكرار<select id="times"><option value="1">مرة</option><option value="3">3 مرات</option><option value="5">5 مرات</option><option value="10">10 مرات</option><option value="0">بلا توقف</option></select></label>
+<label>السرعة<select id="speed"><option value="0.75">أبطأ</option><option value="1" selected>عادية</option><option value="1.25">أسرع</option></select></label>
+<label class="tick"><input id="echo" type="checkbox">وقفة لأردّد بعد القارئ</label>
+</div></div></div>
+<script>
+/* نظام الاختبار المشترك بين كل الدروس */
+const SURAS = "الفاتحة,البقرة,آل عمران,النساء,المائدة,الأنعام,الأعراف,الأنفال,التوبة,يونس,هود,يوسف,الرعد,إبراهيم,الحجر,النحل,الإسراء,الكهف,مريم,طه,الأنبياء,الحج,المؤمنون,النور,الفرقان,الشعراء,النمل,القصص,العنكبوت,الروم,لقمان,السجدة,الأحزاب,سبأ,فاطر,يس,الصافات,ص,الزمر,غافر,فصلت,الشورى,الزخرف,الدخان,الجاثية,الأحقاف,محمد,الفتح,الحجرات,ق,الذاريات,الطور,النجم,القمر,الرحمن,الواقعة,الحديد,المجادلة,الحشر,الممتحنة,الصف,الجمعة,المنافقون,التغابن,الطلاق,التحريم,الملك,القلم,الحاقة,المعارج,نوح,الجن,المزمل,المدثر,القيامة,الإنسان,المرسلات,النبأ,النازعات,عبس,التكوير,الانفطار,المطففين,الانشقاق,البروج,الطارق,الأعلى,الغاشية,الفجر,البلد,الشمس,الليل,الضحى,الشرح,التين,العلق,القدر,البينة,الزلزلة,العاديات,القارعة,التكاثر,العصر,الهمزة,الفيل,قريش,الماعون,الكوثر,الكافرون,النصر,المسد,الإخلاص,الفلق,الناس".split(",");
+const NAMES = { "ء": "الهمزة", "ه": "الهاء", "ع": "العين", "ح": "الحاء", "غ": "الغين", "خ": "الخاء", "ي": "الياء", "ر": "الراء", "م": "الميم", "ل": "اللام", "و": "الواو", "ن": "النون", "ب": "الباء", "ص": "الصاد", "ذ": "الذال", "ث": "الثاء", "ك": "الكاف", "ج": "الجيم", "ش": "الشين", "ق": "القاف", "س": "السين", "د": "الدال", "ط": "الطاء", "ز": "الزاي", "ف": "الفاء", "ت": "التاء", "ض": "الضاد", "ظ": "الظاء" };
+const LEVELS = ["", "سهل", "متوسط", "صعب"];
+const get = id => document.getElementById(id);
+
+/* سؤال واحد: t نص السؤال، w الكلمة، s رقم السورة، a الجواب، o الاختيارات، e الشرح، d المستوى، k الباب، f ترتيب ثابت */
+const Q = (d, t, a, wrong, e, more) => ({ d, t, a, o: [a, ...wrong], e, w: "", s: 0, k: a, ...more });
+
+/* أسئلة "أي كلمة فيها كذا؟": كل كلمة تكون جواباً مرة واحدة، مع كلمات من أحكام أخرى */
+function chooser(items, classOf, ask, why, count, level) {
+  const groups = {}, out = [];
+  for (const x of items) (groups[classOf(x)] ??= []).push(x);
+  const kinds = Object.keys(groups), per = Math.ceil(count / kinds.length);
+  for (let i = 0; i < count; i++) {
+    const k = kinds[i % kinds.length], j = Math.floor(i / kinds.length), g = groups[k];
+    if (j >= g.length) continue;
+    const right = g[Math.floor(j * g.length / Math.min(per, g.length))], others = kinds.filter(x => x !== k);
+    const wrong = [0, 1, 2].map(n => { const h = groups[others[(i + n) % others.length]]; return h[Math.floor((i * .618 + n * .37) % 1 * h.length)][0]; });
+    out.push(Q(level, ask(k), right[0], [...new Set(wrong)].filter(w => w !== right[0]), `${why(right)} (سورة ${SURAS[right[1] - 1]})`, { k, words: true }));
+  }
+  return out;
+}
+
+const shuffle = list => {
+  const a = [...list];
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+};
+
+/* يلوّن ما بين القوسين [ ] */
+function paint(el, text) {
+  el.replaceChildren(...text.split(/(\[[^\]]+\])/).filter(Boolean).map(p => {
+    if (p[0] !== "[") return p;
+    const m = document.createElement("mark"); m.textContent = p.slice(1, -1); return m;
+  }));
+}
+
+function startQuiz(all, slug) {
+  /* نفس السؤال على نفس الكلمة لا يأتي إلا مرة واحدة، ولو اختلف الحرف الملوّن */
+  const once = new Set(), bank = all.filter(q => { const id = q.t + "|" + (q.w.replace(/[[\]]/g, "") || [...q.o].sort().join("/")); return !once.has(id) && once.add(id); });
+  const key = `seen-${slug}-${bank.length}`;
+  let seen = new Set(), level = 0, round = [], at = 0, score = 0, mistakes = [];
+  try { seen = new Set(JSON.parse(localStorage.getItem(key) || "[]")); } catch { }
+  const save = () => { try { localStorage.setItem(key, JSON.stringify([...seen])); } catch { } };
+  const left = () => bank.map((q, i) => i).filter(i => !seen.has(i) && (!level || bank[i].d === level));
+
+  function button(text, action, cls) {
+    const b = document.createElement("button");
+    paint(b, text); b.onclick = () => action(b); if (cls) b.className = cls;
+    return b;
+  }
+
+  /* يختار أسئلة جديدة متنوعة: من كل مستوى ومن كل باب، بلا تكرار */
+  function pick(n) {
+    const out = [], words = new Set();
+    const share = level ? [[level, n]] : [[1, Math.round(n * .35)], [2, Math.round(n * .35)], [3, n]];
+    const draw = (pool, max) => {
+      const groups = {};
+      shuffle(pool).forEach(i => (groups[bank[i].k] ??= []).push(i));
+      let lists = shuffle(Object.values(groups)), taken = 0;
+      while (lists.length && taken < max && out.length < n) {
+        for (const l of lists) {
+          if (taken >= max || out.length >= n) break;
+          const i = l.pop(), w = bank[i].w;
+          if (w && words.has(w)) continue;
+          if (w) words.add(w);
+          out.push(i); taken++;
+        }
+        lists = lists.filter(l => l.length);
+      }
+    };
+    const pool = left();
+    for (const [d, max] of share) draw(pool.filter(i => bank[i].d === d), max);
+    if (out.length < n) { const have = new Set(out); draw(pool.filter(i => !have.has(i)), n); }
+    return shuffle(out);
+  }
+
+  function clear() {
+    for (const id of ["prompt", "word", "sura", "feedback"]) get(id).textContent = "";
+    get("next").hidden = true; get("review").hidden = true; get("levels").hidden = true;
+    get("answers").className = "answers";
+  }
+
+  function menu() {
+    const n = left().length;
+    get("levels").hidden = false;
+    get("levels").replaceChildren(...["متنوّع", "سهل", "متوسط", "صعب"].map((name, i) => {
+      const b = button(name, () => { level = i; menu(); });
+      b.setAttribute("aria-pressed", level === i); return b;
+    }));
+    get("left").textContent = n ? `أسئلة جديدة لم تجب عنها بعد: ${n}` : "أجبت عن كل أسئلة هذا المستوى. ما شاء الله!";
+    get("answers").className = "answers";
+    get("answers").replaceChildren(...(n
+      ? [10, 50].filter((x, i) => !i || n > 10).map(x => button(x === 10 ? `${Math.min(10, n)} أسئلة` : `${Math.min(50, n)} سؤالاً`, () => begin(x), "next"))
+      : [button("ابدأ البنك من جديد", () => { bank.forEach((q, i) => { if (!level || q.d === level) seen.delete(i); }); save(); menu(); }, "next")]));
+  }
+
+  function begin(n) { round = pick(n); at = 0; score = 0; mistakes = []; get("left").textContent = ""; show(); }
+
+  function show() {
+    const q = bank[round[at]];
+    clear();
+    get("count").textContent = `السؤال ${at + 1} من ${round.length} (${LEVELS[q.d]}). الإجابات الصحيحة: ${score}`;
+    get("prompt").textContent = q.t;
+    paint(get("word"), q.w);
+    get("sura").textContent = q.s ? `سورة ${SURAS[q.s - 1]}` : "";
+    get("answers").className = "answers" + (!q.words && q.o.some(o => o.length > 24) ? " long" : "");
+    get("answers").replaceChildren(...(q.f || shuffle(q.o)).map(o => {
+      const b = button(o, () => check(b, o), q.words ? "words" : ""); b.dataset.o = o; return b;
+    }));
+  }
+
+  function check(b, o) {
+    const q = bank[round[at]], ok = o === q.a;
+    seen.add(round[at]); save();
+    if (ok) score++; else { mistakes.push(q); b.classList.add("wrong"); }
+    for (const x of get("answers").children) { x.disabled = true; if (x.dataset.o === q.a) x.classList.add("right"); }
+    get("feedback").textContent = (ok ? "أحسنت! " : q.words ? "" : `الجواب الصحيح: ${q.a}. `) + q.e;
+    get("next").textContent = at + 1 < round.length ? "السؤال التالي" : "النتيجة";
+    get("next").hidden = false; get("next").focus({ preventScroll: true });
+  }
+
+  function result() {
+    clear();
+    get("count").textContent = "نتيجتك";
+    get("word").textContent = `${score} من ${round.length}`;
+    get("feedback").textContent = mistakes.length ? "راجع هذه الأسئلة، ثم اطلب أسئلة جديدة:" : "ما شاء الله! أجبت عن كل الأسئلة إجابة صحيحة. اطلب المزيد:";
+    get("review").replaceChildren(...mistakes.map(q => {
+      const li = document.createElement("li");
+      if (q.w || q.words) { const s = document.createElement("span"); paint(s, q.w || q.a); li.append(s); }
+      li.append(q.words ? `${q.t} ${q.e}` : q.w ? `${q.a}. ${q.e}` : `${q.t} ${q.a}.`);
+      return li;
+    }));
+    get("review").hidden = !mistakes.length;
+    menu();
+  }
+
+  get("next").onclick = () => { at++; if (at < round.length) show(); else result(); };
+  clear();
+  get("count").textContent = `عدد أسئلة هذا الدرس: ${bank.length}، وهي متدرّجة من السهل إلى الصعب، ولا يتكرّر عليك سؤال أجبت عنه.`;
+  menu();
+  window.quizBank = bank;
+}
+
+
+/* صفحات المتون: الانتقال والبحث والإخفاء، وبناء الأسئلة من نص الصفحة نفسه */
+const plain = t => t.replace(/[\u0610-\u061A\u0640\u064B-\u065F\u0670\u06D6-\u06ED\u06E1]/g, "").replace(/[أإآٱ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه").replace(/\s+/g, " ").trim();
+
+function poemBank() {
+  const v = [...document.querySelectorAll(".bayts li")].map(li => ({ n: +li.children[0].textContent, a: li.children[1].textContent, b: li.children[2].textContent, bab: li.closest("section").dataset.title }));
+  const N = v.length, out = [], seen = {};
+  for (const x of v) seen[x.a] = (seen[x.a] || 0) + 1;
+  const far = i => [7, 19, 31, 43].map(s => v[(i + Math.max(3, Math.floor(N * s / 53))) % N]), near = i => [1, 2, 3, 4].map(d => v[i + d] || v[i - d - 1]);
+  const opts = (list, key, right) => [...new Set(list.map(x => x[key]))].filter(t => t !== right).slice(0, 3);
+  v.forEach((x, i) => {
+    if (seen[x.a] > 1) return;
+    const e = `البيت ${x.n}: ${x.a} … ${x.b}`, more = { w: x.a, words: true };
+    out.push(i % 2 ? Q(2, "ما الشطر الثاني لهذا البيت؟", x.b, opts(near(i), "b", x.b), e, { ...more, k: "عجز" }) : Q(1, "ما الشطر الثاني لهذا البيت؟", x.b, opts(far(i), "b", x.b), e, { ...more, k: "عجز" }));
+    out.push(Q(i % 2 ? 1 : 2, "ما الشطر الأول لهذا البيت؟", x.a, opts(i % 2 ? far(i) : near(i), "a", x.a), e, { w: x.b, words: true, k: "صدر" }));
+    const nx = v[i + 1], pr = v[i - 1];
+    if (nx) out.push(Q(3, "ما أول البيت الذي يأتي بعد هذا البيت؟", nx.a, opts([v[i + 2], v[i + 3], pr, v[i - 2], v[i - 3], v[i - 4]].filter(Boolean), "a", nx.a), `البيت ${nx.n}: ${nx.a} … ${nx.b}`, { ...more, k: "التالي" }));
+    if (pr) out.push(Q(3, "ما أول البيت الذي يأتي قبل هذا البيت؟", pr.a, opts([v[i - 2], v[i - 3], nx, v[i + 2], v[i + 3], v[i + 4]].filter(Boolean), "a", pr.a), `البيت ${pr.n}: ${pr.a} … ${pr.b}`, { ...more, k: "السابق" }));
+  });
+  return out;
+}
+
+function hadithBank() {
+  const h = [...document.querySelectorAll(".hadith")].map((x, i) => {
+    const p = x.querySelector(".hide").cloneNode(true), all = p.textContent; p.querySelectorAll(".isnad").forEach(s => s.replaceWith("."));
+    const parts = p.textContent.split(/[.،؛:؟!]+/).map(t => t.trim()).filter(Boolean);
+    return { n: i + 1, all, parts, ...x.dataset };
+  });
+  const N = h.length, out = [], at = i => h[((i % N) + N) % N];
+  const others = (i, key, right, steps) => [...new Set(steps.map(s => at(i + s)[key]))].filter(t => t && t !== right && (key !== "source" || !t.split(" و").some(p => right.includes(p)))).slice(0, 3);
+  const spread = [5, 11, 17, 23, 29, 3, 8];
+  h.forEach((x, i) => {
+    out.push(Q(2, "من راوي هذا الحديث؟", x.narrator, others(i, "narrator", x.narrator, spread), `الحديث ${x.n}: ${x.title}`, { w: x.title, k: "الراوي" }));
+    if (x.source) out.push(Q(3, "من أخرج هذا الحديث؟", x.source, others(i, "source", x.source, [...h.keys()].map(k => k * 5 + 1)), `الحديث ${x.n}: ${x.title}`, { w: x.title, k: "التخريج" }));
+    out.push(Q(3, "ما رقم هذا الحديث في الأربعين؟", String(x.n), [1, -1, 2, -2, 3, -3].map(d => x.n + d).filter(n => n > 0 && n <= N).slice(0, 3).map(String), `الحديث ${x.n}: ${x.title}`, { w: x.title, k: "الرقم" }));
+    const long = x.parts.filter(t => t.length > 11 && t.length < 90);
+    long.forEach((t, j) => { if (j < 8 && x.parts[x.parts.indexOf(t) - 1] !== t) out.push(Q(1, "في أي حديث جاءت هذه العبارة؟", x.title, others(i + j, "title", x.title, spread), `الحديث ${x.n}، رواه ${x.narrator}`, { w: t, k: "الموضع" })); });
+    let took = 0;
+    for (let j = 0; j + 1 < x.parts.length && took < 9; j++) {
+      const w = x.parts[j], a = x.parts[j + 1]; if (w.length < 12 || w.length > 90 || a.length < 9 || a.length > 90 || w === a) continue;
+      const wrong = [];
+      for (let s = 0; s < 40 && wrong.length < 3; s++) { const y = at(i + 1 + s).parts, c = y[(j + s) % y.length]; if (c.length > 8 && c.length < 90 && c !== a && !wrong.includes(c)) wrong.push(c); }
+      out.push(Q(took % 2 ? 3 : 2, "ما الذي يأتي بعد هذه العبارة؟", a, wrong, `الحديث ${x.n}: ${x.title}`, { w, words: true, k: "التكملة" })); took++;
+    }
+  });
+  /* العبارة التي وردت في أكثر من حديث لا تصلح سؤالاً */
+  return out.filter(q => (q.k !== "الموضع" && q.k !== "التكملة") || h.filter(x => plain(x.all).includes(plain(q.w))).length === 1);
+}
+
+function startMatn(kind, slug) {
+  const items = [...document.querySelectorAll(kind === "poem" ? ".bayts li" : ".hadith")], find = get("find"), hide = get("hide"), box = document.querySelector(".matn");
+  get("go").onchange = e => { if (find && find.value) { find.value = ""; search(); } get(e.target.value).scrollIntoView(); };
+  function search() {
+    const q = plain(find.value); let n = 0;
+    for (const x of items) { x.key ??= plain(x.textContent); x.hidden = !!q && !x.key.includes(q); if (!x.hidden) n++; }
+    if (kind === "poem") document.querySelectorAll(".rule").forEach(s => { s.hidden = !s.querySelector(".bayts li:not([hidden])"); });
+    get("status").textContent = !q ? "" : n ? `عدد النتائج: ${n}` : "لا توجد نتيجة. جرّب كلمة أقصر.";
+  }
+  if (find) find.oninput = search;
+  if (hide) {
+    const parts = [...document.querySelectorAll(".hide")], label = hide.textContent;
+    hide.onclick = () => {
+      const on = box.classList.toggle("hiding"); hide.setAttribute("aria-pressed", on); hide.textContent = on ? "أظهر النص كله" : label;
+      get("status").textContent = on ? "سمّع لنفسك، ثم اضغط على المكان المخفي ليظهر." : "";
+      for (const p of parts) { p.classList.remove("shown"); if (on) { p.tabIndex = 0; p.setAttribute("role", "button"); p.setAttribute("aria-label", "مخفي، اضغط ليظهر"); } else ["tabindex", "role", "aria-label"].forEach(a => p.removeAttribute(a)); }
+    };
+    const show = e => { const p = e.target.closest(".hide"); if (!p || !box.classList.contains("hiding")) return; if (e.type === "keydown") { if (e.key !== "Enter" && e.key !== " ") return; e.preventDefault(); } if (p.classList.toggle("shown")) p.removeAttribute("aria-label"); else p.setAttribute("aria-label", "مخفي، اضغط ليظهر"); };
+    box.addEventListener("click", show); box.addEventListener("keydown", show);
+  }
+  startQuiz(kind === "poem" ? poemBank() : kind === "nawawi" ? hadithBank() : usulBank, slug);
+  get("count").textContent = get("count").textContent.replace("هذا الدرس", "هذا المتن");
+}
+
+startMatn("nawawi", "matn-nawawi");
+/* الاستماع إلى المتن: بيتاً بيتاً، أو من بيت إلى بيت، مع التكرار ووقفة للترديد.
+   SOUND = { kind, files: ["sounds/..."], at: [[رقم الملف، البداية، النهاية] لكل بيت أو حديث أو فقرة] } */
+function startListening(S) {
+  const $ = id => document.getElementById(id), audio = new Audio(), items = [...document.querySelectorAll(S.pick)], N = S.at.length;
+  const one = S.kind === "poem" ? "البيت" : S.kind === "nawawi" ? "الحديث" : "الفقرة", bar = $("player"), from = $("from"), to = $("to");
+  audio.preload = "none"; audio.preservesPitch = true;
+  let now = -1, last = -1, left = 1, timer = 0, waiting = false, file = -1, busy = 0;
+  const times = () => { const v = $("times").value; return v === "0" ? Infinity : +v; };
+  const say = t => { $("said").textContent = t; };
+  const playing = () => waiting || (now >= 0 && !audio.paused);
+
+  function paint() {
+    const on = playing();
+    items.forEach((x, i) => { x.classList.toggle("now", i === now); const b = x.querySelector(".play"); if (b) { b.classList.toggle("on", on && i === now); b.setAttribute("aria-label", (on && i === now ? "أوقف " : "استمع إلى ") + one + " " + (i + 1)); } });
+    $("toggle").textContent = on ? "إيقاف" : "تشغيل"; $("toggle").classList.toggle("on", on);
+    if (now >= 0) $("where").textContent = `${one} ${now + 1} من ${N}`;
+  }
+  function see() { const r = items[now].getBoundingClientRect(); if (r.top < 90 || r.bottom > innerHeight - bar.offsetHeight - 10) items[now].scrollIntoView({ block: "center" }); }
+  function watch() { clearTimeout(timer); if (audio.paused || now < 0) return; const rest = (S.at[now][2] - audio.currentTime) / audio.playbackRate; if (rest <= 0.01) return ended(); timer = setTimeout(watch, Math.min(400, rest * 1000)); }
+
+  /* ينتقل المشغّل إلى أول البيت ثم يقرأ */
+  async function go(i, scroll = true) {
+    const id = ++busy; clearTimeout(timer); waiting = false; now = i; const [f, a] = S.at[i];
+    paint(); if (scroll) see();
+    try {
+      /* التشغيل يبدأ مع الضغطة نفسها، وإلا منعته الهواتف */
+      if (f !== file) { file = f; audio.preload = "auto"; say("يُحمَّل الصوت…"); audio.src = S.files[f] + "#t=" + a; } else audio.currentTime = a;
+      audio.playbackRate = +$("speed").value;
+      await audio.play(); if (id !== busy) return;
+      if (Math.abs(audio.currentTime - a) > 0.5) audio.currentTime = a;
+      audio.playbackRate = +$("speed").value;
+      say(""); paint(); watch();
+    } catch (e) { if (id !== busy || e.name === "AbortError") return; file = -1; audio.pause(); say("تعذّر تشغيل الصوت. تأكّد من ملفات الصوت أو من الاتصال ثم حاول مرة أخرى."); paint(); }
+  }
+  function ended() {
+    clearTimeout(timer); const i = now, long = (S.at[i][2] - S.at[i][1]) / audio.playbackRate;
+    left--;
+    const again = left > 0, next = again ? i : i + 1;
+    if (!again && next > last) { audio.pause(); busy++; say(last < N - 1 ? "" : "انتهى المتن."); return paint(); }
+    if (!again) left = times();
+    /* القراءة المتصلة لا تنقطع بين بيت وآخر */
+    if (!again && !$("echo").checked && S.at[next][0] === file && S.at[next][1] >= audio.currentTime - 0.6 && S.at[next][1] - audio.currentTime < 3) { now = next; paint(); see(); return watch(); }
+    if (!$("echo").checked) return go(next);
+    audio.pause(); waiting = true; say("ردّد الآن…"); paint(); const id = busy;
+    timer = setTimeout(() => { if (id === busy && waiting) go(next); }, Math.max(1500, long * 1100));
+  }
+  function stop() { clearTimeout(timer); busy++; waiting = false; audio.pause(); say(""); paint(); }
+  function range(a, b) { last = b; left = times(); bar.classList.add("open"); go(a); }
+
+  items.forEach((x, i) => { const b = x.querySelector(".play"); if (b) b.onclick = () => (now === i && playing() ? stop() : range(i, i)); });
+  document.querySelectorAll(".hear").forEach(b => { b.onclick = () => range(+b.dataset.a - 1, +b.dataset.b - 1); });
+  const clamp = (v, d) => Math.min(N, Math.max(1, parseInt(v, 10) || d));
+  $("play-range").onclick = () => { let a = clamp(from.value, 1), b = clamp(to.value, N); if (a > b) [a, b] = [b, a]; from.value = a; to.value = b; range(a - 1, b - 1); };
+  $("toggle").onclick = () => { if (playing()) return stop(); if (now < 0) return $("play-range").click(); if (last < now) last = now; left = times(); go(now); };
+  $("back").onclick = () => { const i = Math.max(0, (now < 0 ? 1 : now) - 1); last = Math.max(last, i); left = times(); go(i); };
+  $("fore").onclick = () => { const i = Math.min(N - 1, now + 1); last = Math.max(last, i); left = times(); go(i); };
+  $("speed").onchange = () => { audio.playbackRate = +$("speed").value; watch(); };
+  $("times").onchange = () => { left = times(); };
+  audio.onpause = () => { if (!waiting && !audio.ended) paint(); };
+  audio.onended = () => { if (now >= 0 && !waiting) ended(); };
+  $("more").onclick = () => { const o = $("opts"); o.hidden = !o.hidden; $("more").setAttribute("aria-expanded", !o.hidden); };
+  paint();
+  window.listening = { get now() { return now; }, get left() { return left; }, get waiting() { return waiting; }, audio };
+}
+
+startListening({ kind: "nawawi", pick: ".hadith", files: ["sounds/mutun/nawawi/01.mp3"], at: [[0,0.03,32.15],[0,32.15,99.61],[0,99.61,116.67],[0,116.67,163.41],[0,163.41,177.93],[0,177.93,214.63],[0,214.63,228.17],[0,228.17,246.35],[0,246.35,262.29],[0,262.29,295.33],[0,295.33,312.95],[0,312.95,325.59],[0,325.59,338.17],[0,338.17,352.15],[0,352.15,370.23],[0,370.23,381.05],[0,381.05,397.51],[0,397.51,416.89],[0,416.89,463.53],[0,463.53,475.83],[0,475.83,490.43],[0,490.43,506.29],[0,506.64,530.22],[0,530.22,602.08],[0,602.08,641.06],[0,641.06,664.6],[0,664.6,696.68],[0,697.03,731.07],[0,731.07,793.81],[0,793.81,814.99],[0,815.19,837.17],[0,837.17,858.49],[0,858.49,875.51],[0,875.51,888.73],[0,888.73,919.59],[0,919.77,961.05],[0,961.4,995.48],[0,995.48,1027.58],[0,1027.58,1041.62],[0,1041.66,1060.86],[0,1060.86,1076.78],[0,1076.78,1107.54]] });
+</script>
+<footer><div class="wrap">موقع علي معوال اللهم اغفر له ولوالديه ولأهله</div></footer>
+</body>
+</html>

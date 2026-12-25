@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اللامية | علي معوال اللهم اغفر له ولوالديه ولأهله</title>
+<script src="gate.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<style>
+:root {
+  --blue: #1f4280; --blue-deep: #152f5e; --yellow: #f2c14e; --page: #f7f9fc;
+  --text: #1c2843; --soft-text: #51607d; --mark: #b5382e; --line: #e4eaf4;
+  --title-font: "Amiri", "Traditional Arabic", "Times New Roman", serif;
+  --text-font: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+  --quran-font: "Amiri", "Traditional Arabic", "Times New Roman", serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--page); color: var(--text); font-family: var(--text-font); font-size: 19px; line-height: 1.8; }
+h1, h2, h3 { font-family: var(--title-font); line-height: 1.45; margin: 0; text-wrap: balance; }
+p { margin: 0; }
+a { color: inherit; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--mark); outline-offset: 3px; }
+mark { background: none; color: var(--mark); }
+.wrap { max-width: 1080px; margin: 0 auto; padding-inline: 24px; }
+
+/* أعلى الصفحة */
+.top { background: var(--blue); color: #fff; }
+.top a:focus-visible { outline-color: var(--yellow); }
+nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding-block: 20px; }
+nav strong { font-family: var(--title-font); font-size: 30px; line-height: 1.4; }
+nav strong small { display: block; font-size: 20px; font-weight: 400; }
+nav div { display: flex; gap: 24px; }
+nav a { text-decoration: none; padding-block: 8px; }
+nav a:hover { text-decoration: underline; text-underline-offset: 6px; }
+header { padding-block: 40px 72px; }
+h1 { font-size: clamp(36px, 5.5vw, 60px); }
+header p { margin-top: 16px; font-size: 21px; max-width: 34em; color: #dbe5f5; }
+
+/* التعريفات */
+.meaning { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 48px; padding-block: 56px; }
+.meaning h2 { font-size: 31px; color: var(--blue); }
+
+/* أقسام الدرس */
+.rule { padding-block: 56px; }
+.rule .wrap { display: grid; grid-template-columns: 1fr 1.2fr; gap: 32px 56px; align-items: start; }
+.rule .wrap.one { grid-template-columns: 1fr; }
+.rule h2 { color: var(--tone); font-size: clamp(38px, 4.6vw, 52px); }
+.rule h3.sub { color: var(--tone); font-size: 32px; }
+.rule .def { margin-top: 8px; max-width: 42em; }
+.letters { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 20px 0 0; padding: 0; }
+.letters li { min-width: 48px; height: 48px; display: grid; place-items: center; border-radius: 50%; background: var(--tone); color: #fff; font-size: 24px; font-weight: 700; line-height: 1; }
+.note { margin-top: 20px; max-width: 42em; }
+.points { margin: 16px 0 0; padding-inline-start: 24px; max-width: 42em; }
+.points li { margin-top: 8px; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 48px; }
+.pair .examples, .single .examples { margin-top: 20px; }
+
+.yellow { background: #fbeecb; --tone: #7a5510; }
+.green { background: #d5eee5; --tone: #17614f; }
+.sky { background: #dbe6f9; --tone: #1f4280; }
+.sand { background: #e8e2f5; --tone: #523a80; }
+
+.examples { background: #fff; border-radius: 20px; padding: 8px 28px; }
+.examples h3 { font-family: var(--text-font); font-weight: 700; font-size: 18px; padding-block: 16px 0; color: var(--soft-text); }
+.examples dl { margin: 0; }
+.examples dl div { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding-block: 8px; }
+.examples dl div + div { border-top: 1px solid var(--line); }
+.examples dt { font-family: var(--quran-font); font-size: 44px; line-height: 1.8; }
+.examples dd { margin: 0; color: var(--soft-text); font-size: 17px; }
+.q { font-family: var(--quran-font); font-size: 32px; line-height: 1.7; white-space: nowrap; }
+
+/* الجداول */
+.scroll { overflow-x: auto; background: #fff; border-radius: 20px; padding: 8px 28px; }
+table { border-collapse: collapse; width: 100%; min-width: 620px; }
+th, td { text-align: start; vertical-align: middle; padding: 12px 0 12px 20px; }
+th { color: var(--soft-text); font-size: 17px; }
+tr + tr td { border-top: 1px solid var(--line); }
+td b { font-size: 24px; }
+
+/* صور المخارج */
+.figs { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 20px; }
+.figs.two { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+figure { margin: 0; background: #fff; border-radius: 20px; overflow: hidden; }
+figure svg { display: block; width: 100%; height: auto; font-family: var(--text-font); background: #fff; }
+.tap { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 10px; }
+.tap button { font: inherit; font-size: 26px; font-weight: 700; line-height: 1; width: 52px; height: 52px; border-radius: 50%; border: 2px solid var(--tone); background: none; color: var(--tone); cursor: pointer; }
+.tap button[aria-pressed="true"], .tap button:hover { background: var(--tone); color: #fff; }
+.say { margin-top: 10px; min-height: 3.6em; }
+.f-tongue { fill: url(#g-tongue); } .f-under { fill: url(#g-under); } .f-velum, .f-lid { fill: url(#g-velum); } .f-lipA { fill: url(#g-lipA); } .f-lipB { fill: url(#g-lipB); }
+.sh1, .sh2, .hi, .rim, .fibre, .skinTop, .buds, .mid, .glow, .mk, .air { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.sh1 { stroke: #5a1a1a; stroke-opacity: .16; stroke-width: 18; } .sh2 { stroke: #5a1a1a; stroke-opacity: .2; stroke-width: 8; }
+.hi { stroke: #ffd9d0; stroke-opacity: .55; stroke-width: 3; transform: translate(-3px, 4px); }
+.rim { stroke: #7c2f2c; stroke-width: 1.8; }
+.fibre { stroke: #7f2d2a; stroke-opacity: .38; stroke-width: 1.6; }
+.skinTop { stroke: #f3b1a7; stroke-width: 9; stroke-opacity: .85; } .buds { stroke: #c96a63; stroke-width: 3; stroke-dasharray: .1 5; }
+.mid { stroke: #9c423e; stroke-width: 4; stroke-opacity: .45; }
+.fold { fill: #efc0b5; stroke: #9a4a45; stroke-width: 1.8; }
+.area { fill: #ffd34d; fill-opacity: .42; }
+.glow { stroke: #ffe04a; stroke-width: 17; stroke-opacity: .6; } .mk { stroke: #d3170c; stroke-width: 6.5; }
+.air { stroke: #2f8fe0; stroke-width: 5; stroke-dasharray: 2 13; opacity: 0; } .air.on { animation: blow .9s linear infinite; }
+@keyframes blow { to { stroke-dashoffset: -30; } }
+figcaption { padding: 16px 24px 22px; border-top: 1px solid var(--line); }
+figcaption b { display: block; color: var(--tone); font-size: 24px; }
+.red { color: #c4261d; font-weight: 700; }
+
+/* بطاقة الحرف */
+.picker { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+.picker button { font: inherit; font-size: 24px; font-weight: 700; line-height: 1; width: 48px; height: 48px; border-radius: 50%; border: 2px solid var(--tone); background: none; color: var(--tone); cursor: pointer; }
+.picker button[aria-pressed="true"], .picker button:hover { background: var(--tone); color: #fff; }
+.card { background: #fff; border-radius: 20px; padding: 24px 28px; margin-top: 24px; display: grid; grid-template-columns: auto 1fr; gap: 8px 36px; align-items: center; }
+.card > b { font-family: var(--quran-font); font-size: 96px; line-height: 1.5; color: var(--tone); min-width: 110px; text-align: center; }
+
+/* قائمة الدروس */
+.group { padding-block: 48px; }
+.group h2 { color: var(--tone); font-size: clamp(34px, 4vw, 46px); }
+.group ol { list-style: none; margin: 20px 0 0; padding: 8px 28px; background: #fff; border-radius: 20px; }
+.group li + li { border-top: 1px solid var(--line); }
+.group li > * { display: grid; grid-template-columns: 44px 1fr auto; gap: 4px 12px; align-items: center; padding-block: 16px; text-decoration: none; }
+.group li b { color: var(--tone); font-size: 22px; }
+.group li strong { font-size: 21px; }
+.group li small { grid-column: 2; grid-row: 2; color: var(--soft-text); font-size: 17px; }
+.group li em { font-style: normal; font-weight: 700; color: var(--tone); }
+.group li a:hover strong { text-decoration: underline; text-underline-offset: 6px; }
+.group li .soon strong, .group li .soon em { color: var(--soft-text); font-weight: 400; }
+
+/* الاختبار */
+.quiz { background: var(--blue-deep); color: #fff; padding-block: 72px; text-align: center; }
+.quiz h2 { font-size: clamp(36px, 4.4vw, 50px); }
+.quiz .count { margin-top: 8px; color: #dbe5f5; }
+.quiz .prompt { margin: 20px auto 0; font-size: 23px; font-weight: 700; max-width: 32em; text-wrap: balance; }
+.quiz .word { font-family: var(--quran-font); font-size: clamp(46px, 8vw, 72px); line-height: 1.8; }
+.quiz .word mark, .review mark, .quiz button mark { color: var(--yellow); }
+.quiz .sura { color: #dbe5f5; margin-bottom: 20px; }
+.answers { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 20px; }
+.answers.long { flex-direction: column; align-items: stretch; max-width: 640px; margin-inline: auto; }
+.quiz button { font: inherit; font-weight: 700; color: #fff; background: none; border: 2px solid #8ba5d3; border-radius: 28px; padding: 10px 30px; cursor: pointer; }
+.quiz button.words { font-family: var(--quran-font); font-size: 34px; line-height: 1.7; font-weight: 400; padding-block: 2px; }
+.quiz button:hover:enabled { border-color: #fff; }
+.quiz button:focus-visible { outline-color: var(--yellow); }
+.quiz button:disabled { cursor: default; opacity: .55; }
+.quiz button.right { background: #a8dccb; border-color: #a8dccb; color: var(--blue-deep); opacity: 1; }
+.quiz button.wrong { background: #f3bfb3; border-color: #f3bfb3; color: var(--blue-deep); opacity: 1; }
+.quiz button.right mark, .quiz button.wrong mark { color: var(--mark); }
+.quiz button[aria-pressed="true"] { background: #dbe5f5; border-color: #dbe5f5; color: var(--blue-deep); }
+.quiz button.next { background: var(--yellow); border-color: var(--yellow); color: var(--blue-deep); }
+.feedback { min-height: 68px; margin: 24px auto 0; max-width: 38em; }
+.review { list-style: none; margin: 24px auto; padding: 0; max-width: 680px; text-align: right; }
+.review li { padding-block: 10px; border-top: 1px solid #36558c; }
+.review span { font-family: var(--quran-font); font-size: 30px; line-height: 1.8; margin-inline-end: 12px; }
+.quiz [hidden] { display: none; }
+
+/* الدرس السابق والتالي */
+.around { background: var(--blue-deep); color: #fff; }
+.around .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; padding-block: 24px; border-top: 1px solid #36558c; }
+footer { background: var(--blue-deep); color: #dbe5f5; padding-bottom: 32px; font-size: 17px; }
+
+@media (max-width: 860px) {
+  .meaning, .rule .wrap, .pair { grid-template-columns: 1fr; }
+  .rule { padding-block: 44px; }
+  header { padding-block: 24px 48px; }
+}
+@media (max-width: 480px) {
+  .examples, .scroll, .group ol { padding-inline: 18px; }
+  .examples dt { font-size: 38px; }
+  .card { grid-template-columns: 1fr; }
+  .group li > * { grid-template-columns: 34px 1fr; }
+  .group li em { grid-column: 2; }
+}
+/* الجداول في الهاتف: كل صف بطاقة، واسم العمود فوق محتواه */
+@media (max-width: 700px) {
+  table { min-width: 0; }
+  table, tbody, tr, td { display: block; }
+  tr:first-child, td:empty { display: none; }
+  tr { padding-block: 16px; }
+  tr + tr + tr { border-top: 1px solid var(--line); }
+  tr + tr td { border-top: 0; padding: 4px 0; }
+  td + td::before { content: attr(data-l) ": "; color: var(--soft-text); }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.def + .examples { margin-top: 1.25rem; }
+
+.snd::after { content: "\1F50A"; font-size: .85em; }
+.tap button.snd { position: relative; }
+.tap button.snd::after { position: absolute; bottom: -8px; inset-inline-end: -6px; width: 24px; height: 24px; border-radius: 50%; background: #fff; font-size: 13px; line-height: 24px; text-align: center; }
+
+
+/* صفحات المتون */
+[hidden] { display: none !important; }
+.tools { position: sticky; top: 0; z-index: 2; background: #fff; border-bottom: 1px solid var(--line); padding-block: 12px; }
+.tools .wrap:first-child { display: flex; flex-wrap: wrap; align-items: end; gap: 10px 14px; }
+.tools label { display: grid; font-size: 15px; line-height: 1.5; color: var(--soft-text); flex: 1 1 200px; min-width: 0; }
+.tools select, .tools input, .tools button, .jump { font: inherit; font-size: 18px; line-height: 1.5; height: 46px; border: 2px solid var(--blue); border-radius: 14px; padding: 0 14px; background: #fff; color: var(--text); width: 100%; min-width: 0; }
+.tools button, .jump { width: auto; font-weight: 700; color: var(--blue); cursor: pointer; display: inline-grid; place-items: center; text-decoration: none; }
+.tools button[aria-pressed="true"], .tools button:hover, .jump:hover { background: var(--blue); color: #fff; }
+.tools :focus-visible { outline: 3px solid var(--mark); outline-offset: 2px; }
+.status { color: var(--soft-text); font-size: 17px; }
+.status:not(:empty) { padding-top: 6px; }
+.matn .rule, .hadith, .quiz { scroll-margin-top: 90px; }
+.matn .rule .wrap.one { gap: 0; }
+.matn .rule h2 { font-size: clamp(30px, 3.8vw, 42px); }
+.see { justify-self: start; margin-top: 6px; color: var(--tone); font-weight: 700; text-underline-offset: 6px; }
+
+/* الأبيات */
+.bayts { list-style: none; margin: 20px 0 0; padding: 8px 24px; background: #fff; border-radius: 20px; }
+.bayts li { display: grid; grid-template-columns: 52px 1fr 1fr; gap: 0 20px; align-items: baseline; padding-block: 6px; }
+.bayts li + li { border-top: 1px solid var(--line); }
+.bayts i, .hadith i { font-style: normal; font-size: 17px; font-weight: 700; color: var(--tone); }
+.bayts span { font-family: var(--quran-font); font-size: 27px; line-height: 2; }
+.hiding .hide:not(.shown) { color: transparent; background: var(--line); border-radius: 12px; cursor: pointer; user-select: none; }
+.hiding .hide:not(.shown) * { color: transparent; }
+.hiding .hide:not(.shown):hover { background: #d3dcec; }
+.hiding .hide:focus-visible { outline: 3px solid var(--mark); outline-offset: 2px; }
+
+/* الأحاديث */
+.hadiths { padding-block: 48px; display: grid; gap: 20px; }
+.hadith { --tone: #17614f; background: #fff; border-radius: 20px; padding: 24px 32px; }
+.hadith h2 { color: var(--tone); font-size: 31px; display: flex; gap: 14px; align-items: center; }
+.hadith h2 i { font-family: var(--text-font); min-width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; background: #d5eee5; line-height: 1; flex: none; }
+.hadith .hide { font-family: var(--quran-font); font-size: 27px; line-height: 2.05; margin-top: 12px; }
+.hadith .isnad { color: var(--soft-text); }
+.hadith .from { margin-top: 10px; color: var(--soft-text); font-size: 18px; }
+
+/* الأصول الثلاثة */
+.rule .one > p { margin-top: 14px; max-width: 46em; font-size: 20px; }
+.aya { font-family: var(--quran-font); font-size: 26px; line-height: 1.95; color: var(--tone); }
+.rule small { color: var(--soft-text); font-size: 16px; }
+
+/* اختبار المتن: العبارات أطول من كلمات التجويد */
+.matn .quiz .word { font-size: clamp(27px, 4vw, 38px); }
+.matn .quiz button.words { font-size: 25px; line-height: 1.8; }
+.matn .answers:has(.words) { flex-direction: column; align-items: stretch; max-width: 640px; margin-inline: auto; }
+.matn .review span { font-size: 25px; }
+
+@media (max-width: 860px) {
+  .bayts { padding-inline: 16px; }
+  .bayts li { grid-template-columns: 38px 1fr; padding-block: 10px; }
+  .bayts span { font-size: 25px; line-height: 1.9; }
+  .bayts span + span { grid-column: 2; padding-inline-start: 18px; }
+}
+@media (max-width: 600px) {
+  .tools { position: static; }
+  .tools label { flex-basis: 100%; }
+  .hadith { padding: 20px; }
+  .hadith .hide { font-size: 25px; }
+  .matn .rule, .hadith, .quiz { scroll-margin-top: 0; }
+}
+
+.credit { color: var(--soft-text); font-size: 17px; padding-block: 20px; }
+
+/* الاستماع */
+.play { font-family: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif; cursor: pointer; border: 0; background: none; color: var(--tone); font-size: 17px; font-weight: 700; line-height: 1; padding: 8px 0; display: inline-flex; align-items: center; gap: 7px; border-radius: 10px; }
+.play::before { content: ""; width: 28px; height: 28px; flex: none; border-radius: 50%; background: var(--tone) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28' fill='white'%3E%3Cpath d='M11 8.2v11.6l9-5.8z'/%3E%3C/svg%3E") center / 28px; }
+.play.on::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28' fill='white'%3E%3Cpath d='M9.5 8.5h3.2v11H9.5zM15.3 8.5h3.2v11h-3.2z'/%3E%3C/svg%3E"); }
+.play:focus-visible, .hear:focus-visible { outline: 3px solid var(--tone); outline-offset: 2px; }
+.bayts li:has(.play) { grid-template-columns: 66px 1fr 1fr; }
+.now, .hadith.now { background: #fff3cf; box-shadow: 0 0 0 8px #fff3cf; border-radius: 6px; }
+.play.wide { margin-inline-start: auto; font-size: 18px; border: 2px solid var(--tone); border-radius: 999px; padding: 6px 16px 6px 12px; }
+.rule .one > p:has(.play) { max-width: none; }
+.rule .one > p .play { margin-inline-end: 10px; }
+.hear { justify-self: start; font: inherit; font-weight: 700; cursor: pointer; margin-top: 12px; border: 2px solid var(--tone); border-radius: 999px; background: none; color: var(--tone); padding: 6px 22px; }
+.hear:hover { background: var(--tone); color: #fff; }
+.player { position: sticky; bottom: 0; z-index: 3; background: #102018; color: #fff; padding-block: 10px; }
+.player .row { display: flex; align-items: center; gap: 10px; }
+.player button { font: inherit; font-weight: 700; cursor: pointer; border: 2px solid #6f8a7c; border-radius: 999px; background: none; color: #fff; height: 46px; padding: 0 20px; line-height: 1; }
+.player button:hover { border-color: #fff; }
+.player :focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
+.player .main { background: var(--yellow); border-color: var(--yellow); color: var(--blue-deep); min-width: 108px; }
+.player .step { width: 46px; padding: 0; display: grid; place-items: center; flex: none; }
+.player .step::before { content: ""; border: 8px solid transparent; border-inline-start: 0; border-inline-end: 12px solid #fff; }
+.player #fore::before { transform: scaleX(-1); }
+.player #where { flex: 1; min-width: 0; }
+.player #said { font-size: 16px; color: #cfe0d6; }
+.player #said:not(:empty) { padding-top: 4px; }
+.opts { display: flex; flex-wrap: wrap; align-items: end; gap: 12px 20px; padding-top: 12px; }
+.opts label { font-size: 15px; line-height: 1.5; color: #cfe0d6; display: grid; }
+.opts input[type="number"], .opts select { font: inherit; font-size: 18px; height: 44px; border: 0; border-radius: 12px; padding: 0 12px; background: #fff; color: var(--text); }
+.opts input[type="number"] { width: 92px; }
+.opts .span { display: flex; align-items: end; gap: 10px; }
+.opts .tick { display: flex; align-items: center; gap: 10px; font-size: 17px; height: 44px; color: #fff; cursor: pointer; }
+.opts .tick input { width: 22px; height: 22px; accent-color: var(--yellow); }
+@media (max-width: 860px) { .bayts li:has(.play) { grid-template-columns: 60px 1fr; } }
+@media (max-width: 600px) { .player button { padding: 0 14px; } .player .main { min-width: 88px; } .player #where { font-size: 16px; line-height: 1.4; } .hadith h2:has(.wide) { flex-wrap: wrap; } }</style>
+</head>
+<body>
+<div class="top">
+<nav class="wrap"><strong>علي معوال <small>اللهم اغفر له ولوالديه ولأهله</small></strong><div><a href="mutun.html">المتون</a><a href="index.html">الرئيسية</a></div></nav>
+<header class="wrap"><h1>اللامية</h1><p>قصيدة قصيرة في العقيدة، تُنسب إلى شيخ الإسلام ابن تيمية، المتوفى سنة 728 هـ.</p></header>
+</div>
+<main class="matn">
+<div class="tools"><div class="wrap"><label>انتقل إلى<select id="go"><option value="b1">الْقَصِيدَةُ</option></select></label><label>ابحث<input id="find" type="search" placeholder="اكتب كلمة من المتن"></label><button id="hide" aria-pressed="false">أخفِ الشطر الثاني</button><a class="jump" href="#quiz">الاختبار</a></div><p class="wrap status" id="status" role="status"></p></div>
+<section class="rule yellow" id="b1" data-title="الْقَصِيدَةُ"><div class="wrap one"><h2>الْقَصِيدَةُ</h2><button class="hear" data-a="1" data-b="16">استمع إلى الباب</button><ol class="bayts">
+<li><button class="play">1</button><span>يَا سَائِلِي عَنْ مَذْهَبِي وَعَقِيدَتِي</span><span class="hide">رُزِقَ الهُدَى مَنْ لِلْهِدَايَةِ يَسْأَلُ</span></li>
+<li><button class="play">2</button><span>اسْمَعْ كَلامَ مُحَقِّقٍ فِي قَوْلِهِ</span><span class="hide">لَا يَنْثَنِي عَنْهُ وَلَا يَتَبَدَّلُ</span></li>
+<li><button class="play">3</button><span>حُبُّ الصَّحابَةِ كُلِّهِمْ لِي مَذْهَبٌ</span><span class="hide">وَمَوَدَّةُ القُرْبَى بِهَا أَتَوَسَّلُ</span></li>
+<li><button class="play">4</button><span>وَلِكُلِّهِمْ قَدْرٌ عَلَا وَفَضَائِلٌ</span><span class="hide">لَكِنَّمَا الصِّدِّيقُ مِنْهُمْ أَفْضَلُ</span></li>
+<li><button class="play">5</button><span>وَأَقُولُ فِي القُرْآنِ مَا جَاءَتْ بِهِ</span><span class="hide">آيَاتُهُ فَهْوَ الْكَرِيمُ الْمُنزَلُ</span></li>
+<li><button class="play">6</button><span>وَأَقُولُ قَالَ اللهُ جَلَّ جَلَالُهُ</span><span class="hide">وَالْمُصْطَفَى الْهَادِي وَلَا أَتَأَوَّلُ</span></li>
+<li><button class="play">7</button><span>وَجَمِيعُ آيَاتِ الصِّفَاتِ أُمِرُّهَا</span><span class="hide">حَقّاً كَمَا نَقَلَ الطِّرَازُ الأَوَّلُ</span></li>
+<li><button class="play">8</button><span>وَأَرُدُّ عُهْدَتَهَا إِلَى نُقَّالِهَا</span><span class="hide">وَأَصُونُهَا عَنْ كُلِّ مَا يُتَخَيَّلُ</span></li>
+<li><button class="play">9</button><span>قُبْحاً لِمَنْ نَبَذَ القُرَانَ وَرَاءَهُ</span><span class="hide">وَإِذَا اسْتَدَلَّ يَقُولُ قَالَ الأَخْطَلُ</span></li>
+<li><button class="play">10</button><span>وَالْمُؤْمِنُونَ يَرَوْنَ حَقّاً رَبَّهُمْ</span><span class="hide">وَإِلَى السَّمَاءِ بِغَيْرِ كَيْفٍ يَنْزِلُ</span></li>
+<li><button class="play">11</button><span>وَأُقِرُّ بِالْمِيزَانِ وَالْحَوْضِ الَّذِي</span><span class="hide">أَرْجُو بِأَنِّي مِنْهُ رَيّاً أَنْهَلُ</span></li>
+<li><button class="play">12</button><span>وَكَذَا الصِّراطُ يُمَدُّ فَوْقَ جَهَنَّمٍ</span><span class="hide">فَمُسَلَّمٌ نَاجٍ وَآخَرُ مُهْمَلُ</span></li>
+<li><button class="play">13</button><span>وَالنَّارُ يَصْلَاهَا الشَّقِيُّ بِحِكْمَةٍ</span><span class="hide">وَكَذَا التَّقِيُّ إِلى الجِنَانِ سَيَدْخُلُ</span></li>
+<li><button class="play">14</button><span>وَلِكُلِّ حَيٍّ عَاقِلٍ في قَبْرِهِ</span><span class="hide">عَمَلٌ يُقَارِنُهُ هُنَاكَ وَيُسْأَلُ</span></li>
+<li><button class="play">15</button><span>هَذَا اعْتِقَادُ الشَّافِعِيِّ وَمَالِكٍ</span><span class="hide">وَأَبِي حَنِيفَةَ ثُمَّ أَحْمَدَ يُنْقَلُ</span></li>
+<li><button class="play">16</button><span>فَإِنِ اتَّبَعْتَ سَبِيلَهُمْ فَمُوَفَّقٌ</span><span class="hide">وَإِنِ ابْتَدَعْتَ فَمَا عَلَيْكَ مُعَوَّلُ</span></li>
+</ol></div></section>
+<section class="quiz" id="quiz"><div class="wrap">
+<h2>اختبر حفظك</h2>
+<p class="count" id="count"></p>
+<div class="answers" id="levels" role="group" aria-label="مستوى الأسئلة"></div>
+<p class="count" id="left"></p>
+<p class="prompt" id="prompt"></p>
+<p class="word" id="word"></p>
+<p class="sura" id="sura"></p>
+<div class="answers" id="answers"></div>
+<p class="feedback" id="feedback" aria-live="polite"></p>
+<ul class="review" id="review" hidden></ul>
+<button class="next" id="next" hidden>السؤال التالي</button>
+</div></section>
+<p class="wrap credit">النص من <a href="https://ar.wikisource.org">ويكي مصدر</a>، وصُحّح ضبطه.<br>الصوت: قراءة أبي عبد الله عبد الجليل دومه، برخصة CC BY 3.0، من أرشيف الإنترنت.</p>
+<div class="around"><div class="wrap"><a href="matn-nawawi.html">المتن السابق: الأربعون النووية</a><a href="mutun.html">قائمة المتون</a></div></div>
+</main>
+<div class="player" id="player" role="region" aria-label="الاستماع إلى المتن"><div class="wrap">
+<div class="row"><button id="back" class="step" aria-label="السابق"></button><button id="toggle" class="main">تشغيل</button><button id="fore" class="step" aria-label="التالي"></button><b id="where">استمع إلى المتن</b><button id="more" aria-expanded="false" aria-controls="opts">خيارات</button></div>
+<p id="said" role="status"></p>
+<div class="opts" id="opts" hidden>
+<div class="span"><label>من<input id="from" type="number" inputmode="numeric" min="1" max="16" value="1"></label><label>إلى<input id="to" type="number" inputmode="numeric" min="1" max="16" value="16"></label><button id="play-range">استمع</button></div>
+<label>التكرار<select id="times"><option value="1">مرة</option><option value="3">3 مرات</option><option value="5">5 مرات</option><option value="10">10 مرات</option><option value="0">بلا توقف</option></select></label>
+<label>السرعة<select id="speed"><option value="0.75">أبطأ</option><option value="1" selected>عادية</option><option value="1.25">أسرع</option></select></label>
+<label class="tick"><input id="echo" type="checkbox">وقفة لأردّد بعد القارئ</label>
+</div></div></div>
+<script>
+/* نظام الاختبار المشترك بين كل الدروس */
+const SURAS = "الفاتحة,البقرة,آل عمران,النساء,المائدة,الأنعام,الأعراف,الأنفال,التوبة,يونس,هود,يوسف,الرعد,إبراهيم,الحجر,النحل,الإسراء,الكهف,مريم,طه,الأنبياء,الحج,المؤمنون,النور,الفرقان,الشعراء,النمل,القصص,العنكبوت,الروم,لقمان,السجدة,الأحزاب,سبأ,فاطر,يس,الصافات,ص,الزمر,غافر,فصلت,الشورى,الزخرف,الدخان,الجاثية,الأحقاف,محمد,الفتح,الحجرات,ق,الذاريات,الطور,النجم,القمر,الرحمن,الواقعة,الحديد,المجادلة,الحشر,الممتحنة,الصف,الجمعة,المنافقون,التغابن,الطلاق,التحريم,الملك,القلم,الحاقة,المعارج,نوح,الجن,المزمل,المدثر,القيامة,الإنسان,المرسلات,النبأ,النازعات,عبس,التكوير,الانفطار,المطففين,الانشقاق,البروج,الطارق,الأعلى,الغاشية,الفجر,البلد,الشمس,الليل,الضحى,الشرح,التين,العلق,القدر,البينة,الزلزلة,العاديات,القارعة,التكاثر,العصر,الهمزة,الفيل,قريش,الماعون,الكوثر,الكافرون,النصر,المسد,الإخلاص,الفلق,الناس".split(",");
+const NAMES = { "ء": "الهمزة", "ه": "الهاء", "ع": "العين", "ح": "الحاء", "غ": "الغين", "خ": "الخاء", "ي": "الياء", "ر": "الراء", "م": "الميم", "ل": "اللام", "و": "الواو", "ن": "النون", "ب": "الباء", "ص": "الصاد", "ذ": "الذال", "ث": "الثاء", "ك": "الكاف", "ج": "الجيم", "ش": "الشين", "ق": "القاف", "س": "السين", "د": "الدال", "ط": "الطاء", "ز": "الزاي", "ف": "الفاء", "ت": "التاء", "ض": "الضاد", "ظ": "الظاء" };
+const LEVELS = ["", "سهل", "متوسط", "صعب"];
+const get = id => document.getElementById(id);
+
+/* سؤال واحد: t نص السؤال، w الكلمة، s رقم السورة، a الجواب، o الاختيارات، e الشرح، d المستوى، k الباب، f ترتيب ثابت */
+const Q = (d, t, a, wrong, e, more) => ({ d, t, a, o: [a, ...wrong], e, w: "", s: 0, k: a, ...more });
+
+/* أسئلة "أي كلمة فيها كذا؟": كل كلمة تكون جواباً مرة واحدة، مع كلمات من أحكام أخرى */
+function chooser(items, classOf, ask, why, count, level) {
+  const groups = {}, out = [];
+  for (const x of items) (groups[classOf(x)] ??= []).push(x);
+  const kinds = Object.keys(groups), per = Math.ceil(count / kinds.length);
+  for (let i = 0; i < count; i++) {
+    const k = kinds[i % kinds.length], j = Math.floor(i / kinds.length), g = groups[k];
+    if (j >= g.length) continue;
+    const right = g[Math.floor(j * g.length / Math.min(per, g.length))], others = kinds.filter(x => x !== k);
+    const wrong = [0, 1, 2].map(n => { const h = groups[others[(i + n) % others.length]]; return h[Math.floor((i * .618 + n * .37) % 1 * h.length)][0]; });
+    out.push(Q(level, ask(k), right[0], [...new Set(wrong)].filter(w => w !== right[0]), `${why(right)} (سورة ${SURAS[right[1] - 1]})`, { k, words: true }));
+  }
+  return out;
+}
+
+const shuffle = list => {
+  const a = [...list];
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+};
+
+/* يلوّن ما بين القوسين [ ] */
+function paint(el, text) {
+  el.replaceChildren(...text.split(/(\[[^\]]+\])/).filter(Boolean).map(p => {
+    if (p[0] !== "[") return p;
+    const m = document.createElement("mark"); m.textContent = p.slice(1, -1); return m;
+  }));
+}
+
+function startQuiz(all, slug) {
+  /* نفس السؤال على نفس الكلمة لا يأتي إلا مرة واحدة، ولو اختلف الحرف الملوّن */
+  const once = new Set(), bank = all.filter(q => { const id = q.t + "|" + (q.w.replace(/[[\]]/g, "") || [...q.o].sort().join("/")); return !once.has(id) && once.add(id); });
+  const key = `seen-${slug}-${bank.length}`;
+  let seen = new Set(), level = 0, round = [], at = 0, score = 0, mistakes = [];
+  try { seen = new Set(JSON.parse(localStorage.getItem(key) || "[]")); } catch { }
+  const save = () => { try { localStorage.setItem(key, JSON.stringify([...seen])); } catch { } };
+  const left = () => bank.map((q, i) => i).filter(i => !seen.has(i) && (!level || bank[i].d === level));
+
+  function button(text, action, cls) {
+    const b = document.createElement("button");
+    paint(b, text); b.onclick = () => action(b); if (cls) b.className = cls;
+    return b;
+  }
+
+  /* يختار أسئلة جديدة متنوعة: من كل مستوى ومن كل باب، بلا تكرار */
+  function pick(n) {
+    const out = [], words = new Set();
+    const share = level ? [[level, n]] : [[1, Math.round(n * .35)], [2, Math.round(n * .35)], [3, n]];
+    const draw = (pool, max) => {
+      const groups = {};
+      shuffle(pool).forEach(i => (groups[bank[i].k] ??= []).push(i));
+      let lists = shuffle(Object.values(groups)), taken = 0;
+      while (lists.length && taken < max && out.length < n) {
+        for (const l of lists) {
+          if (taken >= max || out.length >= n) break;
+          const i = l.pop(), w = bank[i].w;
+          if (w && words.has(w)) continue;
+          if (w) words.add(w);
+          out.push(i); taken++;
+        }
+        lists = lists.filter(l => l.length);
+      }
+    };
+    const pool = left();
+    for (const [d, max] of share) draw(pool.filter(i => bank[i].d === d), max);
+    if (out.length < n) { const have = new Set(out); draw(pool.filter(i => !have.has(i)), n); }
+    return shuffle(out);
+  }
+
+  function clear() {
+    for (const id of ["prompt", "word", "sura", "feedback"]) get(id).textContent = "";
+    get("next").hidden = true; get("review").hidden = true; get("levels").hidden = true;
+    get("answers").className = "answers";
+  }
+
+  function menu() {
+    const n = left().length;
+    get("levels").hidden = false;
+    get("levels").replaceChildren(...["متنوّع", "سهل", "متوسط", "صعب"].map((name, i) => {
+      const b = button(name, () => { level = i; menu(); });
+      b.setAttribute("aria-pressed", level === i); return b;
+    }));
+    get("left").textContent = n ? `أسئلة جديدة لم تجب عنها بعد: ${n}` : "أجبت عن كل أسئلة هذا المستوى. ما شاء الله!";
+    get("answers").className = "answers";
+    get("answers").replaceChildren(...(n
+      ? [10, 50].filter((x, i) => !i || n > 10).map(x => button(x === 10 ? `${Math.min(10, n)} أسئلة` : `${Math.min(50, n)} سؤالاً`, () => begin(x), "next"))
+      : [button("ابدأ البنك من جديد", () => { bank.forEach((q, i) => { if (!level || q.d === level) seen.delete(i); }); save(); menu(); }, "next")]));
+  }
+
+  function begin(n) { round = pick(n); at = 0; score = 0; mistakes = []; get("left").textContent = ""; show(); }
+
+  function show() {
+    const q = bank[round[at]];
+    clear();
+    get("count").textContent = `السؤال ${at + 1} من ${round.length} (${LEVELS[q.d]}). الإجابات الصحيحة: ${score}`;
+    get("prompt").textContent = q.t;
+    paint(get("word"), q.w);
+    get("sura").textContent = q.s ? `سورة ${SURAS[q.s - 1]}` : "";
+    get("answers").className = "answers" + (!q.words && q.o.some(o => o.length > 24) ? " long" : "");
+    get("answers").replaceChildren(...(q.f || shuffle(q.o)).map(o => {
+      const b = button(o, () => check(b, o), q.words ? "words" : ""); b.dataset.o = o; return b;
+    }));
+  }
+
+  function check(b, o) {
+    const q = bank[round[at]], ok = o === q.a;
+    seen.add(round[at]); save();
+    if (ok) score++; else { mistakes.push(q); b.classList.add("wrong"); }
+    for (const x of get("answers").children) { x.disabled = true; if (x.dataset.o === q.a) x.classList.add("right"); }
+    get("feedback").textContent = (ok ? "أحسنت! " : q.words ? "" : `الجواب الصحيح: ${q.a}. `) + q.e;
+    get("next").textContent = at + 1 < round.length ? "السؤال التالي" : "النتيجة";
+    get("next").hidden = false; get("next").focus({ preventScroll: true });
+  }
+
+  function result() {
+    clear();
+    get("count").textContent = "نتيجتك";
+    get("word").textContent = `${score} من ${round.length}`;
+    get("feedback").textContent = mistakes.length ? "راجع هذه الأسئلة، ثم اطلب أسئلة جديدة:" : "ما شاء الله! أجبت عن كل الأسئلة إجابة صحيحة. اطلب المزيد:";
+    get("review").replaceChildren(...mistakes.map(q => {
+      const li = document.createElement("li");
+      if (q.w || q.words) { const s = document.createElement("span"); paint(s, q.w || q.a); li.append(s); }
+      li.append(q.words ? `${q.t} ${q.e}` : q.w ? `${q.a}. ${q.e}` : `${q.t} ${q.a}.`);
+      return li;
+    }));
+    get("review").hidden = !mistakes.length;
+    menu();
+  }
+
+  get("next").onclick = () => { at++; if (at < round.length) show(); else result(); };
+  clear();
+  get("count").textContent = `عدد أسئلة هذا الدرس: ${bank.length}، وهي متدرّجة من السهل إلى الصعب، ولا يتكرّر عليك سؤال أجبت عنه.`;
+  menu();
+  window.quizBank = bank;
+}
+
+
+/* صفحات المتون: الانتقال والبحث والإخفاء، وبناء الأسئلة من نص الصفحة نفسه */
+const plain = t => t.replace(/[\u0610-\u061A\u0640\u064B-\u065F\u0670\u06D6-\u06ED\u06E1]/g, "").replace(/[أإآٱ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه").replace(/\s+/g, " ").trim();
+
+function poemBank() {
+  const v = [...document.querySelectorAll(".bayts li")].map(li => ({ n: +li.children[0].textContent, a: li.children[1].textContent, b: li.children[2].textContent, bab: li.closest("section").dataset.title }));
+  const N = v.length, out = [], seen = {};
+  for (const x of v) seen[x.a] = (seen[x.a] || 0) + 1;
+  const far = i => [7, 19, 31, 43].map(s => v[(i + Math.max(3, Math.floor(N * s / 53))) % N]), near = i => [1, 2, 3, 4].map(d => v[i + d] || v[i - d - 1]);
+  const opts = (list, key, right) => [...new Set(list.map(x => x[key]))].filter(t => t !== right).slice(0, 3);
+  v.forEach((x, i) => {
+    if (seen[x.a] > 1) return;
+    const e = `البيت ${x.n}: ${x.a} … ${x.b}`, more = { w: x.a, words: true };
+    out.push(i % 2 ? Q(2, "ما الشطر الثاني لهذا البيت؟", x.b, opts(near(i), "b", x.b), e, { ...more, k: "عجز" }) : Q(1, "ما الشطر الثاني لهذا البيت؟", x.b, opts(far(i), "b", x.b), e, { ...more, k: "عجز" }));
+    out.push(Q(i % 2 ? 1 : 2, "ما الشطر الأول لهذا البيت؟", x.a, opts(i % 2 ? far(i) : near(i), "a", x.a), e, { w: x.b, words: true, k: "صدر" }));
+    const nx = v[i + 1], pr = v[i - 1];
+    if (nx) out.push(Q(3, "ما أول البيت الذي يأتي بعد هذا البيت؟", nx.a, opts([v[i + 2], v[i + 3], pr, v[i - 2], v[i - 3], v[i - 4]].filter(Boolean), "a", nx.a), `البيت ${nx.n}: ${nx.a} … ${nx.b}`, { ...more, k: "التالي" }));
+    if (pr) out.push(Q(3, "ما أول البيت الذي يأتي قبل هذا البيت؟", pr.a, opts([v[i - 2], v[i - 3], nx, v[i + 2], v[i + 3], v[i + 4]].filter(Boolean), "a", pr.a), `البيت ${pr.n}: ${pr.a} … ${pr.b}`, { ...more, k: "السابق" }));
+  });
+  return out;
+}
+
+function hadithBank() {
+  const h = [...document.querySelectorAll(".hadith")].map((x, i) => {
+    const p = x.querySelector(".hide").cloneNode(true), all = p.textContent; p.querySelectorAll(".isnad").forEach(s => s.replaceWith("."));
+    const parts = p.textContent.split(/[.،؛:؟!]+/).map(t => t.trim()).filter(Boolean);
+    return { n: i + 1, all, parts, ...x.dataset };
+  });
+  const N = h.length, out = [], at = i => h[((i % N) + N) % N];
+  const others = (i, key, right, steps) => [...new Set(steps.map(s => at(i + s)[key]))].filter(t => t && t !== right && (key !== "source" || !t.split(" و").some(p => right.includes(p)))).slice(0, 3);
+  const spread = [5, 11, 17, 23, 29, 3, 8];
+  h.forEach((x, i) => {
+    out.push(Q(2, "من راوي هذا الحديث؟", x.narrator, others(i, "narrator", x.narrator, spread), `الحديث ${x.n}: ${x.title}`, { w: x.title, k: "الراوي" }));
+    if (x.source) out.push(Q(3, "من أخرج هذا الحديث؟", x.source, others(i, "source", x.source, [...h.keys()].map(k => k * 5 + 1)), `الحديث ${x.n}: ${x.title}`, { w: x.title, k: "التخريج" }));
+    out.push(Q(3, "ما رقم هذا الحديث في الأربعين؟", String(x.n), [1, -1, 2, -2, 3, -3].map(d => x.n + d).filter(n => n > 0 && n <= N).slice(0, 3).map(String), `الحديث ${x.n}: ${x.title}`, { w: x.title, k: "الرقم" }));
+    const long = x.parts.filter(t => t.length > 11 && t.length < 90);
+    long.forEach((t, j) => { if (j < 8 && x.parts[x.parts.indexOf(t) - 1] !== t) out.push(Q(1, "في أي حديث جاءت هذه العبارة؟", x.title, others(i + j, "title", x.title, spread), `الحديث ${x.n}، رواه ${x.narrator}`, { w: t, k: "الموضع" })); });
+    let took = 0;
+    for (let j = 0; j + 1 < x.parts.length && took < 9; j++) {
+      const w = x.parts[j], a = x.parts[j + 1]; if (w.length < 12 || w.length > 90 || a.length < 9 || a.length > 90 || w === a) continue;
+      const wrong = [];
+      for (let s = 0; s < 40 && wrong.length < 3; s++) { const y = at(i + 1 + s).parts, c = y[(j + s) % y.length]; if (c.length > 8 && c.length < 90 && c !== a && !wrong.includes(c)) wrong.push(c); }
+      out.push(Q(took % 2 ? 3 : 2, "ما الذي يأتي بعد هذه العبارة؟", a, wrong, `الحديث ${x.n}: ${x.title}`, { w, words: true, k: "التكملة" })); took++;
+    }
+  });
+  /* العبارة التي وردت في أكثر من حديث لا تصلح سؤالاً */
+  return out.filter(q => (q.k !== "الموضع" && q.k !== "التكملة") || h.filter(x => plain(x.all).includes(plain(q.w))).length === 1);
+}
+
+function startMatn(kind, slug) {
+  const items = [...document.querySelectorAll(kind === "poem" ? ".bayts li" : ".hadith")], find = get("find"), hide = get("hide"), box = document.querySelector(".matn");
+  get("go").onchange = e => { if (find && find.value) { find.value = ""; search(); } get(e.target.value).scrollIntoView(); };
+  function search() {
+    const q = plain(find.value); let n = 0;
+    for (const x of items) { x.key ??= plain(x.textContent); x.hidden = !!q && !x.key.includes(q); if (!x.hidden) n++; }
+    if (kind === "poem") document.querySelectorAll(".rule").forEach(s => { s.hidden = !s.querySelector(".bayts li:not([hidden])"); });
+    get("status").textContent = !q ? "" : n ? `عدد النتائج: ${n}` : "لا توجد نتيجة. جرّب كلمة أقصر.";
+  }
+  if (find) find.oninput = search;
+  if (hide) {
+    const parts = [...document.querySelectorAll(".hide")], label = hide.textContent;
+    hide.onclick = () => {
+      const on = box.classList.toggle("hiding"); hide.setAttribute("aria-pressed", on); hide.textContent = on ? "أظهر النص كله" : label;
+      get("status").textContent = on ? "سمّع لنفسك، ثم اضغط على المكان المخفي ليظهر." : "";
+      for (const p of parts) { p.classList.remove("shown"); if (on) { p.tabIndex = 0; p.setAttribute("role", "button"); p.setAttribute("aria-label", "مخفي، اضغط ليظهر"); } else ["tabindex", "role", "aria-label"].forEach(a => p.removeAttribute(a)); }
+    };
+    const show = e => { const p = e.target.closest(".hide"); if (!p || !box.classList.contains("hiding")) return; if (e.type === "keydown") { if (e.key !== "Enter" && e.key !== " ") return; e.preventDefault(); } if (p.classList.toggle("shown")) p.removeAttribute("aria-label"); else p.setAttribute("aria-label", "مخفي، اضغط ليظهر"); };
+    box.addEventListener("click", show); box.addEventListener("keydown", show);
+  }
+  startQuiz(kind === "poem" ? poemBank() : kind === "nawawi" ? hadithBank() : usulBank, slug);
+  get("count").textContent = get("count").textContent.replace("هذا الدرس", "هذا المتن");
+}
+
+startMatn("poem", "matn-lamiya");
+/* الاستماع إلى المتن: بيتاً بيتاً، أو من بيت إلى بيت، مع التكرار ووقفة للترديد.
+   SOUND = { kind, files: ["sounds/..."], at: [[رقم الملف، البداية، النهاية] لكل بيت أو حديث أو فقرة] } */
+function startListening(S) {
+  const $ = id => document.getElementById(id), audio = new Audio(), items = [...document.querySelectorAll(S.pick)], N = S.at.length;
+  const one = S.kind === "poem" ? "البيت" : S.kind === "nawawi" ? "الحديث" : "الفقرة", bar = $("player"), from = $("from"), to = $("to");
+  audio.preload = "none"; audio.preservesPitch = true;
+  let now = -1, last = -1, left = 1, timer = 0, waiting = false, file = -1, busy = 0;
+  const times = () => { const v = $("times").value; return v === "0" ? Infinity : +v; };
+  const say = t => { $("said").textContent = t; };
+  const playing = () => waiting || (now >= 0 && !audio.paused);
+
+  function paint() {
+    const on = playing();
+    items.forEach((x, i) => { x.classList.toggle("now", i === now); const b = x.querySelector(".play"); if (b) { b.classList.toggle("on", on && i === now); b.setAttribute("aria-label", (on && i === now ? "أوقف " : "استمع إلى ") + one + " " + (i + 1)); } });
+    $("toggle").textContent = on ? "إيقاف" : "تشغيل"; $("toggle").classList.toggle("on", on);
+    if (now >= 0) $("where").textContent = `${one} ${now + 1} من ${N}`;
+  }
+  function see() { const r = items[now].getBoundingClientRect(); if (r.top < 90 || r.bottom > innerHeight - bar.offsetHeight - 10) items[now].scrollIntoView({ block: "center" }); }
+  function watch() { clearTimeout(timer); if (audio.paused || now < 0) return; const rest = (S.at[now][2] - audio.currentTime) / audio.playbackRate; if (rest <= 0.01) return ended(); timer = setTimeout(watch, Math.min(400, rest * 1000)); }
+
+  /* ينتقل المشغّل إلى أول البيت ثم يقرأ */
+  async function go(i, scroll = true) {
+    const id = ++busy; clearTimeout(timer); waiting = false; now = i; const [f, a] = S.at[i];
+    paint(); if (scroll) see();
+    try {
+      /* التشغيل يبدأ مع الضغطة نفسها، وإلا منعته الهواتف */
+      if (f !== file) { file = f; audio.preload = "auto"; say("يُحمَّل الصوت…"); audio.src = S.files[f] + "#t=" + a; } else audio.currentTime = a;
+      audio.playbackRate = +$("speed").value;
+      await audio.play(); if (id !== busy) return;
+      if (Math.abs(audio.currentTime - a) > 0.5) audio.currentTime = a;
+      audio.playbackRate = +$("speed").value;
+      say(""); paint(); watch();
+    } catch (e) { if (id !== busy || e.name === "AbortError") return; file = -1; audio.pause(); say("تعذّر تشغيل الصوت. تأكّد من ملفات الصوت أو من الاتصال ثم حاول مرة أخرى."); paint(); }
+  }
+  function ended() {
+    clearTimeout(timer); const i = now, long = (S.at[i][2] - S.at[i][1]) / audio.playbackRate;
+    left--;
+    const again = left > 0, next = again ? i : i + 1;
+    if (!again && next > last) { audio.pause(); busy++; say(last < N - 1 ? "" : "انتهى المتن."); return paint(); }
+    if (!again) left = times();
+    /* القراءة المتصلة لا تنقطع بين بيت وآخر */
+    if (!again && !$("echo").checked && S.at[next][0] === file && S.at[next][1] >= audio.currentTime - 0.6 && S.at[next][1] - audio.currentTime < 3) { now = next; paint(); see(); return watch(); }
+    if (!$("echo").checked) return go(next);
+    audio.pause(); waiting = true; say("ردّد الآن…"); paint(); const id = busy;
+    timer = setTimeout(() => { if (id === busy && waiting) go(next); }, Math.max(1500, long * 1100));
+  }
+  function stop() { clearTimeout(timer); busy++; waiting = false; audio.pause(); say(""); paint(); }
+  function range(a, b) { last = b; left = times(); bar.classList.add("open"); go(a); }
+
+  items.forEach((x, i) => { const b = x.querySelector(".play"); if (b) b.onclick = () => (now === i && playing() ? stop() : range(i, i)); });
+  document.querySelectorAll(".hear").forEach(b => { b.onclick = () => range(+b.dataset.a - 1, +b.dataset.b - 1); });
+  const clamp = (v, d) => Math.min(N, Math.max(1, parseInt(v, 10) || d));
+  $("play-range").onclick = () => { let a = clamp(from.value, 1), b = clamp(to.value, N); if (a > b) [a, b] = [b, a]; from.value = a; to.value = b; range(a - 1, b - 1); };
+  $("toggle").onclick = () => { if (playing()) return stop(); if (now < 0) return $("play-range").click(); if (last < now) last = now; left = times(); go(now); };
+  $("back").onclick = () => { const i = Math.max(0, (now < 0 ? 1 : now) - 1); last = Math.max(last, i); left = times(); go(i); };
+  $("fore").onclick = () => { const i = Math.min(N - 1, now + 1); last = Math.max(last, i); left = times(); go(i); };
+  $("speed").onchange = () => { audio.playbackRate = +$("speed").value; watch(); };
+  $("times").onchange = () => { left = times(); };
+  audio.onpause = () => { if (!waiting && !audio.ended) paint(); };
+  audio.onended = () => { if (now >= 0 && !waiting) ended(); };
+  $("more").onclick = () => { const o = $("opts"); o.hidden = !o.hidden; $("more").setAttribute("aria-expanded", !o.hidden); };
+  paint();
+  window.listening = { get now() { return now; }, get left() { return left; }, get waiting() { return waiting; }, audio };
+}
+
+startListening({ kind: "poem", pick: ".bayts li", files: ["sounds/mutun/lamiya/01.mp3"], at: [[0,14.3,21.84],[0,22.71,30.13],[0,30.49,37.97],[0,37.97,45.8],[0,45.92,53.43],[0,53.55,61.4],[0,61.52,69.09],[0,69.17,76.34],[0,76.85,84.44],[0,85.3,92.44],[0,92.95,100.02],[0,100.34,108.84],[0,109.35,117.1],[0,117.44,125.55],[0,125.93,134.09],[0,134.47,142.91]] });
+</script>
+<footer><div class="wrap">موقع علي معوال اللهم اغفر له ولوالديه ولأهله</div></footer>
+</body>
+</html>
